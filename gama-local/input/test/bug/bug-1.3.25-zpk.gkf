@@ -1,0 +1,213 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+<gama-local version="2.0">
+ <network axes-xy="sw">
+  <description>
+   **II. Zkusebni davka*ZPK*Semily*T1538_24.REG*RETA*Hostinne VCE**
+  </description>
+  <parameters                    sigma-apr          = "10"
+                                 tol-abs            = "140" />
+  <points-observations           direction-stdev    = "100"
+                                 distance-stdev     = "130"  
+                                 zenith-angle-stdev = "100" >
+   <!--              seznam bodu             -->
+   <point id="7200000692" x="1004919.04"  y="644225.88"  fix="xy" />
+   <point id="7200000804" x="1004804.20"  y="644331.70"  fix="xy" />
+   <point id="7200000815" x="1004908.62"  y="644225.60"  fix="xy" />
+   <point id="      2629" adj="xy" />
+   <point id="      2672" adj="xy" />
+   <point id="      2689" adj="xy" />
+   <point id="      2705" adj="xy" />
+   <point id="      2776" adj="xy" />
+   <point id="      4027" adj="xy" />
+   <point id="      4035" adj="XY" />
+   <point id="      4037" adj="xy" />
+   <point id="      4108" adj="XY" />
+   <point id="      4109" adj="xy" />
+   <point id="      4110" adj="XY" />
+   <point id="      4111" adj="XY" />
+   <point id="      4112" adj="xy" />
+   <point id="      4113" adj="xy" />
+   <point id="      4114" adj="xy" />
+   <point id="      4115" adj="xy" />
+   <point id="      4116" adj="xy" />
+   <point id="      4117" adj="xy" />
+   <point id="      4118" adj="xy" />
+   <point id="      4119" adj="xy" />
+   <!--      konec seznamu bodu       -->
+   <obs from="      4108">
+   <!-- Stanovisko No:  1   -->
+    <direction  to="      4110" val="0.0000"/>
+    <direction  to="      4110" val="0.0000"/>
+    <s-distance to="      4110" val="32.70"/>
+    <z-angle  to  ="      4110" val="100.4652"/>
+    <direction  to="      4111" val="1.3145"/>
+    <s-distance to="      4111" val="122.21"/>
+    <z-angle  to  ="      4111" val="99.8900"/>
+    <direction  to="      4035" val="189.9669"/>
+    <s-distance to="      4035" val="38.51"/>
+    <z-angle  to  ="      4035" val="103.2135"/>
+    <direction  to="      2629" val="203.6782"/>
+    <s-distance to="      2629" val="33.49"/>
+    <z-angle  to  ="      2629" val="101.9060"/>
+    <direction  to="      2672" val="399.1612"/>
+    <s-distance to="      2672" val="65.25"/>
+    <z-angle  to  ="      2672" val="99.9690"/>
+    <direction  to="      2689" val="399.6159"/>
+    <s-distance to="      2689" val="89.89"/>
+    <z-angle  to  ="      2689" val="99.9757"/>
+   </obs>
+   <obs from="      4112">
+   <!-- Stanovisko No:  2   -->
+    <direction  to="7200000692" val="0.0000"/>
+    <s-distance to="7200000692" val="99.49"/>
+    <z-angle  to  ="7200000692" val="101.3609"/>
+    <direction  to="      4035" val="398.4229"/>
+    <s-distance to="      4035" val="42.51"/>
+    <z-angle  to  ="      4035" val="101.3962"/>
+    <direction  to="      4108" val="175.7943"/>
+    <s-distance to="      4108" val="6.41"/>
+    <z-angle  to  ="      4108" val="99.6718"/>
+   </obs>
+   <obs from="      4109">
+   <!-- Stanovisko No:  3   -->
+    <direction  to="      4035" val="0.0000"/>
+    <s-distance to="      4035" val="61.26"/>
+    <z-angle  to  ="      4035" val="99.8518"/>
+    <direction  to="      2705" val="0.8395"/>
+    <s-distance to="      2705" val="33.82"/>
+    <z-angle  to  ="      2705" val="100.0608"/>
+   </obs>
+   <obs from="      4035">
+   <!-- Stanovisko No:  4   -->
+    <direction  to="7200000692" val="0.0000"/>
+    <s-distance to="7200000692" val="56.99"/>
+    <z-angle  to  ="7200000692" val="101.2339"/>
+    <direction  to="      4027" val="388.5540"/>
+    <s-distance to="      4027" val="52.97"/>
+    <z-angle  to  ="      4027" val="101.2060"/>
+    <direction  to="7200000815" val="388.3650"/>
+    <s-distance to="7200000815" val="54.91"/>
+    <z-angle  to  ="7200000815" val="102.2690"/>
+    <direction  to="      4037" val="288.1943"/>
+    <s-distance to="      4037" val="30.27"/>
+    <z-angle  to  ="      4037" val="98.3318"/>
+    <direction  to="      4108" val="194.3222"/>
+    <s-distance to="      4108" val="48.57"/>
+    <z-angle  to  ="      4108" val="99.2416"/>
+    <direction  to="      4109" val="125.4468"/>
+    <s-distance to="      4109" val="61.26"/>
+    <z-angle  to  ="      4109" val="99.3775"/>
+    <direction  to="      2705" val="124.3969"/>
+    <s-distance to="      2705" val="27.47"/>
+    <z-angle  to  ="      2705" val="98.6022"/>
+    <direction  to="      2629" val="167.3123"/>
+    <s-distance to="      2629" val="17.37"/>
+    <z-angle  to  ="      2629" val="100.0100"/>
+   </obs>
+   <obs from="      4113">
+   <!-- Stanovisko No:  5   -->
+    <direction  to="7200000804" val="0.0000"/>
+    <s-distance to="7200000804" val="81.12"/>
+    <z-angle  to  ="7200000804" val="99.9832"/>
+    <direction  to="      4114" val="40.4553"/>
+    <s-distance to="      4114" val="21.13"/>
+    <z-angle  to  ="      4114" val="101.9319"/>
+    <direction  to="      4110" val="80.9913"/>
+    <s-distance to="      4110" val="35.29"/>
+    <z-angle  to  ="      4110" val="101.1889"/>
+    <direction  to="      4111" val="278.0969"/>
+    <s-distance to="      4111" val="54.24"/>
+    <z-angle  to  ="      4111" val="100.2320"/>
+    <direction  to="      2672" val="129.0359"/>
+    <s-distance to="      2672" val="3.90"/>
+    <z-angle  to  ="      2672" val="106.2109"/>
+    <direction  to="      2689" val="270.1849"/>
+    <s-distance to="      2689" val="22.11"/>
+    <z-angle  to  ="      2689" val="101.1886"/>
+   </obs>
+   <obs from="      4110">
+   <!-- Stanovisko No:  6   -->
+    <direction  to="      4108" val="0.0000"/>
+    <s-distance to="      4108" val="32.71"/>
+    <z-angle  to  ="      4108" val="101.1318"/>
+    <direction  to="      4114" val="241.8271"/>
+    <s-distance to="      4114" val="22.19"/>
+    <z-angle  to  ="      4114" val="99.9533"/>
+    <direction  to="      4111" val="201.7796"/>
+    <s-distance to="      4111" val="89.50"/>
+    <z-angle  to  ="      4111" val="99.5724"/>
+    <direction  to="      4115" val="296.4425"/>
+    <s-distance to="      4115" val="83.26"/>
+    <z-angle  to  ="      4115" val="99.7446"/>
+    <direction  to="      2672" val="198.2860"/>
+    <s-distance to="      2672" val="32.54"/>
+    <z-angle  to  ="      2672" val="100.2445"/>
+   </obs>
+   <obs from="      4111">
+   <!-- Stanovisko No:  7   -->
+    <direction  to="7200000804" val="0.0000"/>
+    <s-distance to="7200000804" val="111.77"/>
+    <z-angle  to  ="7200000804" val="100.1201"/>
+    <direction  to="      4115" val="398.8650"/>
+    <s-distance to="      4115" val="117.02"/>
+    <z-angle  to  ="      4115" val="100.0736"/>
+    <direction  to="      4110" val="49.0369"/>
+    <s-distance to="      4110" val="89.51"/>
+    <z-angle  to  ="      4110" val="100.1082"/>
+    <direction  to="      4108" val="48.5494"/>
+    <s-distance to="      4108" val="122.19"/>
+    <z-angle  to  ="      4108" val="100.1254"/>
+    <direction  to="      4118" val="265.8683"/>
+    <s-distance to="      4118" val="55.98"/>
+    <z-angle  to  ="      4118" val="99.3876"/>
+    <direction  to="      4116" val="351.1751"/>
+    <s-distance to="      4116" val="39.13"/>
+    <z-angle  to  ="      4116" val="100.5000"/>
+    <direction  to="      4117" val="352.6510"/>
+    <s-distance to="      4117" val="85.92"/>
+    <z-angle  to  ="      4117" val="99.6656"/>
+    <direction  to="      2689" val="53.2738"/>
+    <s-distance to="      2689" val="32.44"/>
+    <z-angle  to  ="      2689" val="101.2268"/>
+    <direction  to="      2776" val="356.4895"/>
+    <s-distance to="      2776" val="11.38"/>
+    <z-angle  to  ="      2776" val="102.3781"/>
+   </obs>
+
+   <obs from="      4116">
+   <!-- Stanovisko No:  8   -->
+    <direction  to="      4117" val="0.0003"/>
+    <s-distance to="      4117" val="46.81"/>
+    <z-angle  to  ="      4117" val="100.1466"/>
+    <direction  to="      4111" val="197.2870"/>
+    <s-distance to="      4111" val="39.13"/>
+    <z-angle  to  ="      4111" val="100.8373"/>
+    <direction  to="      2776" val="195.1029"/>
+    <s-distance to="      2776" val="27.82"/>
+    <z-angle  to  ="      2776" val="101.2321"/>
+   </obs>
+   <obs from="      4119">
+   <!-- Stanovisko No:  9   -->
+    <direction  to="7200000804" val="0.0000"/>
+    <s-distance to="7200000804" val="78.57"/>
+    <z-angle  to  ="7200000804" val="100.3381"/>
+    <direction  to="      4114" val="47.0713"/>
+    <s-distance to="      4114" val="96.35"/>
+    <z-angle  to  ="      4114" val="100.7313"/>
+    <direction  to="      4111" val="100.0718"/>
+    <s-distance to="      4111" val="79.41"/>
+    <z-angle  to  ="      4111" val="100.5291"/>
+    <direction  to="      4116" val="99.2914"/>
+    <s-distance to="      4116" val="40.28"/>
+
+    <z-angle  to  ="      4116" val="100.8629"/>
+    <direction  to="      4117" val="328.3497"/>
+    <s-distance to="      4117" val="7.16"/>
+    <z-angle  to  ="      4117" val="101.9917"/>
+   </obs>
+  </points-observations>
+ </network>
+</gama-local>
+
+

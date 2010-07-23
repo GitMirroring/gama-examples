@@ -1,0 +1,15 @@
+#!/bin/sh
+
+# script for comparing of results from the two latest gama-local versions
+# $Id: latest-compare,v 1.2 2004/03/18 17:04:45 cepek Exp $
+
+for i in `ls results | grep gkf\\-[0-9] | \
+                sed s/.*\\.gkf-1\\./1\\./ |\
+                sort | uniq`
+do
+        Y=$Z    # latest but one version
+        Z=$i    # latest version
+done
+
+./compare  $Y $Z
+

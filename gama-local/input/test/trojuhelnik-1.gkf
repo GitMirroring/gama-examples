@@ -1,0 +1,53 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+
+Frantisek Charamza: GEODET/PC, Prirucka uzivatele, Zdiby 1990
+-------------------------------------------------------------------
+priklad: stdev. 238, dodateb B
+
+varianta: trojuhelnik - pb / ob / ub
+
+
+</description>
+
+<parameters
+   sigma-apr ="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act ="aposteriori"
+/>
+
+<points-observations>
+
+<!-- komentar -->
+<point id=  "1" y="644498.590"  x="1054980.484" fix="xy" />
+<point id=  "2" y="643654.101"  x="1054933.801" adj="XY" />
+<point id="407" y="644025.978"  x="1054821.167" adj="xy" />
+
+<obs from="1">
+   <direction to="2" val="0.0000" stdev="10.0" />
+   <direction to="407" val="382.8182" stdev="10.0" />
+   <distance to="2" val="845.777" stdev="5.0" />
+   <distance to="407" val="498.750" stdev="5.0" />
+</obs>
+
+<obs from="2">
+   <direction to="1" val="0.0000" stdev="10.0" />
+   <direction to="407" val="22.2376" stdev="10.0" />
+   <distance to="407" val="388.562" stdev="5.0" />
+</obs>
+
+<obs from="407">
+   <direction to="1" val="0.0000" stdev="10.0" />
+   <direction to="2" val="239.4204" stdev="10.0" />
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>

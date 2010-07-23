@@ -1,0 +1,53 @@
+#!/bin/sh
+
+# script for comparing of adjustment results from two versions of gama-local
+# $Id: compare,v 1.2 2004/03/18 17:04:45 cepek Exp $
+
+if ! test $1;
+then
+   echo
+   echo compare adjustment results from two versions of gama
+   echo ====================================================
+   echo
+   echo example
+   echo
+   echo ./compare 1.7.08-svd 1.7.09-gso
+   echo     
+   exit 0
+fi
+
+if [ "`pwd | sed s/.*'\/'//`" = "gama-local" ];
+then
+    cd results
+fi
+
+for n in $(ls *.gkf)
+do
+    if test -f $n-$1;
+    then
+       if test -f $n-$2;
+       then
+          echo
+          echo diff $n-$1 $n-$2 
+          echo
+          diff $n-$1 $n-$2 -B
+       fi
+    fi
+done
+
+echo
+echo -e "**** " $1 ":" $(ls *.gkf-$1 2>/dev/null | wc -l) "files   " \
+                $2 ":" $(ls *.gkf-$2 2>/dev/null | wc -l) "files"
+echo
+
+
+
+
+
+
+
+
+
+
+
+

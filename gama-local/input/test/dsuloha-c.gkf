@@ -1,0 +1,175 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Frantisek Charamza: GEODET/PC, Prirucka uzivatele, Zdiby 1990
+-------------------------------------------------------------------
+priklad: str. 238, dodateb B
+
+varianta: dva pevne body bez prime viditelnost 
+          (test vypoctu pribliznych souradnic pomoci polygonu)
+</description>
+
+<parameters
+   sigma-apr ="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act ="aposteriori"
+/>
+
+<points-observations>
+
+<point id="424" y="644318.242"  x="1055205.414" fix="xy" />
+<point id="413" y="643249.948"  x="1054700.749" fix="xy" />
+
+<point id=  "1" adj="xy" />
+<point id=  "2" adj="xy" />
+<point id="403" adj="xy" />
+<point id="407" adj="xy" />
+<point id="409" adj="xy" />
+<point id="411" adj="xy" />
+<point id="416" adj="xy" />
+<point id="418" adj="xy" />
+<point id="420" adj="xy" />
+<point id="422" adj="xy" />
+
+<!--  ******  priblizne souradnice  ******  -->
+<!--
+     <point id=  "1" y = "644498.590"   x = "1054980.484" />
+     <point id=  "2" y = "643654.101"   x = "1054933.801" />
+     <point id="403" y = "644373.614"   x = "1054612.595" />
+     <point id="407" y = "644025.978"   x = "1054821.167" />
+     <point id="409" y = "643769.621"   x = "1054703.671" />
+     <point id="411" y = "643487.044"   x = "1054614.594" />
+     <point id="413" y = "643249.948"   x = "1054700.749" />
+     <point id="416" y = "643315.192"   x = "1054931.438" />
+     <point id="418" y = "643580.488"   x = "1055216.474" />
+     <point id="420" y = "643814.898"   x = "1055139.901" />
+     <point id="422" y = "644041.463"   x = "1055167.223" />
+     <point id="424" y = "644318.242"   x = "1055205.414" />
+-->
+
+<obs from="1">
+   <direction  to=  "2" val=  "0.0000" stdev="10.0" />
+   <direction  to="422" val= "28.2057" stdev="10.0" />
+   <direction  to="424" val= "60.4906" stdev="10.0" />
+   <direction  to="403" val="324.3662" stdev="10.0" />
+   <direction  to="407" val="382.8182" stdev="10.0" />
+   <distance to=  "2" val= "845.777" stdev="5.0" />
+   <distance to="422" val= "493.793" stdev="5.0" />
+   <distance to="424" val= "288.301" stdev="5.0" />
+   <distance to="403" val= "388.536" stdev="5.0" />
+   <distance to="407" val= "498.750" stdev="5.0" />
+</obs>
+
+<obs from="2">
+   <direction  to=  "1" val=  "0.0000" stdev="10.0" />
+   <direction  to="407" val= "22.2376" stdev="10.0" />
+   <direction  to="409" val= "73.8984" stdev="10.0" />
+   <direction  to="411" val="134.2090" stdev="10.0" />
+   <direction  to="416" val="203.0706" stdev="10.0" />
+   <direction  to="418" val="287.2951" stdev="10.0" />
+   <direction  to="420" val="345.6928" stdev="10.0" />
+   <direction  to="422" val="368.9908" stdev="10.0" />
+   <distance to="407" val= "388.562" stdev="5.0" />
+   <distance to="409" val= "257.498" stdev="5.0" />
+   <distance to="411" val= "360.282" stdev="5.0" />
+   <distance to="416" val= "338.919" stdev="5.0" />
+   <distance to="418" val= "292.094" stdev="5.0" />
+   <distance to="420" val= "261.408" stdev="5.0" />
+   <distance to="422" val= "452.249" stdev="5.0" />
+</obs>
+
+<obs from="403">
+   <direction  to=  "1" val=  "0.0000" stdev="10.0" />
+   <direction  to="407" val="313.5542" stdev="10.0" />
+   <distance to="407" val= "405.403" stdev="5.0" />
+</obs>
+
+<obs from="407">
+   <direction  to=  "1" val=  "0.0000" stdev="10.0" />
+   <direction  to="403" val= "55.1013" stdev="10.0" />
+   <direction  to="409" val="193.3410" stdev="10.0" />
+   <direction  to=  "2" val="239.4204" stdev="10.0" />
+   <direction  to="422" val="323.5443" stdev="10.0" />
+   <distance to="409" val= "281.997" stdev="5.0" />
+   <distance to="422" val= "346.415" stdev="5.0" />
+</obs>
+
+<obs from="409">
+   <direction  to=  "2" val=  "0.0000" stdev="10.0" />
+   <direction  to="407" val="102.2575" stdev="10.0" />
+   <direction  to="411" val="310.1751" stdev="10.0" />
+   <distance to="411" val= "296.281" stdev="5.0" />
+</obs>
+
+<obs from="411">
+   <direction  to=  "2" val=  "0.0000" stdev="10.0" />
+   <direction  to="409" val= "49.8647" stdev="10.0" />
+   <direction  to="413" val="291.4953" stdev="10.0" />
+   <direction  to="416" val="337.6667" stdev="10.0" />
+   <distance to="413" val= "252.266" stdev="5.0" />
+   <distance to="416" val= "360.449" stdev="5.0" />
+</obs>
+
+<obs from="413">
+   <direction  to="411" val=  "0.0000" stdev="10.0" />
+   <direction  to="416" val="295.3582" stdev="10.0" />
+   <distance to="416" val= "239.745" stdev="5.0" />
+</obs>
+
+<obs from="416">
+   <direction  to=  "2" val=  "0.0000" stdev="10.0" />
+   <direction  to="411" val= "68.8065" stdev="10.0" />
+   <direction  to="413" val="117.9922" stdev="10.0" />
+   <direction  to="418" val="348.1606" stdev="10.0" />
+   <distance to="418" val= "389.397" stdev="5.0" />
+</obs>
+
+<obs from="418">
+   <direction  to="2"   val=  "0.0000" stdev="10.0" />
+   <direction  to="416" val= "63.9347" stdev="10.0" />
+   <direction  to="420" val="336.3190" stdev="10.0" />
+   <distance to="420" val= "246.594" stdev="5.0" />
+</obs>
+
+<obs from="420">
+   <direction  to=  "2" val=  "0.0000" stdev="10.0" />
+   <direction  to="418" val= "77.9221" stdev="10.0" />
+   <direction  to="422" val="250.1804" stdev="10.0" />
+   <distance to="422" val= "228.207" stdev="5.0" />
+</obs>
+
+<obs from="422">
+   <direction  to=  "2" val=  "0.0000" stdev="10.0" />
+   <direction  to="420" val= "26.8834" stdev="10.0" />
+   <direction  to="424" val="225.7964" stdev="10.0" />
+   <direction  to=  "1" val="259.2124" stdev="10.0" />
+   <direction  to="407" val="337.3724" stdev="10.0" />
+   <distance to="424" val= "279.405" stdev="5.0" />
+</obs>
+
+<obs from="424">
+   <direction to=  "1" val=  "0.0000" stdev="10.0" />
+   <direction to="422" val="134.2955" stdev="10.0" />
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,84 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+<!-- this file was created by Rocinante 1.0.0 -->
+
+<gama-local version="2.0">
+<network axes-xy = "en" angles="right-handed">
+<description>
+==================================================================
+
+XML input stream of points and observation data for program GaMa
+
+* Five point survey network (Point 2, 3, 4, 5 directions only to 1a)
+* Images captured via elevated monopod 5.6 meters above ground level
+* Equirectangular panorama images created for each node using PTGui
+  stitching software
+* PTGui corrected for FOV, a, b and c lens parameters for each node
+* Distances measured with cloth tape
+* Uni4 Data
+
+==================================================================
+</description>
+
+
+<parameters  sigma-apr = "10.000"
+             conf-pr = "0.950"
+             tol-abs = "10000.000"
+             sigma-act = "aposteriori"
+             update-constrained-coordinates = "yes"
+/>
+
+<points-observations distance-stdev="0.00 0.00 1.00">
+
+<point id="2" x="476648.60000" y="5368157.00000" adj="XY" />
+<point id="3" x="476674.80000" y="5368116.70000" adj="XY" />
+<point id="4" x="476715.30000" y="5368129.80000" adj="XY" />
+<point id="5" x="476685.00000" y="5368148.50000" adj="XY" />
+<point id="1a" adj="XY" />
+
+<obs from="2">
+<direction to="1a" val="0.000000" stdev="300.00" />
+<direction to="5" val="54.733840" stdev="300.00" />
+<direction to="4" val="61.767101" stdev="300.00" />
+<direction to="3" val="97.954902" stdev="300.00" />
+<distance from="2" to="5" val="36.83000" stdev="50.00" />
+<distance from="2" to="4" val="68.04000" stdev="50.00" />
+<distance from="2" to="3" val="48.75000" stdev="50.00" />
+<distance from="2" to="1a" val="41.50000" stdev="50.00" />
+</obs>
+
+<obs from="3">
+<direction to="2" val="0.000000" stdev="300.00" />
+<direction to="1a" val="45.707822" stdev="300.00" />
+<direction to="5" val="54.407296" stdev="300.00" />
+<direction to="4" val="114.859847" stdev="300.00" />
+<distance from="3" to="2" val="48.75000" stdev="50.00" />
+<distance from="3" to="5" val="30.62000" stdev="50.00" />
+<distance from="3" to="4" val="37.57000" stdev="50.00" />
+</obs>
+
+<obs from="4">
+<direction to="3" val="0.000000" stdev="300.00" />
+<direction to="2" val="49.190961" stdev="300.00" />
+<direction to="5" val="57.354567" stdev="300.00" />
+<direction to="1a" val="90.703945" stdev="300.00" />
+<distance from="4" to="3" val="37.57000" stdev="50.00" />
+<distance from="4" to="2" val="68.04000" stdev="50.00" />
+<distance from="4" to="5" val="31.70000" stdev="50.00" />
+</obs>
+
+<obs from="5">
+<direction to="1a" val="0.000000" stdev="300.00" />
+<direction to="4" val="134.550237" stdev="300.00" />
+<direction to="3" val="216.775847" stdev="300.00" />
+<direction to="2" val="319.231301" stdev="300.00" />
+<distance from="5" to="4" val="31.70000" stdev="50.00" />
+<distance from="5" to="3" val="30.62000" stdev="50.00" />
+<distance from="5" to="2" val="36.83000" stdev="50.00" />
+<distance from="5" to="1a" val="32.95000" stdev="50.00" />
+</obs>
+
+</points-observations>
+</network>
+</gama-local>
+

@@ -1,0 +1,1411 @@
+<?xml version='1.0' ?>
+<!DOCTYPE gama-local SYSTEM 'gama-local.dtd'>
+<gama-local version='2.0'>
+<network>
+
+<description>
+gen-test 1.0 :   random seed 1059679131
+</description>
+
+<points-observations>
+
+<point id='1' x='873.38' y='990.90' z='354.49' fix='z'   adj='XY'  />
+<point id='2' x='773.72' y='178.93' z='774.86'           adj='XYZ' />
+<point id='3' x='711.93' y='864.04' z='398.64' fix='xyz' adj='Z'   />
+<point id='4' x='158.53' y='681.56' z='875.99' fix='z'             />
+<point id='5' x='499.34' y='498.31' z='752.58' fix='xyz' adj='Z'   />
+<point id='6' x='320.09' y='882.47' z='822.29' fix='z'             />
+<point id='7' x='284.86' y='595.22' z='219.20'           adj='XYZ' />
+<point id='8' x='727.06' y='942.75' z='981.04'           adj='XY'  />
+<point id='9' x='224.42' y='410.24' z='680.92' fix='z'   adj='XY'  />
+<point id='10' x='780.51' y='460.29' z='277.68'           adj='xyz' />
+<point id='11' x='582.25' y='333.67' z='268.58' fix='z'   adj='XYZ' />
+<point id='12' x='936.73' y='107.38' z='447.51'           adj='z'   />
+<point id='13' x='711.59' y='819.32' z='311.55'           adj='XYZ' />
+<point id='14' x='110.23' y='977.85' z='993.11' fix='xy'  adj='z'   />
+<point id='15' x='986.22' y='477.19' z='491.42'           adj='XY'  />
+<point id='16' x='738.80' y='797.27' z='373.89'           adj='Z'   />
+<point id='17' x='561.08' y='82.13' z='969.11' fix='xy'  adj='XYZ' />
+<point id='18' x='780.28' y='809.20' z='911.85'           adj='XY'  />
+<point id='19' x='761.32' y='33.62' z='322.10' fix='xyz' adj='XYZ' />
+<point id='20' x='442.24' y='814.13' z='782.39' fix='xyz' adj='z'   />
+<point id='21' x='719.92' y='396.37' z='116.05'           adj='xyz' />
+<point id='22' x='988.50' y='333.11' z='223.43'           adj='XYZ' />
+<point id='23' x='436.01' y='44.70' z='42.75' fix='xyz'           />
+<point id='24' x='747.56' y='154.93' z='20.60'           adj='z'   />
+<point id='25' x='740.66' y='141.15' z='497.78'           adj='xyz' />
+<point id='26' x='232.08' y='879.95' z='295.06' fix='z'   adj='XY'  />
+<point id='27' x='605.97' y='441.03' z='377.19' fix='xy'  adj='xy'  />
+<point id='28' x='575.08' y='221.31' z='186.39' fix='z'   adj='XY'  />
+<point id='29' x='486.93' y='982.63' z='220.01' fix='z'   adj='z'   />
+<point id='30' x='809.03' y='424.87' z='34.14'           adj='Z'   />
+<point id='31' x='591.41' y='144.80' z='430.51'           adj='XYZ' />
+<point id='32' x='707.46' y='133.30' z='763.62' fix='z'   adj='xyz' />
+<point id='33' x='930.90' y='569.31' z='808.32'           adj='XY'  />
+<point id='34' x='973.65' y='316.87' z='963.25'           adj='xy'  />
+<point id='35' x='994.24' y='57.53' z='104.40' fix='xy'  adj='xyz' />
+<point id='36' x='492.02' y='289.61' z='984.35'           adj='xy'  />
+<point id='37' x='787.08' y='895.58' z='425.38' fix='z'   adj='xy'  />
+<point id='38' x='164.27' y='470.66' z='646.69' fix='z'   adj='XY'  />
+<point id='39' x='350.66' y='957.60' z='629.33' fix='xyz' adj='xyz' />
+<point id='40' x='570.66' y='766.62' z='54.20' fix='z'             />
+<point id='41' x='604.80' y='358.04' z='199.00' fix='z'   adj='Z'   />
+<point id='42' x='35.31' y='65.50' z='332.29'           adj='Z'   />
+<point id='43' x='798.92' y='996.40' z='901.60' fix='z'   adj='XYZ' />
+<point id='44' x='607.24' y='970.05' z='218.47'           adj='XYZ' />
+<point id='45' x='570.49' y='964.29' z='276.00'           adj='xyz' />
+<point id='46' x='674.88' y='456.32' z='565.61'           adj='z'   />
+<point id='47' x='659.23' y='243.40' z='461.19' fix='xyz' adj='z'   />
+<point id='48' x='84.61' y='407.67' z='931.86'           adj='XYZ' />
+<point id='49' x='731.31' y='758.32' z='889.45' fix='xy'            />
+<point id='50' x='360.63' y='328.99' z='656.08'           adj='Z'   />
+<point id='51' x='414.84' y='933.78' z='14.11' fix='xy'  adj='xyz' />
+<point id='52' x='613.84' y='969.09' z='79.62'                     />
+<point id='53' x='946.13' y='768.02' z='76.02' fix='xyz' adj='z'   />
+<point id='54' x='847.73' y='375.26' z='46.07'           adj='xyz' />
+<point id='55' x='66.20' y='945.74' z='10.36'           adj='XYZ' />
+<point id='56' x='342.20' y='620.63' z='466.67' fix='xyz' adj='XYZ' />
+<point id='57' x='907.81' y='279.86' z='710.07'           adj='XY'  />
+<point id='58' x='369.00' y='364.47' z='117.74'           adj='XY'  />
+<point id='59' x='300.86' y='95.78' z='876.06' fix='xyz' adj='xy'  />
+<point id='60' x='190.32' y='456.41' z='205.05'           adj='xyz' />
+<point id='61' x='846.39' y='871.25' z='138.83'           adj='Z'   />
+<point id='62' x='860.51' y='485.09' z='107.92' fix='z'   adj='XY'  />
+<point id='63' x='940.12' y='431.22' z='875.94'           adj='xy'  />
+<point id='64' x='16.14' y='278.95' z='251.20'           adj='xyz' />
+<point id='65' x='62.21' y='345.15' z='196.94'                     />
+<point id='66' x='72.56' y='687.35' z='817.57' fix='xy'  adj='z'   />
+<point id='67' x='539.24' y='595.16' z='97.42'           adj='XYZ' />
+<point id='68' x='249.31' y='964.16' z='461.89' fix='z'   adj='z'   />
+<point id='69' x='367.04' y='265.03' z='557.67' fix='xy'  adj='xy'  />
+<point id='70' x='243.10' y='455.34' z='14.09' fix='xy'  adj='XYZ' />
+<point id='71' x='448.15' y='301.73' z='885.34' fix='xy'  adj='z'   />
+<point id='72' x='586.98' y='162.24' z='370.42' fix='xy'  adj='xyz' />
+<point id='73' x='694.90' y='102.36' z='801.64'           adj='z'   />
+<point id='74' x='570.84' y='118.50' z='80.59' fix='xy'  adj='xyz' />
+<point id='75' x='822.04' y='180.71' z='425.74' fix='xy'  adj='XY'  />
+<point id='76' x='18.98' y='253.27' z='113.09' fix='xyz' adj='XYZ' />
+<point id='77' x='836.54' y='792.51' z='708.25' fix='z'   adj='z'   />
+<point id='78' x='933.97' y='41.81' z='672.41'           adj='xyz' />
+<point id='79' x='395.86' y='408.86' z='937.44' fix='xy'  adj='xyz' />
+<point id='80' x='953.54' y='651.96' z='392.78' fix='xyz' adj='XYZ' />
+
+<obs from='1'>
+<distance from='1' to='61' val='122.65' stdev='4.0' />
+</obs>
+
+<obs from='1'>
+<s-distance from='1' to='14' val='995.18' stdev='5.0' />
+<s-distance from='1' to='18' val='593.58' stdev='5.0' />
+<s-distance from='1' to='80' val='350.39' stdev='5.0' />
+<s-distance from='1' to='60' val='880.10' stdev='5.0' />
+</obs>
+
+<obs from='2'>
+<distance from='2' to='55' val='1043.35' stdev='4.0' />
+<z-angle from='2' to='34' val='58.0034' stdev='7.0' />
+<distance from='2' to='71' val='347.96' stdev='4.0' />
+</obs>
+
+<height-differences>
+<dh from='2' to='53' val='-698.840' stdev='2.0' />
+<dh from='2' to='27' val='-397.668' stdev='2.0' />
+</height-differences>
+
+<vectors>
+<vec from='60' to='50' dx='170.320' dy='-127.428' dz='451.032' />
+<vec from='56' to='61' dx='504.192' dy='250.625' dz='-327.844' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='3'>
+<s-distance from='3' to='7' val='535.59' stdev='5.0' />
+<direction to='23' val='279.3204' stdev='6.0' />
+<direction to='30' val='313.8522' stdev='6.0' />
+<direction to='25' val='302.5288' stdev='6.0' />
+<dh from='3' to='51' val='-384.525' stdev='2.0' />
+<direction to='79' val='261.3602' stdev='6.0' />
+<direction to='37' val='25.3044' stdev='6.0' />
+<direction to='16' val='324.3544' stdev='6.0' />
+</obs>
+
+<obs from='3'>
+<dh from='3' to='37' val='26.742' stdev='2.0' />
+</obs>
+
+<vectors>
+<vec from='8' to='61' dx='119.327' dy='-71.495' dz='-842.213' />
+<vec from='39' to='78' dx='583.312' dy='-915.783' dz='43.085' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<vectors>
+<vec from='2' to='4' dx='-615.187' dy='502.629' dz='101.134' />
+<vec from='49' to='11' dx='-149.061' dy='-424.656' dz='-620.873' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='4'>
+<z-angle from='4' to='18' val='96.4068' stdev='7.0' />
+<s-distance from='4' to='5' val='406.16' stdev='5.0' />
+<s-distance from='4' to='62' val='1058.92' stdev='5.0' />
+<s-distance from='4' to='20' val='326.84' stdev='5.0' />
+</obs>
+
+<height-differences>
+<dh from='5' to='17' val='216.532' stdev='2.0' />
+<dh from='5' to='6' val='69.711' stdev='2.0' />
+</height-differences>
+
+<height-differences>
+<dh from='5' to='66' val='64.990' stdev='2.0' />
+<dh from='5' to='59' val='123.484' stdev='2.0' />
+<dh from='5' to='16' val='-378.686' stdev='2.0' />
+</height-differences>
+
+<obs from='6'>
+<distance from='6' to='37' val='467.18' stdev='4.0' />
+<direction to='26' val='201.8228' stdev='6.0' />
+<direction to='36' val='317.9697' stdev='6.0' />
+<direction to='40' val='372.4308' stdev='6.0' />
+<direction to='45' val='20.1064' stdev='6.0' />
+<z-angle from='6' to='51' val='191.5619' stdev='7.0' />
+<dh from='6' to='20' val='-39.901' stdev='2.0' />
+</obs>
+
+<obs from='6'>
+<s-distance from='6' to='2' val='838.45' stdev='5.0' />
+<z-angle from='6' to='24' val='148.3702' stdev='7.0' />
+<z-angle from='6' to='64' val='144.6691' stdev='7.0' />
+<direction to='75' val='339.5278' stdev='6.0' />
+<direction to='54' val='351.2566' stdev='6.0' />
+<direction to='43' val='14.8707' stdev='6.0' />
+</obs>
+
+<obs from='7'>
+<s-distance from='7' to='64' val='416.25' stdev='5.0' />
+<distance from='7' to='3' val='504.63' stdev='4.0' />
+<direction to='80' val='5.3893' stdev='6.0' />
+<direction to='10' val='383.0795' stdev='6.0' />
+<direction to='23' val='317.0590' stdev='6.0' />
+<direction to='50' val='317.6530' stdev='6.0' />
+<direction to='45' val='58.0707' stdev='6.0' />
+<direction to='24' val='351.5797' stdev='6.0' />
+</obs>
+
+<obs from='7'>
+<dh from='7' to='19' val='102.900' stdev='2.0' />
+<z-angle from='7' to='62' val='111.9445' stdev='7.0' />
+</obs>
+
+<obs from='8'>
+<distance from='8' to='32' val='809.69' stdev='4.0' />
+</obs>
+
+<height-differences>
+<dh from='8' to='75' val='-555.305' stdev='2.0' />
+</height-differences>
+
+<coordinates>
+<point id='24' z='20.596' />
+<point id='56' x='342.200' y='620.626' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='9'>
+<distance from='9' to='2' val='596.01' stdev='4.0' />
+<s-distance from='9' to='17' val='551.41' stdev='5.0' />
+<dh from='9' to='23' val='-638.168' stdev='2.0' />
+<distance from='9' to='29' val='629.72' stdev='4.0' />
+</obs>
+
+<coordinates>
+<point id='52' z='79.617' />
+<point id='53' x='946.130' y='768.017' z='76.017' />
+<cov-mat dim='4' band='3'>
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='10'>
+<direction to='5' val='191.4426' stdev='6.0' />
+<direction to='32' val='286.0095' stdev='6.0' />
+<direction to='31' val='265.6262' stdev='6.0' />
+<direction to='67' val='167.5496' stdev='6.0' />
+<z-angle from='10' to='70' val='129.0299' stdev='7.0' />
+</obs>
+
+<obs from='10'>
+<s-distance from='10' to='76' val='806.15' stdev='5.0' />
+<distance from='10' to='62' val='83.76' stdev='4.0' />
+<direction to='1' val='88.9692' stdev='6.0' />
+<direction to='12' val='326.5318' stdev='6.0' />
+<direction to='79' val='208.4624' stdev='6.0' />
+<z-angle from='10' to='40' val='134.4911' stdev='7.0' />
+</obs>
+
+<obs from='11'>
+<z-angle from='11' to='2' val='28.8128' stdev='7.0' />
+</obs>
+
+<obs from='12'>
+<direction to='62' val='112.6780' stdev='6.0' />
+<direction to='76' val='189.9641' stdev='6.0' />
+<dh from='12' to='7' val='-228.315' stdev='2.0' />
+</obs>
+
+<height-differences>
+<dh from='12' to='43' val='454.092' stdev='2.0' />
+<dh from='12' to='59' val='428.549' stdev='2.0' />
+</height-differences>
+
+<obs from='13'>
+<direction to='36' val='274.9840' stdev='6.0' />
+<direction to='58' val='258.9035' stdev='6.0' />
+<direction to='78' val='317.7346' stdev='6.0' />
+<direction to='63' val='333.8795' stdev='6.0' />
+<s-distance from='13' to='73' val='868.61' stdev='5.0' />
+<s-distance from='13' to='74' val='751.19' stdev='5.0' />
+<distance from='13' to='80' val='294.18' stdev='4.0' />
+</obs>
+
+<obs from='14'>
+<distance from='14' to='61' val='743.84' stdev='4.0' />
+<z-angle from='14' to='79' val='105.5522' stdev='7.0' />
+</obs>
+
+<vectors>
+<vec from='46' to='55' dx='-608.682' dy='489.425' dz='-555.254' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<coordinates>
+<point id='79' z='937.440' />
+<point id='38' x='164.269' y='470.663' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='16'>
+<direction to='40' val='211.4795' stdev='6.0' />
+<direction to='20' val='196.3861' stdev='6.0' />
+<s-distance from='16' to='19' val='765.74' stdev='5.0' />
+<s-distance from='16' to='65' val='832.77' stdev='5.0' />
+<direction to='24' val='300.8682' stdev='6.0' />
+<direction to='76' val='241.2002' stdev='6.0' />
+</obs>
+
+<coordinates>
+<point id='6' x='320.089' y='882.470' />
+<cov-mat dim='2' band='1'>
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='17'>
+<distance from='17' to='70' val='490.30' stdev='4.0' />
+<s-distance from='17' to='79' val='367.49' stdev='5.0' />
+<direction to='34' val='32.9313' stdev='6.0' />
+<direction to='2' val='27.1962' stdev='6.0' />
+</obs>
+
+<vectors>
+<vec from='77' to='21' dx='-116.623' dy='-396.133' dz='-592.197' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<coordinates>
+<point id='55' x='66.201' y='945.742' />
+<cov-mat dim='2' band='1'>
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='6' x='320.089' y='882.470' z='822.286' />
+<point id='42' x='35.308' y='65.502' z='332.295' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='19'>
+<distance from='19' to='64' val='784.53' stdev='4.0' />
+<distance from='19' to='18' val='775.81' stdev='4.0' />
+<s-distance from='19' to='39' val='1056.77' stdev='5.0' />
+<distance from='19' to='16' val='763.98' stdev='4.0' />
+</obs>
+
+<obs from='19'>
+<dh from='19' to='18' val='589.757' stdev='2.0' />
+<z-angle from='19' to='23' val='145.1516' stdev='7.0' />
+</obs>
+
+<obs from='19'>
+<distance from='19' to='47' val='233.30' stdev='4.0' />
+<distance from='19' to='69' val='457.17' stdev='4.0' />
+</obs>
+
+<coordinates>
+<point id='6' z='822.286' />
+<point id='29' x='486.932' y='982.634' z='220.008' />
+<cov-mat dim='4' band='3'>
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='64' z='251.197' />
+<cov-mat dim='1' band='0'>
+25
+</cov-mat>
+</coordinates>
+
+<obs from='21'>
+<s-distance from='21' to='20' val='834.04' stdev='5.0' />
+<direction to='8' val='99.1677' stdev='6.0' />
+<direction to='67' val='146.9655' stdev='6.0' />
+<direction to='10' val='51.7036' stdev='6.0' />
+<direction to='74' val='268.6513' stdev='6.0' />
+<s-distance from='21' to='35' val='436.12' stdev='5.0' />
+</obs>
+
+<height-differences>
+<dh from='21' to='47' val='345.143' stdev='2.0' />
+<dh from='21' to='54' val='-69.986' stdev='2.0' />
+</height-differences>
+
+<obs from='22'>
+<dh from='22' to='11' val='45.147' stdev='2.0' />
+</obs>
+
+<obs from='22'>
+<s-distance from='22' to='15' val='304.27' stdev='5.0' />
+<s-distance from='22' to='1' val='680.53' stdev='5.0' />
+<z-angle from='22' to='54' val='155.9550' stdev='7.0' />
+<direction to='14' val='159.6862' stdev='6.0' />
+<direction to='47' val='216.9339' stdev='6.0' />
+<direction to='21' val='185.2726' stdev='6.0' />
+<direction to='47' val='216.9339' stdev='6.0' />
+</obs>
+
+<coordinates>
+<point id='49' x='731.307' y='758.322' />
+<cov-mat dim='2' band='1'>
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='26' z='295.056' />
+<point id='19' z='322.096' />
+<cov-mat dim='2' band='1'>
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<vectors>
+<vec from='56' to='34' dx='631.448' dy='-303.760' dz='496.572' />
+<vec from='74' to='54' dx='276.890' dy='256.753' dz='-34.523' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='25'>
+<direction to='37' val='96.0881' stdev='6.0' />
+<direction to='16' val='100.1811' stdev='6.0' />
+<direction to='6' val='132.8530' stdev='6.0' />
+<direction to='70' val='164.1436' stdev='6.0' />
+</obs>
+
+<obs from='26'>
+<distance from='26' to='10' val='690.57' stdev='4.0' />
+<direction to='33' val='373.3707' stdev='6.0' />
+<direction to='61' val='399.0986' stdev='6.0' />
+<direction to='49' val='384.7862' stdev='6.0' />
+<z-angle from='26' to='2' val='68.3997' stdev='7.0' />
+<s-distance from='26' to='12' val='1056.71' stdev='5.0' />
+<dh from='26' to='67' val='-197.632' stdev='2.0' />
+</obs>
+
+<vectors>
+<vec from='1' to='39' dx='-522.721' dy='-33.303' dz='274.839' />
+<vec from='25' to='11' dx='-158.418' dy='192.513' dz='-229.201' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='26'>
+<direction to='43' val='12.8991' stdev='6.0' />
+<direction to='66' val='255.9631' stdev='6.0' />
+<direction to='69' val='313.7543' stdev='6.0' />
+<s-distance from='26' to='21' val='709.84' stdev='5.0' />
+<dh from='26' to='33' val='513.260' stdev='2.0' />
+</obs>
+
+<coordinates>
+<point id='22' x='988.501' y='333.108' />
+<point id='11' x='582.246' y='333.665' z='268.580' />
+<cov-mat dim='5' band='4'>
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='13' x='711.592' y='819.316' z='311.546' />
+<point id='17' x='561.083' y='82.133' />
+<cov-mat dim='5' band='4'>
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='27'>
+<s-distance from='27' to='78' val='595.08' stdev='5.0' />
+<direction to='79' val='209.6740' stdev='6.0' />
+<direction to='62' val='10.9101' stdev='6.0' />
+<direction to='10' val='6.9956' stdev='6.0' />
+<direction to='61' val='67.5579' stdev='6.0' />
+<direction to='52' val='99.0520' stdev='6.0' />
+<direction to='71' val='246.0362' stdev='6.0' />
+</obs>
+
+<obs from='28'>
+<s-distance from='28' to='75' val='346.31' stdev='5.0' />
+<direction to='60' val='165.0822' stdev='6.0' />
+<direction to='26' val='130.5656' stdev='6.0' />
+<direction to='60' val='165.0822' stdev='6.0' />
+</obs>
+
+<obs from='28'>
+<dh from='28' to='6' val='635.900' stdev='2.0' />
+<dh from='28' to='54' val='-140.321' stdev='2.0' />
+<dh from='28' to='26' val='108.670' stdev='2.0' />
+</obs>
+
+<height-differences>
+<dh from='28' to='69' val='371.287' stdev='2.0' />
+<dh from='28' to='80' val='206.396' stdev='2.0' />
+</height-differences>
+
+<height-differences>
+<dh from='29' to='22' val='3.425' stdev='2.0' />
+<dh from='29' to='5' val='532.567' stdev='2.0' />
+<dh from='29' to='55' val='-209.651' stdev='2.0' />
+<dh from='29' to='69' val='337.665' stdev='2.0' />
+<dh from='29' to='20' val='562.377' stdev='2.0' />
+</height-differences>
+
+<obs from='29'>
+<distance from='29' to='2' val='853.34' stdev='4.0' />
+<dh from='29' to='73' val='581.631' stdev='2.0' />
+<s-distance from='29' to='54' val='727.56' stdev='5.0' />
+</obs>
+
+<obs from='30'>
+<z-angle from='30' to='51' val='101.9794' stdev='7.0' />
+</obs>
+
+<obs from='30'>
+<z-angle from='30' to='10' val='11.7512' stdev='7.0' />
+<distance from='30' to='74' val='388.07' stdev='4.0' />
+<distance from='30' to='13' val='406.30' stdev='4.0' />
+<dh from='30' to='19' val='287.960' stdev='2.0' />
+</obs>
+
+<obs from='31'>
+<direction to='53' val='67.0589' stdev='6.0' />
+<direction to='59' val='210.6398' stdev='6.0' />
+<direction to='29' val='107.8981' stdev='6.0' />
+<direction to='71' val='147.1023' stdev='6.0' />
+<direction to='65' val='176.9597' stdev='6.0' />
+</obs>
+
+<obs from='31'>
+<dh from='31' to='65' val='-233.569' stdev='2.0' />
+<direction to='56' val='130.7145' stdev='6.0' />
+<direction to='1' val='79.5216' stdev='6.0' />
+<direction to='40' val='102.1236' stdev='6.0' />
+</obs>
+
+<coordinates>
+<point id='68' z='461.895' />
+<cov-mat dim='1' band='0'>
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='34' z='963.246' />
+<point id='36' x='492.025' y='289.612' z='984.348' />
+<point id='56' x='342.200' y='620.626' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='31' z='430.509' />
+<cov-mat dim='1' band='0'>
+25
+</cov-mat>
+</coordinates>
+
+<obs from='34'>
+<distance from='34' to='49' val='503.60' stdev='4.0' />
+</obs>
+
+<obs from='35'>
+<distance from='35' to='57' val='238.54' stdev='4.0' />
+<direction to='75' val='160.4707' stdev='6.0' />
+<direction to='38' val='170.5971' stdev='6.0' />
+<direction to='10' val='131.0602' stdev='6.0' />
+</obs>
+
+<vectors>
+<vec from='45' to='14' dx='-460.254' dy='13.554' dz='717.108' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<height-differences>
+<dh from='36' to='73' val='-182.709' stdev='2.0' />
+</height-differences>
+
+<obs from='36'>
+<direction to='5' val='97.7698' stdev='6.0' />
+<direction to='55' val='136.6481' stdev='6.0' />
+</obs>
+
+<height-differences>
+<dh from='37' to='63' val='450.559' stdev='2.0' />
+<dh from='37' to='39' val='203.947' stdev='2.0' />
+<dh from='37' to='50' val='230.696' stdev='2.0' />
+</height-differences>
+
+<obs from='37'>
+<direction to='18' val='294.9980' stdev='6.0' />
+<direction to='14' val='192.3005' stdev='6.0' />
+<distance from='37' to='79' val='624.46' stdev='4.0' />
+<direction to='34' val='319.8537' stdev='6.0' />
+<direction to='5' val='260.0938' stdev='6.0' />
+</obs>
+
+<vectors>
+<vec from='53' to='40' dx='-375.466' dy='-1.393' dz='-21.814' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='39'>
+<s-distance from='39' to='25' val='914.32' stdev='5.0' />
+</obs>
+
+<obs from='39'>
+<dh from='39' to='49' val='260.125' stdev='2.0' />
+<dh from='39' to='27' val='-252.139' stdev='2.0' />
+<direction to='62' val='352.4188' stdev='6.0' />
+<direction to='68' val='195.8793' stdev='6.0' />
+<direction to='16' val='375.0634' stdev='6.0' />
+<direction to='67' val='330.5429' stdev='6.0' />
+<direction to='45' val='1.9386' stdev='6.0' />
+</obs>
+
+<obs from='40'>
+<direction to='11' val='301.7026' stdev='6.0' />
+<direction to='64' val='245.9222' stdev='6.0' />
+<direction to='27' val='306.8768' stdev='6.0' />
+<dh from='40' to='53' val='21.814' stdev='2.0' />
+<distance from='40' to='24' val='636.76' stdev='4.0' />
+<direction to='56' val='236.2003' stdev='6.0' />
+<direction to='3' val='38.4309' stdev='6.0' />
+<direction to='34' val='346.5116' stdev='6.0' />
+<direction to='59' val='275.6566' stdev='6.0' />
+<direction to='27' val='306.8768' stdev='6.0' />
+</obs>
+
+<height-differences>
+<dh from='41' to='72' val='171.425' stdev='2.0' />
+<dh from='41' to='40' val='-144.796' stdev='2.0' />
+<dh from='41' to='52' val='-119.381' stdev='2.0' />
+<dh from='41' to='61' val='-60.168' stdev='2.0' />
+</height-differences>
+
+<obs from='41'>
+<direction to='54' val='4.5048' stdev='6.0' />
+<direction to='62' val='29.3562' stdev='6.0' />
+<direction to='76' val='211.2661' stdev='6.0' />
+<direction to='19' val='328.6180' stdev='6.0' />
+<dh from='41' to='26' val='96.058' stdev='2.0' />
+</obs>
+
+<obs from='41'>
+<direction to='24' val='339.0026' stdev='6.0' />
+<direction to='52' val='99.0587' stdev='6.0' />
+<direction to='57' val='383.9252' stdev='6.0' />
+<s-distance from='41' to='57' val='599.27' stdev='5.0' />
+</obs>
+
+<obs from='42'>
+<s-distance from='42' to='28' val='580.45' stdev='5.0' />
+<s-distance from='42' to='12' val='909.72' stdev='5.0' />
+</obs>
+
+<coordinates>
+<point id='78' x='933.967' y='41.813' />
+<point id='11' z='268.580' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='43'>
+<z-angle from='43' to='27' val='146.3687' stdev='7.0' />
+<direction to='7' val='242.1876' stdev='6.0' />
+<direction to='63' val='315.5855' stdev='6.0' />
+<direction to='50' val='263.0080' stdev='6.0' />
+</obs>
+
+<vectors>
+<vec from='39' to='75' dx='471.384' dy='-776.887' dz='-203.590' />
+<vec from='9' to='35' dx='769.819' dy='-352.713' dz='-576.519' />
+<vec from='78' to='65' dx='-871.762' dy='303.337' dz='-475.474' />
+<cov-mat dim='9' band='8'>
+25 1 -1 1 -1 1 -1 1 -1
+25 1 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</vectors>
+
+<coordinates>
+<point id='25' x='740.664' y='141.153' z='497.781' />
+<point id='1' z='354.489' />
+<point id='66' z='817.565' />
+<cov-mat dim='5' band='4'>
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<height-differences>
+<dh from='44' to='32' val='545.147' stdev='2.0' />
+<dh from='44' to='31' val='212.040' stdev='2.0' />
+</height-differences>
+
+<vectors>
+<vec from='37' to='46' dx='-112.197' dy='-439.267' dz='140.229' />
+<vec from='52' to='12' dx='322.899' dy='-861.710' dz='367.894' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='45'>
+<dh from='45' to='1' val='78.491' stdev='2.0' />
+</obs>
+
+<height-differences>
+<dh from='45' to='56' val='190.675' stdev='2.0' />
+<dh from='45' to='42' val='56.296' stdev='2.0' />
+</height-differences>
+
+<obs from='46'>
+<distance from='46' to='63' val='266.42' stdev='4.0' />
+<direction to='7' val='178.2194' stdev='6.0' />
+<direction to='51' val='131.7492' stdev='6.0' />
+<direction to='71' val='238.0948' stdev='6.0' />
+<direction to='3' val='94.2308' stdev='6.0' />
+<distance from='46' to='15' val='312.04' stdev='4.0' />
+</obs>
+
+<obs from='47'>
+<direction to='3' val='94.6070' stdev='6.0' />
+<direction to='55' val='144.6404' stdev='6.0' />
+<s-distance from='47' to='41' val='291.29' stdev='5.0' />
+<z-angle from='47' to='23' val='160.5181' stdev='7.0' />
+</obs>
+
+<height-differences>
+<dh from='47' to='15' val='30.224' stdev='2.0' />
+</height-differences>
+
+<obs from='47'>
+<z-angle from='47' to='36' val='20.3837' stdev='7.0' />
+<direction to='12' val='370.9875' stdev='6.0' />
+<direction to='77' val='80.1159' stdev='6.0' />
+<direction to='80' val='60.2594' stdev='6.0' />
+<direction to='39' val='125.9636' stdev='6.0' />
+<direction to='54' val='38.8594' stdev='6.0' />
+<distance from='47' to='66' val='735.71' stdev='4.0' />
+<distance from='47' to='59' val='387.58' stdev='4.0' />
+</obs>
+
+<height-differences>
+<dh from='48' to='78' val='-259.444' stdev='2.0' />
+<dh from='48' to='74' val='-851.269' stdev='2.0' />
+<dh from='48' to='9' val='-250.940' stdev='2.0' />
+<dh from='48' to='3' val='-533.218' stdev='2.0' />
+</height-differences>
+
+<vectors>
+<vec from='12' to='80' dx='16.801' dy='544.578' dz='-54.729' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='50'>
+<dh from='50' to='80' val='-263.295' stdev='2.0' />
+<direction to='14' val='123.4469' stdev='6.0' />
+<direction to='52' val='76.0203' stdev='6.0' />
+<direction to='54' val='6.0294' stdev='6.0' />
+<direction to='20' val='89.3908' stdev='6.0' />
+</obs>
+
+<height-differences>
+<dh from='50' to='49' val='233.376' stdev='2.0' />
+<dh from='50' to='4' val='219.914' stdev='2.0' />
+<dh from='50' to='67' val='-558.654' stdev='2.0' />
+</height-differences>
+
+<obs from='51'>
+<distance from='51' to='68' val='168.30' stdev='4.0' />
+<direction to='38' val='268.4275' stdev='6.0' />
+<direction to='74' val='312.0363' stdev='6.0' />
+</obs>
+
+<coordinates>
+<point id='66' z='817.565' />
+<point id='11' x='582.246' y='333.665' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<vectors>
+<vec from='45' to='55' dx='-504.284' dy='-18.550' dz='-265.642' />
+<vec from='43' to='74' dx='-228.082' dy='-877.897' dz='-821.015' />
+<vec from='61' to='3' dx='-134.458' dy='-7.215' dz='259.810' />
+<cov-mat dim='9' band='8'>
+25 1 -1 1 -1 1 -1 1 -1
+25 1 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</vectors>
+
+<obs from='52'>
+<dh from='52' to='8' val='901.426' stdev='2.0' />
+<direction to='70' val='260.2057' stdev='6.0' />
+<direction to='1' val='5.3362' stdev='6.0' />
+<direction to='30' val='321.9236' stdev='6.0' />
+<dh from='52' to='41' val='119.381' stdev='2.0' />
+<distance from='52' to='44' val='6.66' stdev='4.0' />
+<dh from='52' to='6' val='742.669' stdev='2.0' />
+</obs>
+
+<obs from='53'>
+<z-angle from='53' to='37' val='33.6307' stdev='7.0' />
+<direction to='64' val='230.8214' stdev='6.0' />
+<direction to='60' val='224.8946' stdev='6.0' />
+</obs>
+
+<obs from='53'>
+<dh from='53' to='6' val='746.269' stdev='2.0' />
+<direction to='22' val='306.1828' stdev='6.0' />
+<direction to='62' val='281.2918' stdev='6.0' />
+<direction to='5' val='234.5747' stdev='6.0' />
+<direction to='40' val='200.2362' stdev='6.0' />
+</obs>
+
+<coordinates>
+<point id='53' z='76.017' />
+<point id='48' z='931.857' />
+<point id='18' x='780.279' y='809.197' />
+<cov-mat dim='4' band='3'>
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<height-differences>
+<dh from='54' to='6' val='776.221' stdev='2.0' />
+<dh from='54' to='7' val='173.131' stdev='2.0' />
+<dh from='54' to='37' val='379.316' stdev='2.0' />
+<dh from='54' to='63' val='829.875' stdev='2.0' />
+<dh from='54' to='52' val='33.552' stdev='2.0' />
+</height-differences>
+
+<vectors>
+<vec from='11' to='34' dx='391.402' dy='-16.800' dz='694.666' />
+<vec from='53' to='49' dx='-214.823' dy='-9.695' dz='813.436' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='55'>
+<distance from='55' to='14' val='54.49' stdev='4.0' />
+</obs>
+
+<height-differences>
+<dh from='56' to='18' val='445.180' stdev='2.0' />
+</height-differences>
+
+<coordinates>
+<point id='44' z='218.469' />
+<point id='20' x='442.240' y='814.127' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<height-differences>
+<dh from='56' to='61' val='-327.844' stdev='2.0' />
+<dh from='56' to='23' val='-423.924' stdev='2.0' />
+</height-differences>
+
+<vectors>
+<vec from='50' to='42' dx='-325.327' dy='-263.483' dz='-323.782' />
+<vec from='34' to='76' dx='-954.669' dy='-63.595' dz='-850.158' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='57'>
+<distance from='57' to='73' val='277.19' stdev='4.0' />
+<s-distance from='57' to='34' val='264.20' stdev='5.0' />
+</obs>
+
+<coordinates>
+<point id='44' z='218.469' />
+<cov-mat dim='1' band='0'>
+25
+</cov-mat>
+</coordinates>
+
+<obs from='58'>
+<z-angle from='58' to='18' val='41.4846' stdev='7.0' />
+<direction to='63' val='7.4064' stdev='6.0' />
+<direction to='7' val='122.2615' stdev='6.0' />
+<direction to='55' val='130.5739' stdev='6.0' />
+<direction to='71' val='357.3291' stdev='6.0' />
+<direction to='11' val='390.8662' stdev='6.0' />
+<s-distance from='58' to='17' val='917.30' stdev='5.0' />
+<dh from='58' to='43' val='783.865' stdev='2.0' />
+</obs>
+
+<obs from='59'>
+<s-distance from='59' to='27' val='679.09' stdev='5.0' />
+<z-angle from='59' to='57' val='116.2954' stdev='7.0' />
+</obs>
+
+<coordinates>
+<point id='16' x='738.797' y='797.275' />
+<cov-mat dim='2' band='1'>
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='60'>
+<z-angle from='60' to='70' val='182.8267' stdev='7.0' />
+</obs>
+
+<vectors>
+<vec from='9' to='78' dx='709.542' dy='-368.430' dz='-8.505' />
+<vec from='49' to='57' dx='176.503' dy='-478.464' dz='-179.382' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='62'>
+<distance from='62' to='57' val='210.61' stdev='4.0' />
+<dh from='62' to='15' val='383.496' stdev='2.0' />
+</obs>
+
+<obs from='62'>
+<dh from='62' to='37' val='317.458' stdev='2.0' />
+<s-distance from='62' to='26' val='765.41' stdev='5.0' />
+<z-angle from='62' to='32' val='33.7015' stdev='7.0' />
+<z-angle from='62' to='80' val='37.6106' stdev='7.0' />
+</obs>
+
+<height-differences>
+<dh from='63' to='75' val='-450.202' stdev='2.0' />
+<dh from='63' to='58' val='-758.203' stdev='2.0' />
+</height-differences>
+
+<vectors>
+<vec from='57' to='61' dx='-61.418' dy='591.393' dz='-571.241' />
+<vec from='47' to='70' dx='-416.128' dy='211.945' dz='-447.108' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<coordinates>
+<point id='47' x='659.232' y='243.397' />
+<point id='56' x='342.200' y='620.626' z='466.674' />
+<cov-mat dim='5' band='4'>
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<vectors>
+<vec from='56' to='37' dx='444.881' dy='274.958' dz='-41.292' />
+<vec from='42' to='10' dx='745.197' dy='394.787' dz='-54.613' />
+<vec from='39' to='18' dx='429.624' dy='-148.398' dz='282.525' />
+<cov-mat dim='9' band='8'>
+25 1 -1 1 -1 1 -1 1 -1
+25 1 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</vectors>
+
+<coordinates>
+<point id='21' z='116.051' />
+<point id='3' x='711.934' y='864.035' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='15' x='986.222' y='477.185' z='491.419' />
+<point id='56' z='466.674' />
+<point id='32' x='707.465' y='133.297' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<vectors>
+<vec from='61' to='4' dx='-687.862' dy='-189.691' dz='737.161' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='66'>
+<distance from='66' to='72' val='735.10' stdev='4.0' />
+<direction to='47' val='358.7600' stdev='6.0' />
+<direction to='42' val='296.1907' stdev='6.0' />
+<direction to='45' val='32.3139' stdev='6.0' />
+<direction to='39' val='49.0889' stdev='6.0' />
+<direction to='21' val='373.1077' stdev='6.0' />
+<direction to='11' val='361.3801' stdev='6.0' />
+<direction to='71' val='349.1613' stdev='6.0' />
+<direction to='45' val='32.3139' stdev='6.0' />
+</obs>
+
+<vectors>
+<vec from='39' to='67' dx='188.580' dy='-362.435' dz='-531.905' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='67'>
+<distance from='67' to='79' val='235.08' stdev='4.0' />
+<dh from='67' to='15' val='393.995' stdev='2.0' />
+</obs>
+
+<obs from='67'>
+<z-angle from='67' to='57' val='42.6322' stdev='7.0' />
+<dh from='67' to='35' val='6.975' stdev='2.0' />
+<z-angle from='67' to='80' val='60.8514' stdev='7.0' />
+</obs>
+
+<obs from='68'>
+<direction to='18' val='381.9220' stdev='6.0' />
+<direction to='48' val='281.6823' stdev='6.0' />
+<direction to='62' val='357.6772' stdev='6.0' />
+<direction to='26' val='287.1567' stdev='6.0' />
+<direction to='18' val='381.9220' stdev='6.0' />
+<direction to='66' val='263.8245' stdev='6.0' />
+<direction to='76' val='280.0531' stdev='6.0' />
+</obs>
+
+<obs from='68'>
+<dh from='68' to='10' val='-184.214' stdev='2.0' />
+<distance from='68' to='22' val='971.93' stdev='4.0' />
+</obs>
+
+<obs from='69'>
+<direction to='45' val='81.9760' stdev='6.0' />
+<direction to='3' val='66.7423' stdev='6.0' />
+<direction to='66' val='138.7641' stdev='6.0' />
+<direction to='70' val='136.7486' stdev='6.0' />
+<direction to='67' val='69.3937' stdev='6.0' />
+<direction to='37' val='62.5900' stdev='6.0' />
+<dh from='69' to='60' val='-352.628' stdev='2.0' />
+<dh from='69' to='70' val='-543.587' stdev='2.0' />
+</obs>
+
+<vectors>
+<vec from='43' to='14' dx='-688.693' dy='-18.554' dz='91.503' />
+<vec from='4' to='5' dx='340.809' dy='-183.247' dz='-123.416' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<coordinates>
+<point id='72' z='370.423' />
+<cov-mat dim='1' band='0'>
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='1' x='873.376' y='990.899' />
+<point id='74' z='80.588' />
+<cov-mat dim='3' band='2'>
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<coordinates>
+<point id='53' x='946.130' y='768.017' z='76.017' />
+<point id='67' z='97.423' />
+<point id='28' z='186.386' />
+<cov-mat dim='5' band='4'>
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</coordinates>
+
+<vectors>
+<vec from='7' to='34' dx='688.789' dy='-278.352' dz='744.050' />
+<vec from='71' to='67' dx='91.087' dy='293.426' dz='-787.914' />
+<cov-mat dim='6' band='5'>
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</vectors>
+
+<obs from='73'>
+<dh from='73' to='10' val='-523.958' stdev='2.0' />
+<z-angle from='73' to='74' val='189.0633' stdev='7.0' />
+</obs>
+
+<obs from='73'>
+<z-angle from='73' to='9' val='113.4642' stdev='7.0' />
+<s-distance from='73' to='1' val='1010.59' stdev='5.0' />
+<dh from='73' to='47' val='-340.445' stdev='2.0' />
+</obs>
+
+<obs from='73'>
+<z-angle from='73' to='47' val='174.2918' stdev='7.0' />
+<direction to='18' val='92.3475' stdev='6.0' />
+<direction to='46' val='103.5967' stdev='6.0' />
+<direction to='63' val='59.2095' stdev='6.0' />
+<direction to='66' val='151.9690' stdev='6.0' />
+<dh from='73' to='16' val='-427.750' stdev='2.0' />
+<z-angle from='73' to='78' val='130.7274' stdev='7.0' />
+<s-distance from='73' to='41' val='660.81' stdev='5.0' />
+</obs>
+
+<height-differences>
+<dh from='74' to='32' val='683.028' stdev='2.0' />
+</height-differences>
+
+<obs from='74'>
+<z-angle from='74' to='29' val='89.8633' stdev='7.0' />
+</obs>
+
+<coordinates>
+<point id='78' x='933.967' y='41.813' z='672.413' />
+<point id='43' x='798.924' y='996.400' z='901.603' />
+<point id='12' z='447.511' />
+<cov-mat dim='7' band='6'>
+25 1 -1 1 -1 1 -1
+25 1 -1 1 -1 1
+25 -1 1 -1 1
+25 -1 1 -1
+25 1 -1
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<obs from='75'>
+<direction to='56' val='152.7615' stdev='6.0' />
+<direction to='32' val='224.9781' stdev='6.0' />
+<direction to='64' val='192.2776' stdev='6.0' />
+<direction to='27' val='144.1027' stdev='6.0' />
+<dh from='75' to='40' val='-371.536' stdev='2.0' />
+</obs>
+
+<obs from='76'>
+<dh from='76' to='22' val='110.345' stdev='2.0' />
+<direction to='5' val='30.0301' stdev='6.0' />
+<direction to='13' val='43.6198' stdev='6.0' />
+<direction to='59' val='367.5637' stdev='6.0' />
+<direction to='4' val='79.9474' stdev='6.0' />
+<direction to='12' val='389.9641' stdev='6.0' />
+<direction to='32' val='389.0167' stdev='6.0' />
+<direction to='17' val='380.5328' stdev='6.0' />
+<direction to='56' val='54.0631' stdev='6.0' />
+<direction to='59' val='367.5637' stdev='6.0' />
+<direction to='53' val='32.2652' stdev='6.0' />
+<direction to='50' val='13.8838' stdev='6.0' />
+<direction to='38' val='62.4932' stdev='6.0' />
+<direction to='15' val='14.4825' stdev='6.0' />
+<distance from='76' to='8' val='988.31' stdev='4.0' />
+</obs>
+
+<obs from='77'>
+<direction to='20' val='196.5127' stdev='6.0' />
+<direction to='42' val='246.9101' stdev='6.0' />
+<distance from='77' to='71' val='625.87' stdev='4.0' />
+<dh from='77' to='6' val='114.038' stdev='2.0' />
+</obs>
+
+<coordinates>
+<point id='14' z='993.106' />
+<cov-mat dim='1' band='0'>
+25
+</cov-mat>
+</coordinates>
+
+<vectors>
+<vec from='49' to='51' dx='-316.469' dy='175.463' dz='-875.339' />
+<vec from='41' to='69' dx='-237.755' dy='-93.011' dz='358.675' />
+<vec from='45' to='56' dx='-228.286' dy='-343.666' dz='190.675' />
+<cov-mat dim='9' band='8'>
+25 1 -1 1 -1 1 -1 1 -1
+25 1 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1 1
+25 -1 1 -1 1 -1
+25 1 -1 1 -1
+25 1 -1 1
+25 -1 1
+25 -1
+25
+</cov-mat>
+</vectors>
+
+<obs from='78'>
+<direction to='14' val='145.9430' stdev='6.0' />
+<direction to='33' val='100.3704' stdev='6.0' />
+<direction to='63' val='98.9937' stdev='6.0' />
+<direction to='23' val='199.6310' stdev='6.0' />
+<direction to='31' val='181.4083' stdev='6.0' />
+</obs>
+
+<obs from='78'>
+<distance from='78' to='42' val='898.97' stdev='4.0' />
+<s-distance from='78' to='31' val='431.82' stdev='5.0' />
+<distance from='78' to='39' val='1085.78' stdev='4.0' />
+</obs>
+
+<obs from='79'>
+<dh from='79' to='26' val='-642.384' stdev='2.0' />
+<direction to='33' val='18.5482' stdev='6.0' />
+<direction to='58' val='265.3580' stdev='6.0' />
+<direction to='35' val='366.2018' stdev='6.0' />
+<direction to='24' val='360.1894' stdev='6.0' />
+<direction to='61' val='50.8273' stdev='6.0' />
+</obs>
+
+<obs from='79'>
+<direction to='63' val='2.6139' stdev='6.0' />
+<direction to='3' val='61.3602' stdev='6.0' />
+<direction to='55' val='135.0566' stdev='6.0' />
+<direction to='32' val='353.9029' stdev='6.0' />
+<direction to='51' val='97.6997' stdev='6.0' />
+<direction to='64' val='220.9850' stdev='6.0' />
+</obs>
+
+<obs from='79'>
+<distance from='79' to='72' val='312.00' stdev='4.0' />
+<distance from='79' to='53' val='657.11' stdev='4.0' />
+</obs>
+
+<coordinates>
+<point id='60' x='190.315' y='456.413' />
+<cov-mat dim='2' band='1'>
+25 1
+25
+</cov-mat>
+</coordinates>
+
+<height-differences>
+<dh from='80' to='3' val='5.858' stdev='2.0' />
+<dh from='80' to='42' val='-60.487' stdev='2.0' />
+<dh from='80' to='69' val='164.891' stdev='2.0' />
+</height-differences>
+
+</points-observations>
+</network>
+</gama-local>
+

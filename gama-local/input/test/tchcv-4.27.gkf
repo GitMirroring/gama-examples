@@ -1,0 +1,50 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Teorie chyb a vyrovnavaci pocet (priklady a navody ke cviceni) 
+Miroslav Hampacher, Vladimir Radouch
+Fakulta stavebni,Vydavatelstvi CVUT, Praha 1995
+
+str. 73, priklad 4.27: trojuhelnik se vsemi merenymi uhly a delkami
+</description>
+
+<parameters
+   sigma-apr ="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act ="apriori"
+/>
+
+<!-- stdev. chyba uhlu je 1 sedesatinna vterina -->
+<points-observations 
+   angle-stdev="3.08642" 
+   distance-stdev = "6 1 1 "
+>
+
+<point id="A" y="0"  x="0"        adj="XY" />
+<point id="B" y="0"  x="4548.952" adj="XY" />
+<point id="C" adj="XY" />
+
+<obs>
+<distance from="B" to="C" val= "7930.517" />
+<distance from="A" to="C" val="11641.834" />
+<distance from="A" to="B" val= "4548.952" />
+
+<!-- alfa = 28 12 50.3 / beta = 136 03 06.4 / gama = 15 44 04.3 -->
+
+<angle from="A" bs="C" fs="B" val= "31.34885802" />
+<angle from="B" bs="A" fs="C" val="151.16864198" /> 
+<angle from="C" bs="B" fs="A" val= "17.48280864" /> 
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
+

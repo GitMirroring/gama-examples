@@ -1,0 +1,86 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<!--
+      From:          "Michal Seidl" <GEODESIE/XSEIDLM>
+      To:            xseidlm
+      Date:          Wed, 9 Feb 2000 10:15:58 +100
+      Subject:       [WebGaMa] delky/hruba
+      X-mailer: Pegasus Mail v3.30
+-->
+
+<gama-local version="2.0">
+<network>
+
+<description>
+s64 s hrubou chybou s64=2242.290 
+
+!! Popis site: delka 6-4 zmenena o Et1=.1448m
+!! s64 puvodni 2241.2900
+!! s64 zmenena 2241.4348
+</description>
+
+<parameters
+    sigma-apr  = "10.000"
+    conf-pr = "0.950"
+    tol-abs = "1000.000"
+    sigma-act  = "apriori"
+/>
+
+<points-observations>
+
+<point id="1"  y="6860.1880" x="3970.7970" adj="xy" />
+<point id="2"  y="7468.8550" x="4799.9370" adj="xy" />
+<point id="3"  y="6125.8010" x="4811.2900" adj="xy" />
+<point id="4"  y="7941.0700" x="2699.7710" adj="xy" />
+<point id="5"  y="7278.7420" x="3471.7240" adj="xy" />
+<point id="6"  y="5788.5040" x="3324.1440" adj="xy" />
+<point id="7"  y="5696.5140" x="4079.0690" fix="xy" />
+<point id="8"  y="8376.4890" x="3727.1490" fix="xy" />
+
+<obs from="1">
+  <distance to="3" val="1116.13200" stdev="5.000" />
+  <distance to="5" val="651.35400" stdev="5.000" />
+  <distance to="6" val="1251.66500" stdev="5.000" />
+  <distance to="7" val="1168.70000" stdev="5.000" />
+</obs>
+
+<obs from="2">
+  <distance to="1" val="1028.56700" stdev="5.000" />
+  <distance to="3" val="1343.10200" stdev="5.000" />
+  <distance to="4" val="2152.60000" stdev="5.000" />
+  <distance to="5" val="1341.75000" stdev="5.000" />
+  <distance to="7" val="1913.33300" stdev="5.000" />
+  <distance to="8" val="1405.23100" stdev="5.000" />
+</obs>
+
+<obs from="3">
+  <distance to="7" val="848.78400" stdev="5.000" />
+</obs>
+
+<obs from="4">
+  <distance to="5" val="1017.14800" stdev="5.000" />
+  <distance to="6" val="2242.29000" stdev="5.000" />
+  <distance to="7" val="2634.48200" stdev="5.000" />
+  <distance to="8" val="1115.83900" stdev="5.000" />
+</obs>
+
+<obs from="5">
+  <distance to="8" val="1127.07200" stdev="5.000" />
+</obs>
+
+<obs from="6">
+  <distance to="7" val="760.50900" stdev="5.000" />
+
+</obs>
+
+
+
+</points-observations>
+
+</network>
+
+</gama-local>
+
+
+

@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Tetrahedron
+</description>
+
+<parameters
+   sigma-act = "aposteriori"
+/>
+
+<points-observations>
+
+<point id="1" z="498.525" fix="z" />
+<point id="2" z="501.038" fix="z" />
+<point id="3" z="499.035" adj="z" />
+<point id="4" z="499.740" adj="z" />
+
+<height-differences>
+     <dh from="1" to="3" val="0.510"  />
+     <dh from="1" to="4" val="1.200"  />
+     <dh from="3" to="4" val="0.700"  />
+     <dh from="3" to="2" val="2.002"  />
+     <dh from="4" to="2" val="1.298"  />
+
+     <cov-mat dim="5" band="4">
+          1.0 0.2 0.2 0.2 0.0
+	      1.0 0.2 0.0 0.2
+	          1.0 0.2 0.2
+		      1.0 0.2
+	                  1.0
+     </cov-mat>
+     
+<!--     <cov-mat dim="5" band="0">1  1  1  1  1</cov-mat> -->
+
+
+</height-differences>
+
+</points-observations>
+
+</network>
+</gama-local>
+

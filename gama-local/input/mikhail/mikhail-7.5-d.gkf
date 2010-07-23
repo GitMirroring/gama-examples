@@ -1,0 +1,84 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Edward M. Mikhail: Observations and Least Squares, 1976, ISBN 0-7002-2481-5
+
+Example 7.5: Quadrilateral Adjustment by Angles and by Directios
+             (plane quadrilateral ABCD with the two diagonals AC and BD)
+
+directions: A->D  00 00 00.00         00 00 00.3474    1.07222     0.000107
+               C  22 01 42.51         22 01 41.8452   -2.05185    24.475878
+               B  38 46 13.71         38 46 14.0274    0.97963    43.078403
+            B->A   0  0  0           359 59 59.6540   -1.06790   399.999893 
+               D  57 08 57.10         57 08 56.4162   -2.11049    63.498894
+               C  76 42 11.23         76 42 12.2599    0.31787    85.226006
+            C->B   0  0  0      ==>  359 59 58.9494   -0.32426   399.999676
+               A  86 33 13.45         86 33 14.1614    2.19567    96.171037
+               D 145 19 49.38        145 19 49.7192    1.04691   161.478308
+            D->C   0  0  0           359 59 59.6297   -1.14290   399.999886
+               B  15 06 52.28         15 06 53.0162    2.27222    16.794141
+               A  99 11 42.94         99 11 42.5740   -1.12963   110.216844
+
+
+angles:     ADC   22 01 42.51         22 01 41.4978   -3.12407    24.475771
+            ACB   16 44 31.20         16 44 32.1822    3.03148    18.602525
+                                                                           
+            BAD   57 08 57.10         57 08 56.7622   -1.04259    63.499001
+            BDC   19 33 14.13         19 33 15.8437    5.28920    21.727112
+                                ==>                                        
+            CBA   86 33 13.45         86 33 15.2120    5.43827    96.171362
+            CAD   58 46 35.93         58 46 35.5578   -1.14877    65.307271 
+                                                                           
+            DCB   15 06 52.28         15 06 53.3865    3.41373    16.794255
+            DBA   84 04 50.66         84 04 49.5578   -3.40185    93.422703
+</description>
+
+<parameters
+        sigma-apr="1"
+        sigma-act="apriori"
+/>
+
+<points-observations>
+
+<point id="A" x="0.000" y="0.000"  adj="XY" />
+<point id="B" x="1.000" y="0.000"  adj="XY" />
+<point id="C" adj="XY" />
+<point id="D" adj="XY" />
+
+
+<obs from="A">
+   <direction to="D" val=  "0.000000000" stdev="3.0864" />
+   <direction to="C" val= "24.476083333" stdev="3.0864" />
+   <direction to="B" val= "43.078305556" stdev="3.0864" />
+</obs>
+
+<obs from="B">
+   <direction to="A" val=  "0.000000000" stdev="3.0864" />
+   <direction to="D" val= "63.499104938" stdev="3.0864" />
+   <direction to="C" val= "85.225688272" stdev="3.0864" />
+</obs>
+
+<obs from="C">
+   <direction to="B" val=  "0.000000000" stdev="3.0864" />
+   <direction to="A" val= "96.170817901" stdev="3.0864" />
+   <direction to="D" val="161.478203704" stdev="3.0864" />
+</obs>
+
+<obs from="D">
+   <direction to="C" val=  "0.000000000" stdev="3.0864" />
+   <direction to="B" val= "16.793913580" stdev="3.0864" />
+   <direction to="A" val="110.216956790" stdev="3.0864" />
+</obs>
+
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
+

@@ -1,0 +1,167 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Klaster Bosych karmelitanu Slany
+
+Jiri Vesely 1999
+
+- implicitni hodnoty str. chyb a zaokrouhleni delek na mm  AC
+</description>
+
+<parameters
+   sigma-apr ="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act ="aposteriori"
+/>
+
+<points-observations distance-stdev="10.0" direction-stdev="20.0">
+
+<point id="4001" y="1091.666"  x="5000.000" adj="XY" />
+<point id="4002" adj="xy" />
+<point id="4003" adj="xy" />
+<point id="4004" adj="xy" />
+<point id="4005" y="1000.000"  x="5000.000" fix="xy" />
+<point id="4006" adj="xy" />
+<point id="4007" adj="xy" />
+<point id="4008" adj="xy" />
+<point id="4009" adj="xy" />
+<point id="4010" adj="xy" />
+<point id="4011" adj="xy" />
+<point id="4012" adj="xy" />
+
+<obs from="4001">
+   <distance to="4005" val= "91.666" />
+   <direction  to="4005" val="385.4988"/>
+   <distance to="4006" val= "42.073" />
+   <direction  to="4006" val= "35.0878"/>
+   <distance to="4002" val= "57.625" />
+   <direction  to="4002" val= "65.4228"/>
+   <distance to="4007" val= "50.604" />
+   <direction  to="4007" val="299.8626"/>
+</obs>
+
+<obs from="4002">
+   <distance to="4001" val= "57.633" />
+   <direction  to="4001" val="345.3090"/>
+   <distance to="4006" val= "27.976" />
+   <direction  to="4006" val="393.7651"/>
+   <distance to="4003" val= "54.945" />
+   <direction  to="4003" val= "83.1924"/>
+   <distance to="4004" val= "88.682" />
+   <direction  to="4004" val= "51.6093"/>
+</obs>
+
+<obs from="4003">
+   <distance to="4002" val= "54.957" />
+   <direction  to="4002" val="223.8316"/>
+   <distance to="4004" val= "48.090" />
+   <direction  to="4004" val="355.6325"/>
+</obs>
+
+<obs from="4004">
+   <distance to="4003" val= "48.066" />
+   <direction  to="4003" val="100.1492"/>
+   <distance to="4002" val= "88.684" />
+   <direction  to="4002" val="136.7760"/>
+   <distance to="4005" val= "37.979" />
+   <direction  to="4005" val="228.6065"/>
+   <distance to="4008" val= "27.747" />
+   <direction  to="4008" val="381.6511"/>
+</obs>
+
+<obs from="4008">
+   <distance to="4005" val= "61.428" />
+   <direction  to="4005" val="292.7674"/>
+   <distance to="4004" val= "27.748" />
+   <direction  to="4004" val="265.4504"/>
+   <distance to="4003" val= "62.018" />
+   <direction  to="4003" val="212.1361"/>
+</obs>
+
+<obs from="4006">
+   <distance to="4001" val= "42.061" />
+   <direction  to="4001" val="282.9000"/>
+   <distance to="4002" val= "27.956" />
+   <direction  to="4002" val="161.7068"/>
+</obs>
+
+<obs from="4005">
+   <distance to="4009" val= "54.495" />
+   <direction  to="4009" val= "72.5942"/>
+   <distance to="4004" val= "37.987" />
+   <direction  to="4004" val="284.5832"/>
+   <direction  to="4008" val="264.9307"/>
+   <distance to="4001" val= "91.654" />
+   <direction  to="4001" val=  "6.5020"/>
+</obs>
+
+<obs from="4009">
+   <distance to="4005" val= "54.482" />
+   <direction  to="4005" val="339.2555"/>
+   <distance to="4010" val= "22.078" />
+   <direction  to="4010" val="170.4212"/>
+</obs>
+
+<obs from="4010">
+   <distance to="4009" val= "22.033" />
+   <direction  to="4009" val="275.1413"/>
+   <distance to="4011" val= "30.799" />
+</obs>
+
+<obs from="4011">
+   <distance to="4010" val= "30.735" />
+   <direction  to="4010" val="111.1486"/>
+   <distance to="4012" val= "25.094" />
+   <direction  to="4012" val="244.2120"/>
+</obs>
+
+<obs from="4012">
+   <distance to="4011" val= "25.106" />
+   <direction  to="4011" val="162.8332"/>
+   <distance to="4007" val= "39.239" />
+   <direction  to="4007" val="286.2046"/>
+</obs>
+
+<obs from="4007">
+   <distance to="4012" val= "39.224" />
+   <direction  to="4012" val= "57.2788"/>
+   <distance to="4001" val= "50.583" />
+   <direction  to="4001" val="259.8896"/>
+</obs>
+
+<obs from="4005">
+   <direction to="4009" val="172.5940"/>
+   <direction to="4004" val="384.5830"/>
+   <direction to="4008" val="364.9300"/>
+   <direction to="4001" val="106.5010"/>
+</obs>
+
+<obs from="4007">
+   <direction to="4012" val="257.2790"/>
+   <direction to="4001" val="59.8890"/>
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

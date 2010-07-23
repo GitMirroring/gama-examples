@@ -1,0 +1,123 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Test derived from example 6.5 on pp.94--101 (Hradilek 1984)
+</description>
+
+<parameters
+   sigma-act = "aposteriori"
+/>
+
+<points-observations>
+
+<point id="1" x="-64254.49" y="  -85.19" z="1623.961" adj="z" />
+<point id="2" x="-66760.78" y=" 3621.16" z="1392.540" adj="z" />
+<point id="3" x="-66760.27" y=" 7809.42" z="1736.043" adj="z" />
+<point id="4" x="-61472.49" y=" 7914.77" z="1532.000"         adj="Z" />
+<point id="5" x="-59970.24" y=" 2612.28" z="1345.395" adj="z" />
+<point id="6" x="-59370.01" y="-2064.34" z="1422.353" adj="z" />
+
+<obs from="1">
+          <!-- <z-angle to="2" val="103.29294" stdev="2.8" />
+               <z-angle to="3" val=" 99.16579" stdev="2.4" />
+               <z-angle to="4" val="100.71875" stdev="0.9" />
+               <z-angle to="5" val="103.50598" stdev="0.9" />
+               <z-angle to="6" val="102.45444" stdev="1.7" /> -->
+
+               
+ <!-- gross abs.term -->  <z-angle to="2" val="103.39294" stdev="2.8" />
+
+               <z-angle to="2" val="103.28988" stdev="2.8" />
+               <z-angle to="3" val=" 99.13858" stdev="2.4" />
+               <z-angle to="4" val="100.69118" stdev="0.9" />
+               <z-angle to="5" val="103.49934" stdev="0.9" />
+               <z-angle to="6" val="102.43415" stdev="1.7" />
+</obs>
+
+<obs from="2">
+          <!-- <z-angle to="1" val=" 96.74141" stdev="1.1" />
+               <z-angle to="3" val=" 94.80982" stdev="0.9" />
+               <z-angle to="4" val=" 98.72512" stdev="2.6" />
+               <z-angle to="5" val="100.46282" stdev="1.5" />
+               <z-angle to="6" val=" 99.83916" stdev="1.2" /> -->
+
+               <z-angle to="1" val=" 96.71012" stdev="1.1" />
+               <z-angle to="3" val=" 94.79004" stdev="0.9" />
+               <z-angle to="4" val=" 98.69681" stdev="2.6" />
+               <z-angle to="5" val="100.43718" stdev="1.5" />
+               <z-angle to="6" val=" 99.79646" stdev="1.2" />
+</obs>
+
+<obs from="3">
+          <!-- <z-angle to="1" val="100.90199" stdev="2.7" />
+               <z-angle to="2" val="105.22555" stdev="1.1" />
+               <z-angle to="4" val="102.47510" stdev="1.3" />
+               <z-angle to="5" val="102.94101" stdev="0.9" />
+               <z-angle to="6" val="101.67449" stdev="1.6" /> -->
+
+               <z-angle to="1" val="100.86142" stdev="2.7" />
+               <z-angle to="2" val="105.20962" stdev="1.1" />
+               <z-angle to="4" val="102.45486" stdev="1.3" />
+               <z-angle to="5" val="102.90644" stdev="0.9" />
+               <z-angle to="6" val="101.61887" stdev="1.6" />
+
+</obs>
+
+<obs from="4">
+          <!-- <z-angle to="1" val=" 99.35108" stdev="1.1" />
+               <z-angle to="2" val="101.33039" stdev="1.1" />
+               <z-angle to="3" val=" 97.56712" stdev="1.7" />
+               <z-angle to="5" val="102.17643" stdev="1.6" />
+               <z-angle to="6" val="100.73198" stdev="1.2" /> -->
+
+               <z-angle to="1" val=" 99.30882" stdev="1.1" />
+               <z-angle to="2" val="101.30318" stdev="1.1" />
+               <z-angle to="3" val=" 97.54514" stdev="1.7" />
+               <z-angle to="5" val="102.15473" stdev="1.6" />
+               <z-angle to="6" val="100.68444" stdev="1.2" />
+
+</obs>
+
+<obs from="5">
+          <!-- <z-angle to="1" val=" 96.53209" stdev="2.0" />
+               <z-angle to="2" val=" 99.58650" stdev="1.4" />
+               <z-angle to="3" val=" 97.12947" stdev="1.4" />
+               <z-angle to="4" val=" 97.86865" stdev="1.6" />
+               <z-angle to="6" val=" 98.99327" stdev="1.1" /> -->
+
+               <z-angle to="1" val=" 96.50059" stdev="2.0" />
+               <z-angle to="2" val=" 99.56277" stdev="1.4" />
+               <z-angle to="3" val=" 97.09352" stdev="1.4" />
+               <z-angle to="4" val=" 97.84521" stdev="1.6" />
+               <z-angle to="6" val=" 98.96093" stdev="1.1" />
+
+</obs>
+
+<obs from="6">
+          <!-- <z-angle to="1" val=" 97.58753" stdev="2.0" />
+               <z-angle to="3" val=" 98.42770" stdev="1.8" />
+               <z-angle to="4" val=" 99.35209" stdev="2.0" />
+               <z-angle to="5" val="101.04617" stdev="2.2" /> -->
+
+               <z-angle to="1" val=" 97.56585" stdev="2.0" />
+               <z-angle to="3" val=" 98.38113" stdev="1.8" />
+               <z-angle to="4" val=" 99.31556" stdev="2.0" />
+               <z-angle to="5" val="101.03900" stdev="2.2" />
+</obs>
+
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
+
+
+
+
+

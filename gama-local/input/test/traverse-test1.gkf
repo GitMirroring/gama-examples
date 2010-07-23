@@ -1,0 +1,45 @@
+<?xml version='1.0' ?>                                            
+<!DOCTYPE gama-local SYSTEM 'gama-local.dtd'> 
+                                                                  
+<gama-local version="2.0">                                                        
+<network>                                                         
+                                                                  
+<!--***********************************************************   
+                                                                  
+   GaMa v. 1.1.40 couldn't compute approximate coordinates of     
+   of points 424 and 422                                          
+                                                                  
+                       (angle)                 (angle)            
+   1 ... <-distance .... 424 ... distance-> .... 422 ...... 2     
+                                                                  
+******************************************** ***************-->   
+                                                                  
+<parameters                                                       
+    sigma-apr = '10.000'                                          
+    conf-pr   = '0.950'                                           
+    tol-abs   = '1000.000'                                        
+    sigma-act = 'apriori'                                         
+/>                                                                
+                                                                  
+<points-observations>                                             
+                                                                  
+<point id='1' y='644498.590' x='1054980.484' fix='xy' />        
+<point id='2' y='643654.101' x='1054933.801' fix='xy' />        
+<point id='424' adj="xy" />                                      
+<point id='422' adj="xy" />                                      
+                                                                  
+<obs from='424'>                                                    
+  <distance to='1' val='288.301' stdev='10.0' />                  
+  <angle  bs='1' fs='422' val='134.2955' stdev='7.0' />           
+</obs>                                                            
+                                                                  
+<obs from='422'>                                                    
+  <distance to='424' val='279.405' stdev='10.0' />                
+  <angle  bs='424' fs='2' val='174.2036' stdev='7.0' />           
+  <!-- distance to='2' val='452.249' stdev='10.000' / -->                
+                                                                  
+</obs>                                                            
+                                                                  
+</points-observations>                                            
+</network>                                                        
+</gama-local>                                                       

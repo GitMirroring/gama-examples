@@ -1,0 +1,92 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Prostorova sit - IG10,20 strana 152
+</description>
+
+<parameters
+   sigma-apr = "   11 "
+   conf-pr   = " 0.95 "
+   tol-abs   = " 1000 "
+   sigma-act = "aposteriori"
+/>
+
+<points-observations>
+
+<point id= "1" y="1000.000"  x="10000.000" z="100.000" fix="xyz" />
+<point id= "2" y="1000.000"  x="10077.166" z="109.127" adj="XYZ" />
+<point id= "3" y="1124.026"  x="10113.772" z="109.203" adj="xyz" />
+<point id= "4" y="1117.000"  x="10061.681" z="100.364" adj="xyz" />
+<point id= "6" y="1075.995"  x="10007.415" z="090.118" adj="xyz" />
+
+<obs from="1">
+   <direction  to= "2"  val= "000.0000" stdev="11.0" />
+   <direction  to= "3"  val= "052.7433" stdev="11.0" />
+   <direction  to= "4" val= "069.1137" stdev="11.0" />
+   <direction  to= "6"  val= "093.8081" stdev="11.0" />
+
+   <z-angle    to= "2"  val= "092.5046" stdev="4.5" />
+   <z-angle    to= "3"  val= "096.5222" stdev="4.5" />
+   <z-angle    to= "4"  val= "099.8246" stdev="4.5" />
+   <z-angle    to= "6"  val= "108.1938" stdev="4.5" />
+
+   <s-distance   to= "2"  val= "077.7042" stdev="1.0" />
+   <s-distance   to= "3"  val= "168.5557" stdev="1.0" />
+   <s-distance   to= "4"  val= "132.2639" stdev="1.0" />
+   <s-distance   to= "6"  val= "076.9925" stdev="1.0" />
+</obs>
+
+<obs from="2">
+   <direction  to= "3"  val= "000.0000" stdev="11.0" />
+   <direction  to= "4"  val= "026.6489" stdev="11.0" />
+   <direction  to= "6" val= "065.5430" stdev="11.0" />
+   <direction  to= "1"  val= "118.2676" stdev="11.0" />
+
+   <z-angle    to= "3"  val= "099.9621" stdev="4.5" />
+   <z-angle    to= "4"  val= "104.7192" stdev="4.5" />
+   <z-angle    to= "6" val= "111.6023" stdev="4.5" />
+
+   <s-distance   to= "3"  val= "129.3201" stdev="1.0" />
+   <s-distance   to= "4"  val= "118.3486" stdev="1.0" />
+   <s-distance   to= "6"  val= "104.8925" stdev="1.0" />
+</obs>
+
+<obs from="3">
+   <direction  to= "4"  val= "000.0000" stdev="11.0" />
+   <direction  to= "6"  val= "018.4675" stdev="11.0" />
+   <direction  to= "1" val= "044.2055" stdev="11.0" />
+   <direction  to= "2"  val= "073.1911" stdev="11.0" />
+
+   <z-angle    to= "4"  val= "110.6083" stdev="4.5" />
+   <z-angle    to= "6"  val= "110.3212" stdev="4.5" />
+
+   <s-distance   to= "4"  val= "053.3019" stdev="1.0" />
+   <s-distance   to= "6"  val= "118.2510" stdev="1.0" />
+</obs>
+
+<obs from="4">
+   <direction  to= "6"  val= "000.0000" stdev="11.0" />
+   <direction  to= "1"  val= "027.9170" stdev="11.0" />
+   <direction  to= "2" val= "067.1811" stdev="11.0" />
+   <direction  to= "3"  val= "167.3373" stdev="11.0" />
+
+   <z-angle    to= "6"  val= "109.5185" stdev="4.5" />
+
+   <s-distance   to= "6"  val= "068.7834" stdev="1.0" />
+</obs>
+
+<obs from="6">
+   <direction  to= "1"  val= "000.0000" stdev="11.0" />
+   <direction  to= "2"  val= "053.4655" stdev="11.0" />
+   <direction  to= "3" val= "133.1967" stdev="11.0" />
+   <direction  to= "4"  val= "147.3886" stdev="11.0" />
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>

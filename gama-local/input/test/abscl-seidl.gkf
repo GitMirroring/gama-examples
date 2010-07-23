@@ -1,0 +1,97 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Sit s vybocujicim absolutni clenem: uhel 1/2/5
+</description>
+
+<parameters
+    sigma-apr  = "10.000"
+    conf-pr = "0.950"
+    tol-abs = "1000.000"
+    sigma-act  = "apriori"
+/>
+
+<points-observations>
+
+<point id="1"  y="6860.1880" x="3970.7970" adj="xy" />
+<point id="2"  y="7468.8550" x="4799.9370" adj="xy" />
+<point id="3"  y="6125.8010" x="4811.2900" adj="xy" />
+<point id="4"  y="7941.0700" x="2699.7710" adj="xy" />
+<point id="5"  y="7278.7420" x="3471.7240" adj="xy" />
+<point id="6"  y="5788.5040" x="3324.1440" adj="xy" />
+<point id="7"  y="5696.5140" x="4079.0690" fix="xy" />
+<point id="8"  y="8376.4890" x="3727.1490" fix="xy" />
+
+<obs from="1">
+  <angle  bs="2" fs="5" val="116.50650" stdev="9.900" />
+  <distance to="3" val="1116.13200" stdev="5.000" />
+  <angle  bs="3" fs="2" val="86.03080" stdev="9.900" />
+  <distance to="5" val="651.35400" stdev="5.000" />
+  <distance to="6" val="1251.66500" stdev="5.000" />
+  <angle  bs="6" fs="7" val="40.46930" stdev="9.900" />
+  <distance to="7" val="1168.70000" stdev="5.000" />
+  <angle  bs="7" fs="3" val="48.37640" stdev="9.900" />
+</obs>
+
+<obs from="2">
+  <distance to="1" val="1028.56700" stdev="5.000" />
+  <distance to="3" val="1343.10200" stdev="5.000" />
+  <distance to="4" val="2152.60000" stdev="5.000" />
+  <angle  bs="4" fs="5" val="23.13070" stdev="9.900" />
+  <distance to="5" val="1341.75000" stdev="5.000" />
+  <distance to="7" val="1913.33300" stdev="5.000" />
+  <angle  bs="7" fs="3" val="25.13050" stdev="9.900" />
+  <distance to="8" val="1405.23100" stdev="5.000" />
+  <angle  bs="8" fs="4" val="30.62330" stdev="9.900" />
+</obs>
+
+<obs from="3">
+  <distance to="7" val="848.78400" stdev="5.000" />
+</obs>
+
+<obs from="4">
+  <angle  bs="2" fs="8" val="39.60000" stdev="9.900" />
+  <distance to="5" val="1017.14800" stdev="5.000" />
+  <angle  bs="5" fs="2" val="31.06360" stdev="9.900" />
+  <distance to="6" val="2241.29000" stdev="5.000" />
+  <angle  bs="6" fs="7" val="17.10640" stdev="9.900" />
+  <distance to="7" val="2634.48200" stdev="5.000" />
+  <angle  bs="7" fs="5" val="19.77740" stdev="9.900" />
+  <distance to="8" val="1115.83900" stdev="5.000" />
+</obs>
+
+<obs from="5">
+  <angle  bs="2" fs="8" val="76.39530" stdev="9.900" />
+  <distance to="8" val="1127.07200" stdev="5.000" />
+  <angle  bs="8" fs="4" val="69.41040" stdev="9.900" />
+</obs>
+
+<obs from="6">
+  <distance to="7" val="760.50900" stdev="5.000" />
+</obs>
+
+<obs from="7">
+  <angle  bs="3" fs="2" val="41.64950" stdev="9.900" />
+  <angle  bs="4" fs="6" val="57.20170" stdev="9.900" />
+</obs>
+
+<obs from="8">
+  <angle  bs="4" fs="5" val="59.92600" stdev="9.900" />
+  <angle  bs="5" fs="2" val="69.85070" stdev="9.900" />
+
+</obs>
+
+
+
+</points-observations>
+
+</network>
+
+</gama-local>
+
+
+

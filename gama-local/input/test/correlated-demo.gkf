@@ -1,0 +1,66 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<!--
+A = [
+ 1  0  0  0
+-1  1  0  0
+ 0 -1  0  0
+-1  0  1  0
+ 0  0 -1  1
+ 0  1  0 -1
+ 0  0  0 -1
+ 0 -1  1  0
+]
+
+Cov = [
+ 100 1.1 1.2 1.3  0   0   0   0
+ 1.1 100 2.1 2.2 2.3  0   0   0
+ 1.2 2.1 100 3.1 3.2 3.3  0   0
+ 1.3 2.2 3.1 100 4.1 4.2 4.3  0
+  0  2.3 3.2 4.1 100 5.1 5.2 5.3
+  0   0  3.3 4.2 5.1 100 6.1 6.2
+  0   0   0  4.3 5.2 6.1 100 7.1
+  0   0   0   0  5.3 6.2 7.1 100
+]
+-->
+
+<gama-local version="2.0">
+<network>
+
+<points-observations>
+
+<point id="A" z="800.000" fix="z"/>
+<point id="B"             adj="z" />
+<point id="C"             adj="z" />
+<point id="D"             adj="z" />
+<point id="E"             adj="z" />
+
+<height-differences>
+  <dh from="A" to="B" val=" 25.42"  /> 
+  <dh from="B" to="C" val=" 10.34"  />
+  <dh from="C" to="A" val="-35.20"  />
+  <dh from="B" to="D" val="-15.54"  />
+  <dh from="D" to="E" val=" 21.32"  />
+  <dh from="E" to="C" val="  4.82"  />
+  <dh from="E" to="A" val="-31.02"  />
+  <dh from="C" to="D" val="-26.11"  />
+
+  <cov-mat dim="8" band="3">
+  100 1.1 1.2 1.3
+  100 2.1 2.2 2.3
+  100 3.1 3.2 3.3
+  100 4.1 4.2 4.3
+  100 5.1 5.2 5.3
+  100 6.1 6.2 
+  100 7.1 
+  100 
+  </cov-mat>
+</height-differences>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+

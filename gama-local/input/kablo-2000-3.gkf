@@ -1,0 +1,292 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Zavaleni arealu KABLO Kladno
+
+Jiri Vesely 3/2000
+
+</description>
+
+<parameters
+   sigma-apr ="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act ="aposteriori"
+/>
+
+<points-observations distance-stdev="10.0 5.0" direction-stdev="20.0">
+
+<point id="3000001056" y="763347.66"  x="1032664.14" fix="xy" />
+<point id="3000001060" y="763348.58"  x="1032431.43" fix="xy" />
+<point id="3000001061" y="763366.73"  x="1032487.54" fix="xy" />
+<point id="3000001062" y="763374.40"  x="1032278.29" fix="xy" />
+<point id="3000001063" y="763379.50"  x="1032273.00" fix="xy" />
+<point id="3000001066" y="763343.11"  x="1032121.21" fix="xy" />
+<point id="3000001067" y="763375.05"  x="1031980.07" fix="xy" />
+
+<point id="3022724002" y="763367.91"  x="1032190.91" fix="xy" />
+<point id="3022724008" y="763384.43"  x="1032127.91" fix="xy" />
+<point id="3022724009" y="763352.65"  x="1032072.78" fix="xy" />
+
+<point id="3022184030" adj="xy" />
+<point id="3022184031" adj="xy" />
+<point id="3022184032" adj="xy" />
+<point id="3022184033" adj="xy" />
+
+<point id="3022184001" adj="xy" />
+<point id="3022184002" adj="xy" />
+<point id="3022184003" adj="xy" />
+<point id="3022184004" adj="xy" />
+<point id="3022184005" adj="xy" />
+<point id="3022184006" adj="xy" />
+<point id="3022184007" adj="xy" />
+<point id="3022184008" adj="xy" />
+<point id="3022184009" adj="xy" />
+<point id="3022184010" adj="xy" />
+<point id="3022184011" adj="xy" />
+<point id="3022184012" adj="xy" />
+<point id="3022184013" adj="xy" />
+<point id="3022184014" adj="xy" />
+<point id="3022184015" adj="xy" />
+<point id="3022184016" adj="xy" />
+<point id="3022184021" adj="xy" />
+<point id="3022184022" adj="xy" />
+<point id="3022184023" adj="xy" />
+<point id="3022184024" adj="xy" />
+<point id="3022184025" adj="xy" />
+<point id="3022184026" adj="xy" />
+<point id="3022184027" adj="xy" />
+<point id="3022184028" adj="xy" />
+<point id="3022184029" adj="xy" />
+
+<obs from="3022184030">
+   <distance to="3000001063" val= "155.250" />
+   <distance to="3022724008" val= "28.392" />
+   <distance to="3022724002" val= "72.307" />
+   <distance to="3022724009" val= "46.844" />
+   <distance to="3000001067" val= "140.418" />
+   <distance to="3022184028" val= "67.886" />
+   <direction  to="3000001063" val= "286.3052" />
+   <direction  to="3022724008" val= "357.8006" />
+   <direction  to="3022724002" val= "286.5168" />
+   <direction  to="3022724009" val= "83.5816" />
+   <direction  to="3000001067" val= "69.1512" />
+   <direction  to="3022184028" val= "79.9426" />
+</obs>
+
+<obs from="3022184028">
+   <distance to="3000001067" val= "74.390" />
+   <distance to="3022184030" val= "67.872" />
+   <distance to="3000001062" val= "227.666" />
+   <direction  to="3000001067" val= "163.8938" />
+   <direction  to="3022184030" val= "384.5202" />
+   <direction  to="3000001062" val= "387.3624" />
+</obs>
+
+<obs from="3022724008">
+   <distance to="3000001062" val= "150.790" />
+   <distance to="3022724002" val= "65.155" />
+   <distance to="3022724009" val= "63.637" />
+   <distance to="3022184001" val= "82.712" />
+   <distance to="3022184021" val= "64.217" />
+   <distance to="3022184031" val= "77.942" />
+   <distance to="3022184023" val= "109.848" />
+   <distance to="3022184024" val= "76.934" />
+   <direction  to="3000001062" val= "12.0246" />
+   <direction  to="3022724002" val= "399.9387" />
+   <direction  to="3022724009" val= "249.5592" />
+   <direction  to="3022184001" val= "202.7365" />
+   <direction  to="3022184021" val= "113.9892" />
+   <direction  to="3022184031" val= "69.9026" />
+   <direction  to="3022184023" val= "46.2058" />
+   <direction  to="3022184024" val= "65.1646" />
+</obs>
+
+<obs from="3022184024">
+   <distance to="3022724008" val= "76.942" />
+   <distance to="3022184021" val= "54.110" />
+   <distance to="3022184023" val= "42.741" />
+   <distance to="3022184031" val= "5.865" />
+   <distance to="3022184002" val= "95.936" />
+   <direction  to="3022724008" val= "167.4963" />
+   <direction  to="3022184021" val= "105.9056" />
+   <direction  to="3022184023" val= "313.1075" />
+   <direction  to="3022184031" val= "58.9240" />
+   <direction  to="3022184002" val= "14.2551" />
+</obs>
+
+<obs from="3022184002">
+   <distance to="3022184024" val= "95.928" />
+   <distance to="3022184003" val= "58.999" />
+   <direction  to="3022184024" val= "352.4320" />
+   <direction  to="3022184003" val= "61.6672" />
+</obs>
+
+<obs from="3022184003">
+   <distance to="3022184002" val= "59.001" />
+   <distance to="3022184022" val= "41.553" />
+   <distance to="3022184025" val= "91.307" />
+   <direction  to="3022184002" val= "272.0144" />
+   <direction  to="3022184022" val= "374.0807" />
+   <direction  to="3022184025" val= "58.6328" />
+</obs>
+
+<obs from="3022184025">
+   <distance to="3022184003" val= "91.308" />
+   <distance to="3022184026" val= "102.510" />
+   <direction  to="3022184003" val= "335.6656" />
+   <direction  to="3022184026" val= "142.7474" />
+</obs>
+
+<obs from="3022184026">
+   <distance to="3022184025" val= "102.510" />
+   <distance to="3022184004" val= "73.149" />
+   <direction  to="3022184025" val= "242.6004" />
+   <direction  to="3022184004" val= "27.7950" />
+</obs>
+
+<obs from="3022184004">
+   <distance to="3022184026" val= "73.150" />
+   <distance to="3022184005" val= "45.010" />
+   <distance to="3022184033" val= "103.290" />
+   <distance to="3022184009" val= "72.553" />
+   <direction  to="3022184026" val= "134.9424" />
+   <direction  to="3022184005" val= "337.6910" />
+   <direction  to="3022184033" val= "339.0718" />
+   <direction  to="3022184009" val= "234.2363" />
+</obs>
+
+<obs from="3022184009">
+   <distance to="3022184004" val= "72.552" />
+   <distance to="3022184032" val= "64.743" />
+   <distance to="3022184010" val= "85.289" />
+   <direction  to="3022184004" val= "70.3246" />
+   <direction  to="3022184032" val= "382.0004" />
+   <direction  to="3022184010" val= "287.4384" />
+</obs>
+
+<obs from="3022184010">
+   <distance to="3022184009" val= "85.295" />
+   <distance to="3000001061" val= "17.685" />
+   <distance to="3022184011" val= "107.591" />
+   <distance to="3022184027" val= "92.239" />
+   <direction  to="3022184009" val= "16.9158" />
+   <direction  to="3000001061" val= "38.6285" />
+   <direction  to="3022184011" val= "315.1870" />
+   <direction  to="3022184027" val= "119.0892" />
+</obs>
+
+<obs from="3022184027">
+   <distance to="3022184010" val= "92.235" />
+   <distance to="3000001062" val= "126.205" />
+   <direction  to="3022184010" val= "314.4300" />
+   <direction  to="3000001062" val= "97.8890" />
+</obs>
+
+<obs from="3022184011">
+   <distance to="3022184010" val= "107.599" />
+   <distance to="3000001056" val= "63.067" />
+   <direction  to="3022184010" val= "146.8158" />
+   <direction  to="3000001056" val= "348.5646" />
+</obs>
+
+<obs from="3000001056">
+   <distance to="3022184011" val= "63.073" />
+   <distance to="3022184015" val= "43.408" />
+   <distance to="3022184012" val= "74.370" />
+   <direction  to="3022184011" val= "106.2015" />
+   <direction  to="3022184015" val= "50.4336" />
+   <direction  to="3022184012" val= "26.4288" />
+</obs>
+
+<obs from="3022184015">
+   <distance to="3000001056" val= "43.399" />
+   <distance to="3022184016" val= "45.249" />
+   <direction  to="3000001056" val= "91.8952" />
+   <direction  to="3022184016" val= "180.6952" />
+</obs>
+
+<obs from="3022184012">
+   <distance to="3000001056" val= "74.362" />
+   <distance to="3022184013" val= "71.354" />
+   <direction  to="3000001056" val= "129.5094" />
+   <direction  to="3022184013" val= "226.9832" />
+</obs>
+
+<obs from="3022184013">
+   <distance to="3022184012" val= "71.363" />
+   <distance to="3022184014" val= "95.587" />
+   <direction  to="3022184012" val= "92.2382" />
+   <direction  to="3022184014" val= "57.9248" />
+</obs>
+
+<obs from="3022184014">
+   <distance to="3022184013" val= "95.584" />
+   <distance to="3022184033" val= "23.668" />
+   <direction  to="3022184013" val= "85.5534" />
+   <direction  to="3022184033" val= "210.1632" />
+</obs>
+
+<obs from="3022184033">
+   <distance to="3022184014" val= "23.673" />
+   <distance to="3022184005" val= "58.304" />
+   <direction  to="3022184014" val= "292.7174" />
+<!-- <direction  to="3022184005" val= "173.4094" /> -->
+</obs>
+
+<obs from="3022184005">
+   <distance to="3022184033" val= "58.297" />
+   <distance to="3022184004" val= "45.014" />
+   <direction  to="3022184033" val= "71.2580" />
+   <direction  to="3022184004" val= "268.7934" />
+</obs>
+
+<obs from="3022184022">
+   <distance to="3022184003" val= "41.551" />
+   <distance to="3022184006" val= "45.581" />
+   <distance to="3022184007" val= "73.440" />
+   <direction  to="3022184003" val= "268.9658" />
+   <direction  to="3022184006" val= "89.508" />
+   <direction  to="3022184007" val= "80.4366" />
+</obs>
+
+<obs from="3022184006">
+   <distance to="3022184022" val= "45.586" />
+   <distance to="3022184007" val= "29.049" />
+   <distance to="3000001063" val= "75.894" />
+   <direction  to="3022184022" val= "280.2574" />
+   <direction  to="3022184007" val= "56.8697" />
+   <direction  to="3000001063" val= "53.4532" />
+</obs>
+
+<obs from="3022184007">
+   <distance to="3022184022" val= "73.433" />
+   <distance to="3022184006" val= "29.049" />
+   <distance to="3022184023" val= "48.922" />
+   <distance to="3022184008" val= "18.667" />
+   <direction  to="3022184022" val= "250.9520" />
+   <direction  to="3022184006" val= "236.6423" />
+   <direction  to="3022184023" val= "322.3896" />
+   <direction  to="3022184008" val= "24.6456" />
+</obs>
+
+<obs from="3022184001">
+   <distance to="3022724008" val= "82.693" />
+   <distance to="3022184029" val= "28.774" />
+   <direction  to="3022724008" val= "99.1188" />
+   <direction  to="3022184029" val= "183.6086" />
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
+
+
+

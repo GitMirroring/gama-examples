@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local>
+<network>
+
+<description>
+Teorie chyb a vyrovnavaci pocet (priklady a navody ke cviceni) 
+Miroslav Hampacher, Vladimir Radouch
+Fakulta stavebni,Vydavatelstvi CVUT, Praha 1995
+
+str. 69, priklad 4.26: trojuhelnik se vsemi merenymi uhly a delkami
+</description>
+
+<parameters
+   sigma-apr ="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act ="apriori"
+/>
+
+<points-observations 
+   angle-stdev="21.605" 
+   distance-stdev = "0 29.4 0.5"
+>
+
+<point id="A" y="0.000"  x= "0.000" adj="XY" />
+<point id="B" y="0.000"  x="45.501" adj="XY" />
+<point id="C" adj="XY" />
+
+<!-- 
+     m_a  8 [mm]  m_b 12 [mm]  m_c  5 [mm]
+     ms0 = sqrt(1/3(8*8/0.079 + 12*12/0.116 + 5*5/0.045))
+     msi = ms0*sqrt(si_km)
+-->
+
+<obs>
+<distance from="B" to="C" val= "79.306" />  <!-- stdev= "8.2" -->
+<distance from="A" to="C" val="116.406" />  <!-- stdev="10.0" -->
+<distance from="A" to="B" val= "45.501" />  <!-- stdev= "6.3" -->
+
+
+<!-- alfa  28 12 52 stdev 6 -->
+<!-- beta 136 03 05 stdev 8 -->
+<!-- gama  15 43 55 stdev 7 -->
+
+<angle from="A" bs="C" fs="B" val= "31.34938272" />
+<angle from="B" bs="A" fs="C" val="151.16820988" /> 
+<angle from="C" bs="B" fs="A" val= "17.47993827" /> 
+</obs>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+

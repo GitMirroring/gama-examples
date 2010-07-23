@@ -1,0 +1,696 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+<gama-local version="2.0">
+<network axes-xy="ne">
+<description>
+Fixed bug in 1.7.14 reported by Zoltan Faludi
+
+cepek@hrosik:~/GNU/gama$ cvs diff -u gamalib/local/median/g2d_coordinates.cpp
+Index: gamalib/local/median/g2d_coordinates.cpp
+===================================================================
+RCS file: /cvsroot/gama/gama/gamalib/local/median/g2d_coordinates.cpp,v
+retrieving revision 1.10
+diff -u -r1.10 g2d_coordinates.cpp
+--- gamalib/local/median/g2d_coordinates.cpp  7 May 2005 18:06:20 -0000 1.10
++++ gamalib/local/median/g2d_coordinates.cpp 30 Sep 2005 08:36:29 -0000
+@@ -212,7 +212,7 @@
+ bool ApproximateCoordinates::Solve_insertion()
+ {
+
+-  const int max_depth = 100;
++  const int max_depth = 5;
+   if(selected.empty() || (depth >= max_depth)) return false;
+
+   // building a point list in local coordinate system.  during loop
+cepek@hrosik:~/GNU/gama$
+
+-------------------------------------------------------------------
+GeoZseni
+</description>
+<parameters
+   sigma-apr="10"
+   conf-pr="0.95"
+   tol-abs="1000"
+   sigma-act="apriori"
+/>
+<points-observations distance-stdev="5.0" direction-stdev="10.0" angle-stdev="10.0" zenith-angle-stdev="10.0">
+<point id= "1005" x="101001.15" y="621848.10" fix="xy" />
+<point id= "1007" x="100809.82" y="622213.60" fix="xy" />
+<point id= "1014" x="101143.54" y="621961.49" fix="xy" />
+<point id= "1016" x="100827.50" y="622043.20" fix="xy" />
+<point id= "1028" x="100856.84" y="621791.25" fix="xy" />
+<point id= "15-1054" x="93742.54" y="625156.15" fix="xy" />
+<point id= "1540" x="101382.49" y="622073.42" fix="xy" />
+<point id= "1580" x="101063.21" y="622069.27" fix="xy" />
+<point id= "1581" x="100862.95" y="622103.53" fix="xy" />
+<point id= "1582" x="101172.89" y="622068.68" fix="xy" />
+<point id= "1585" x="100806.50" y="622105.07" fix="xy" />
+<point id= "1643" x="101112.08" y="621866.21" fix="xy" />
+<point id= "24-244-480" x="113033.47" y="622869.07" fix="xy" />
+<point id= "24-422-220" x="110508.33" y="622521.63" fix="xy" />
+<point id= "24-422-286" x="111360.02" y="622776.64" fix="xy" />
+<point id= "24-4424" x="100165.71" y="622337.38" fix="xy" />
+<point id= "25-1014" x="119737.83" y="630162.37" fix="xy" />
+<point id= "25-1061" x="118102.12" y="627613.25" fix="xy" />
+<point id= "25-3014" x="104238.01" y="628530.40" fix="xy" />
+<point id= "25-3053" x="107770.23" y="627692.80" fix="xy" />
+<point id= "25-3059" x="100501.44" y="626569.09" fix="xy" />
+<point id= "25-3122" x="107756.37" y="627732.34" fix="xy" />
+<point id= "25-3138" x="104405.40" y="627629.92" fix="xy" />
+<point id= "25-3143" x="110757.52" y="624262.80" fix="xy" />
+<point id= "1649" adj="xy" />
+<point id= "1650" adj="xy" />
+<point id= "1651" adj="xy" />
+<point id= "1652" adj="xy" />
+<point id= "1653" adj="xy" />
+<point id= "1654" adj="xy" />
+<point id= "1655" adj="xy" />
+<point id= "1656" adj="xy" />
+<point id= "1657" adj="xy" />
+<point id= "1658" adj="xy" />
+<point id= "1659" adj="xy" />
+<point id= "1660" adj="xy" />
+<point id= "1661" adj="xy" />
+<point id= "1662" adj="xy" />
+<point id= "1663" adj="xy" />
+<point id= "1664" adj="xy" />
+<point id= "1665" adj="xy" />
+<point id= "1666" adj="xy" />
+<point id= "1667" adj="xy" />
+<point id= "1668" adj="xy" />
+<point id= "1669" adj="xy" />
+<point id= "1670" adj="xy" />
+<point id= "1671" adj="xy" />
+<point id= "1672" adj="xy" />
+<point id= "1673" adj="xy" />
+<point id= "1674" adj="xy" />
+<point id= "1675" adj="xy" />
+<point id= "1676" adj="xy" />
+<point id= "1677" adj="xy" />
+<point id= "1678" adj="xy" />
+<point id= "1679" adj="xy" />
+<point id= "1680" adj="xy" />
+<point id= "1681" adj="xy" />
+<point id= "1682" adj="xy" />
+<point id= "1683" adj="xy" />
+<point id= "1684" adj="xy" />
+<point id= "1685" adj="xy" />
+<point id= "1686" adj="xy" />
+<point id= "1687" adj="xy" />
+<point id= "1688" adj="xy" />
+<point id= "1689" adj="xy" />
+<point id= "1690" adj="xy" />
+<point id= "1691" adj="xy" />
+<point id= "1692" adj="xy" />
+<point id= "1693" adj="xy" />
+<point id= "1694" adj="xy" />
+<point id= "1695" adj="xy" />
+<point id= "1696" adj="xy" />
+<point id= "1697" adj="xy" />
+<point id= "1698" adj="xy" />
+<point id= "1699" adj="xy" />
+<point id= "1700" adj="xy" />
+<point id= "1701" adj="xy" />
+<point id= "1702" adj="xy" />
+<point id= "1708" adj="xy" />
+<point id= "1982" adj="xy" />
+<obs from="1649">
+ <direction to= "1585" val= "0.0003086420" />
+ <distance to= "1585" val= "83.6429" />
+ <direction to= "1708" val= "192.5595679012" />
+ <distance to= "1708" val= "175.8880" />
+ <direction to= "1581" val= "395.7512345679" />
+ <distance to= "1581" val= "27.2616" />
+</obs>
+<obs from="1650">
+ <direction to= "1708" val= "0.0000000000" />
+ <distance to= "1708" val= "143.2605" />
+ <direction to= "1581" val= "191.0311728395" />
+ <distance to= "1581" val= "60.2803" />
+ <direction to= "1585" val= "198.4703703704" />
+ <distance to= "1585" val= "115.9030" />
+</obs>
+<obs from="1651">
+ <direction to= "1708" val= "0.0003086420" />
+ <distance to= "1708" val= "127.8714" />
+ <direction to= "1581" val= "202.5055555556" />
+ <distance to= "1581" val= "75.2567" />
+ <direction to= "1585" val= "205.7188271605" />
+ <distance to= "1585" val= "131.5049" />
+</obs>
+<obs from="1652">
+ <direction to= "1708" val= "0.0000000000" />
+ <distance to= "1708" val= "114.1803" />
+ <direction to= "1581" val= "202.3694444444" />
+ <distance to= "1581" val= "88.9442" />
+ <direction to= "1585" val= "205.3750000000" />
+ <distance to= "1585" val= "145.1609" />
+</obs>
+<obs from="1653">
+ <direction to= "1585" val= "0.0000000000" />
+ <distance to= "1585" val= "166.2700" />
+ <direction to= "1581" val= "397.4027777778" />
+ <distance to= "1581" val= "110.0674" />
+ <direction to= "1708" val= "194.3262345679" />
+ <distance to= "1708" val= "93.0837" />
+</obs>
+<obs from="1654">
+ <direction to= "1585" val= "0.0000000000" />
+ <distance to= "1585" val= "226.3685" />
+ <direction to= "1581" val= "398.0641975309" />
+ <distance to= "1581" val= "170.2138" />
+ <direction to= "1708" val= "190.1175925926" />
+ <distance to= "1708" val= "33.0934" />
+</obs>
+<obs from="1655">
+ <direction to= "1585" val= "0.0000000000" />
+ <distance to= "1585" val= "207.4079" />
+ <direction to= "1708" val= "193.3969135802" />
+ <distance to= "1708" val= "51.9309" />
+</obs>
+<obs from="1656">
+ <direction to= "1585" val= "0.0000000000" />
+ <distance to= "1585" val= "200.3490" />
+ <direction to= "1581" val= "397.7891975309" />
+ <distance to= "1581" val= "144.1839" />
+ <direction to= "1708" val= "193.6046296296" />
+ <distance to= "1708" val= "58.9929" />
+</obs>
+<obs from="1657">
+ <direction to= "1585" val= "399.9996913580" />
+ <distance to= "1585" val= "186.4200" />
+ <direction to= "1581" val= "397.6691358025" />
+ <distance to= "1581" val= "130.2377" />
+ <direction to= "1708" val= "193.8793209877" />
+ <distance to= "1708" val= "72.9343" />
+ <direction to= "1658" val= "75.5833333333" />
+ <distance to= "1658" val= "37.6965" />
+</obs>
+<obs from="1658">
+ <direction to= "1657" val= "399.9996913580" />
+ <distance to= "1657" val= "37.6981" />
+ <direction to= "1659" val= "161.3413580247" />
+ <distance to= "1659" val= "36.5478" />
+</obs>
+<obs from="1661">
+ <direction to= "1659" val= "0.0000000000" />
+ <distance to= "1659" val= "41.6918" />
+ <direction to= "1660" val= "224.0876543210" />
+ <distance to= "1660" val= "44.1358" />
+ <direction to= "25-3059" val= "132.5379629630" />
+ <direction to= "1662" val= "0.3021604938" />
+ <distance to= "1662" val= "14.9180" />
+ <direction to= "24-4424" val= "203.3583333333" />
+ <direction to= "1663" val= "2.0296296296" />
+ <distance to= "1663" val= "24.6850" />
+</obs>
+<obs from="1662">
+ <direction to= "25-3059" val= "0.0000000000" />
+ <direction to= "1661" val= "67.5728395062" />
+ <distance to= "1661" val= "14.9180" />
+ <direction to= "24-4424" val= "70.5830246914" />
+ <direction to= "1663" val= "271.9512345679" />
+ <distance to= "1663" val= "9.7769" />
+ <direction to= "1659" val= "267.1117283951" />
+ <distance to= "1659" val= "26.7705" />
+ <direction to= "25-3014" val= "364.0364197531" />
+</obs>
+<obs from="1663">
+ <direction to= "24-4424" val= "0.0000000000" />
+ <direction to= "1662" val= "1.3484567901" />
+ <distance to= "1662" val= "9.7779" />
+ <direction to= "1661" val= "398.7086419753" />
+ <distance to= "1661" val= "24.6870" />
+ <direction to= "1659" val= "193.7354938272" />
+ <distance to= "1659" val= "17.0309" />
+ <direction to= "25-3014" val= "293.5200617284" />
+ <direction to= "1664" val= "206.1447530864" />
+ <distance to= "1664" val= "10.5842" />
+ <direction to= "1665" val= "169.5250000000" />
+ <distance to= "1665" val= "60.8652" />
+</obs>
+<obs from="1664">
+ <direction to= "1663" val= "0.0003086420" />
+ <distance to= "1663" val= "10.5842" />
+ <direction to= "1659" val= "168.5459876543" />
+ <distance to= "1659" val= "6.9527" />
+ <direction to= "25-3014" val= "287.4583333333" />
+ <direction to= "1661" val= "394.7972222222" />
+ <distance to= "1661" val= "35.2144" />
+</obs>
+<obs from="1659">
+ <direction to= "1663" val= "0.0000000000" />
+ <distance to= "1663" val= "17.0334" />
+ <direction to= "1664" val= "380.9703703704" />
+ <distance to= "1664" val= "6.9506" />
+ <direction to= "1661" val= "2.9447530864" />
+ <distance to= "1661" val= "41.6900" />
+ <direction to= "1658" val= "259.6435185185" />
+ <distance to= "1658" val= "36.5490" />
+</obs>
+<obs from="1666">
+ <direction to= "25-3059" val= "0.0000000000" />
+ <direction to= "1663" val= "39.3361111111" />
+ <distance to= "1663" val= "29.1379" />
+ <direction to= "1665" val= "240.1373456790" />
+ <distance to= "1665" val= "31.7232" />
+ <direction to= "1667" val= "247.6243827160" />
+ <distance to= "1667" val= "16.8109" />
+</obs>
+<obs from="1665">
+ <direction to= "1663" val= "0.0000000000" />
+ <distance to= "1663" val= "60.8640" />
+ <direction to= "1666" val= "0.3796296296" />
+ <distance to= "1666" val= "31.7240" />
+ <direction to= "1667" val= "392.0904320988" />
+ <distance to= "1667" val= "15.1427" />
+ <direction to= "25-3138" val= "319.1685185185" />
+ <direction to= "24-244-480" val= "258.6537037037" />
+ <direction to= "24-422-286" val= "258.8283950617" />
+</obs>
+<obs from="1667">
+ <direction to= "1666" val= "0.0000000000" />
+ <distance to= "1666" val= "16.8194" />
+ <direction to= "1665" val= "184.1932098765" />
+ <distance to= "1665" val= "15.1327" />
+ <direction to= "1668" val= "172.7645061728" />
+ <distance to= "1668" val= "69.5799" />
+</obs>
+<obs from="1016">
+ <direction to= "1007" val= "45.0200617284" />
+ <distance to= "1007" val= "171.3123" />
+ <direction to= "24-4424" val= "111.8018518519" />
+ <direction to= "1581" val= "4.6182098765" />
+ <distance to= "1581" val= "69.9701" />
+ <direction to= "25-3138" val= "2.1753086420" />
+ <direction to= "25-3014" val= "7.6234567901" />
+ <direction to= "25-3059" val= "43.0151234568" />
+ <direction to= "1669" val= "299.5716049383" />
+ <distance to= "1669" val= "71.6718" />
+</obs>
+<obs from="1660">
+ <direction to= "25-3014" val= "396.3163580247" />
+ <direction to= "1016" val= "147.2929012346" />
+ <distance to= "1016" val= "33.2899" />
+ <direction to= "24-4424" val= "102.2015432099" />
+ <direction to= "24-244-480" val= "331.1895061728" />
+ <direction to= "24-422-286" val= "331.3058641975" />
+ <direction to= "25-3138" val= "390.8679012346" />
+ <direction to= "1670" val= "296.4302469136" />
+ <distance to= "1670" val= "59.1806" />
+ <direction to= "1671" val= "297.6037037037" />
+ <distance to= "1671" val= "15.1029" />
+ <direction to= "1672" val= "302.0682098765" />
+ <distance to= "1672" val= "25.5838" />
+</obs>
+<obs from="1671">
+ <direction to= "25-3014" val= "0.0003086420" />
+ <direction to= "25-3138" val= "394.5660493827" />
+ <direction to= "25-3059" val= "35.6956790123" />
+ <direction to= "24-4424" val= "105.6586419753" />
+ <direction to= "1660" val= "101.1626543210" />
+ <distance to= "1660" val= "15.1023" />
+ <direction to= "1670" val= "299.5839506173" />
+ <distance to= "1670" val= "44.0795" />
+ <direction to= "1672" val= "312.0200617284" />
+ <distance to= "1672" val= "10.5611" />
+</obs>
+<obs from="1672">
+ <direction to= "25-3014" val= "0.0003086420" />
+ <direction to= "25-3053" val= "374.1206790123" />
+ <direction to= "25-3059" val= "35.7388888889" />
+ <direction to= "1660" val= "105.5268518519" />
+ <distance to= "1660" val= "25.5831" />
+ <direction to= "1671" val= "111.8993827160" />
+ <distance to= "1671" val= "10.5577" />
+ <direction to= "1670" val= "295.6250000000" />
+ <distance to= "1670" val= "33.7703" />
+</obs>
+<obs from="1670">
+ <direction to= "1672" val= "0.0003086420" />
+ <distance to= "1672" val= "33.7704" />
+ <direction to= "1660" val= "4.2663580247" />
+ <distance to= "1660" val= "59.1806" />
+ <direction to= "1671" val= "3.8558641975" />
+ <distance to= "1671" val= "44.0704" />
+ <direction to= "1673" val= "191.9777777778" />
+ <distance to= "1673" val= "8.8166" />
+ <direction to= "1674" val= "187.4891975309" />
+ <distance to= "1674" val= "17.7631" />
+ <direction to= "1668" val= "182.0907407407" />
+ <distance to= "1668" val= "109.7810" />
+</obs>
+<obs from="1673">
+ <direction to= "1670" val= "0.0000000000" />
+ <distance to= "1670" val= "8.8182" />
+ <direction to= "1674" val= "191.1172839506" />
+ <distance to= "1674" val= "8.9820" />
+ <direction to= "25-3053" val= "286.8179012346" />
+ <direction to= "25-3122" val= "287.0962962963" />
+</obs>
+<obs from="1674">
+ <direction to= "25-3053" val= "0.0003086420" />
+ <direction to= "1670" val= "108.6391975309" />
+ <distance to= "1670" val= "17.7649" />
+ <direction to= "1673" val= "104.2478395062" />
+ <distance to= "1673" val= "8.9820" />
+ <direction to= "1675" val= "294.7638888889" />
+ <distance to= "1675" val= "24.2246" />
+</obs>
+<obs from="1675">
+ <direction to= "1668" val= "0.0003086420" />
+ <distance to= "1668" val= "68.0896" />
+ <direction to= "1674" val= "189.9179012346" />
+ <distance to= "1674" val= "24.2256" />
+ <direction to= "1670" val= "195.7762345679" />
+ <distance to= "1670" val= "41.7521" />
+ <direction to= "1676" val= "398.1858024691" />
+ <distance to= "1676" val= "27.0796" />
+</obs>
+<obs from="1676">
+ <direction to= "1668" val= "0.0003086420" />
+ <distance to= "1668" val= "41.0237" />
+ <direction to= "1675" val= "196.9873456790" />
+ <distance to= "1675" val= "27.0805" />
+ <direction to= "1670" val= "195.5225308642" />
+ <distance to= "1670" val= "68.8216" />
+</obs>
+<obs from="1668">
+ <direction to= "1670" val= "0.0018518519" />
+ <distance to= "1670" val= "109.7873" />
+ <direction to= "1675" val= "1.6077160494" />
+ <distance to= "1675" val= "68.0896" />
+ <direction to= "1676" val= "2.8216049383" />
+ <distance to= "1676" val= "41.0234" />
+ <direction to= "1665" val= "376.0885802469" />
+ <distance to= "1665" val= "54.7121" />
+ <direction to= "1677" val= "175.7395061728" />
+ <distance to= "1677" val= "80.4707" />
+ <direction to= "1678" val= "90.3246913580" />
+ <distance to= "1678" val= "29.3076" />
+</obs>
+<obs from="1679">
+ <direction to= "25-3014" val= "4.3873456790" />
+ <direction to= "1668" val= "65.6623456790" />
+ <distance to= "1668" val= "12.6959" />
+ <direction to= "1677" val= "254.8675925926" />
+ <distance to= "1677" val= "67.9173" />
+ <direction to= "1680" val= "247.2429012346" />
+ <distance to= "1680" val= "14.3310" />
+</obs>
+<obs from="1680">
+ <direction to= "25-3053" val= "0.0003086420" />
+ <direction to= "1668" val= "77.4601851852" />
+ <distance to= "1668" val= "26.7550" />
+ <direction to= "1679" val= "68.8262345679" />
+ <distance to= "1679" val= "14.3320" />
+ <direction to= "1677" val= "278.4783950617" />
+ <distance to= "1677" val= "53.7061" />
+ <direction to= "1681" val= "288.7151234568" />
+ <distance to= "1681" val= "10.0676" />
+</obs>
+<obs from="1681">
+ <direction to= "25-3053" val= "0.0000000000" />
+ <direction to= "25-1061" val= "375.4932098765" />
+ <direction to= "1668" val= "80.4595679012" />
+ <distance to= "1668" val= "36.7159" />
+ <direction to= "1680" val= "88.6462962963" />
+ <distance to= "1680" val= "10.0752" />
+ <direction to= "1677" val= "276.0645061728" />
+ <distance to= "1677" val= "43.7912" />
+</obs>
+<obs from="1677">
+ <direction to= "25-3053" val= "0.0000000000" />
+ <direction to= "1680" val= "78.1157407407" />
+ <distance to= "1680" val= "53.7107" />
+ <direction to= "1681" val= "75.7737654321" />
+ <distance to= "1681" val= "43.7932" />
+ <direction to= "1668" val= "77.7746913580" />
+ <distance to= "1668" val= "80.4626" />
+ <direction to= "25-1014" val= "381.2564814815" />
+ <direction to= "24-244-480" val= "359.9922839506" />
+ <direction to= "24-422-286" val= "360.2771604938" />
+ <direction to= "1005" val= "220.3478395062" />
+ <distance to= "1005" val= "25.8801" />
+</obs>
+<obs from="1005">
+ <direction to= "25-3014" val= "0.0000000000" />
+ <direction to= "25-3138" val= "394.8416666667" />
+ <direction to= "25-3053" val= "374.0595679012" />
+ <direction to= "15-1054" val= "101.4950617284" />
+ <direction to= "1677" val= "394.3478395062" />
+ <distance to= "1677" val= "25.8800" />
+ <direction to= "1678" val= "57.5966049383" />
+ <distance to= "1678" val= "90.2340" />
+ <direction to= "24-422-286" val= "334.4092592593" />
+ <direction to= "1682" val= "53.5484567901" />
+ <distance to= "1682" val= "57.1507" />
+</obs>
+<obs from="1682">
+ <direction to= "1005" val= "0.0003086420" />
+ <distance to= "1005" val= "57.1495" />
+ <direction to= "1678" val= "210.9916666667" />
+ <distance to= "1678" val= "33.3939" />
+</obs>
+<obs from="1683">
+ <direction to= "24-4424" val= "1.8944444444" />
+ <direction to= "25-3059" val= "333.6672839506" />
+ <direction to= "1016" val= "386.4037037037" />
+ <distance to= "1016" val= "17.7321" />
+ <direction to= "1669" val= "191.2398148148" />
+ <distance to= "1669" val= "53.9617" />
+ <direction to= "1684" val= "197.6500000000" />
+ <distance to= "1684" val= "13.3857" />
+</obs>
+<obs from="1684">
+ <direction to= "24-4424" val= "0.0000000000" />
+ <direction to= "1683" val= "395.8256172840" />
+ <distance to= "1683" val= "13.3847" />
+ <direction to= "1016" val= "389.4203703704" />
+ <distance to= "1016" val= "31.0054" />
+</obs>
+<obs from="1684">
+ <direction to= "24-4424" val= "271.6737654321" />
+ <direction to= "1016" val= "261.0935185185" />
+ <distance to= "1016" val= "31.0044" />
+ <direction to= "1683" val= "267.4987654321" />
+ <distance to= "1683" val= "13.3847" />
+ <direction to= "1669" val= "58.9848765432" />
+ <distance to= "1669" val= "40.6599" />
+ <direction to= "1685" val= "53.0021604938" />
+ <distance to= "1685" val= "12.5009" />
+</obs>
+<obs from="1685">
+ <direction to= "1016" val= "399.5043209877" />
+ <distance to= "1016" val= "43.4345" />
+ <direction to= "1684" val= "393.7324074074" />
+ <distance to= "1684" val= "12.4989" />
+ <direction to= "1669" val= "202.3679012346" />
+ <distance to= "1669" val= "28.2331" />
+ <direction to= "1686" val= "204.8540123457" />
+ <distance to= "1686" val= "10.5076" />
+</obs>
+<obs from="1686">
+ <direction to= "1016" val= "0.0003086420" />
+ <distance to= "1016" val= "53.9153" />
+ <direction to= "1685" val= "4.3148148148" />
+ <distance to= "1685" val= "10.5084" />
+ <direction to= "1669" val= "200.3506172840" />
+ <distance to= "1669" val= "17.7345" />
+ <direction to= "1687" val= "109.0975308642" />
+ <distance to= "1687" val= "21.4743" />
+</obs>
+<obs from="1687">
+ <direction to= "1686" val= "0.0358024691" />
+ <distance to= "1686" val= "21.4731" />
+</obs>
+<obs from="1669">
+ <direction to= "25-3014" val= "0.0003086420" />
+ <direction to= "1016" val= "91.3358024691" />
+ <distance to= "1016" val= "71.6528" />
+ <direction to= "1686" val= "91.5774691358" />
+ <distance to= "1686" val= "17.7320" />
+ <direction to= "1678" val= "281.2515432099" />
+ <distance to= "1678" val= "104.8819" />
+</obs>
+<obs from="1688">
+ <direction to= "1016" val= "0.0003086420" />
+ <distance to= "1016" val= "99.7279" />
+ <direction to= "1669" val= "399.1984567901" />
+ <distance to= "1669" val= "28.0772" />
+ <direction to= "1678" val= "186.9833333333" />
+ <distance to= "1678" val= "77.1824" />
+</obs>
+<obs from="1689">
+ <direction to= "25-3014" val= "0.0003086420" />
+ <direction to= "1669" val= "88.5037037037" />
+ <distance to= "1669" val= "34.2950" />
+ <direction to= "1016" val= "90.2172839506" />
+ <distance to= "1016" val= "105.9339" />
+ <direction to= "1678" val= "277.3240740741" />
+ <distance to= "1678" val= "70.9414" />
+</obs>
+<obs from="1691">
+ <direction to= "1678" val= "0.0006172840" />
+ <distance to= "1678" val= "32.5607" />
+ <direction to= "1669" val= "218.7793209877" />
+ <distance to= "1669" val= "73.2820" />
+ <direction to= "1690" val= "212.1268518519" />
+ <distance to= "1690" val= "13.2159" />
+</obs>
+<obs from="1690">
+ <direction to= "1678" val= "0.0003086420" />
+ <distance to= "1678" val= "45.6103" />
+ <direction to= "1691" val= "8.6410493827" />
+ <distance to= "1691" val= "13.2169" />
+ <direction to= "1669" val= "216.7475308642" />
+ <distance to= "1669" val= "60.1506" />
+</obs>
+<obs from="1678">
+ <direction to= "1669" val= "0.0003086420" />
+ <distance to= "1669" val= "104.8669" />
+ <direction to= "1690" val= "390.4712962963" />
+ <distance to= "1690" val= "45.6088" />
+ <direction to= "1691" val= "386.9833333333" />
+ <distance to= "1691" val= "32.5579" />
+ <direction to= "1005" val= "177.8444444444" />
+ <distance to= "1005" val= "90.2284" />
+ <direction to= "1028" val= "107.6070987654" />
+ <distance to= "1028" val= "173.2054" />
+</obs>
+<obs from="1692">
+ <direction to= "1540" val= "399.9993827160" />
+ <distance to= "1540" val= "332.3012" />
+ <direction to= "1585" val= "189.9401234568" />
+ <distance to= "1585" val= "246.2678" />
+ <direction to= "1582" val= "398.8771604938" />
+ <distance to= "1582" val= "122.6772" />
+ <direction to= "1580" val= "398.9388888889" />
+ <distance to= "1580" val= "13.0005" />
+</obs>
+<obs from="1693">
+ <direction to= "1540" val= "0.0000000000" />
+ <distance to= "1540" val= "297.7315" />
+ <direction to= "1582" val= "394.9540123457" />
+ <distance to= "1582" val= "88.4701" />
+ <direction to= "1580" val= "221.6361111111" />
+ <distance to= "1580" val= "22.7748" />
+</obs>
+<obs from="1694">
+ <direction to= "1540" val= "0.0021604938" />
+ <distance to= "1540" val= "274.2099" />
+ <direction to= "1582" val= "393.0256172840" />
+ <distance to= "1582" val= "65.0657" />
+ <direction to= "1580" val= "210.8691358025" />
+ <distance to= "1580" val= "45.6541" />
+</obs>
+<obs from="1695">
+ <direction to= "1580" val= "0.0000000000" />
+ <distance to= "1580" val= "69.9558" />
+ <direction to= "1582" val= "181.5950617284" />
+ <distance to= "1582" val= "40.7870" />
+ <direction to= "1540" val= "192.8462962963" />
+ <distance to= "1540" val= "249.6820" />
+</obs>
+<obs from="1582">
+ <direction to= "1540" val= "0.0003086420" />
+ <distance to= "1540" val= "209.6478" />
+ <direction to= "1695" val= "186.5799382716" />
+ <distance to= "1695" val= "40.7865" />
+ <direction to= "1580" val= "198.2163580247" />
+ <distance to= "1580" val= "109.6742" />
+ <direction to= "1696" val= "277.5700617284" />
+ <distance to= "1696" val= "67.7314" />
+</obs>
+<obs from="1696">
+ <direction to= "1582" val= "0.0000000000" />
+ <distance to= "1582" val= "67.7374" />
+ <direction to= "1697" val= "120.6777777778" />
+ <distance to= "1697" val= "75.4584" />
+ <direction to= "1643" val= "203.5274691358" />
+ <distance to= "1643" val= "143.6972" />
+ <direction to= "1014" val= "210.1117283951" />
+ <distance to= "1014" val= "43.6912" />
+ <direction to= "1698" val= "121.2018518519" />
+ <distance to= "1698" val= "132.0758" />
+</obs>
+<obs from="1697">
+ <direction to= "1696" val= "0.0003086420" />
+ <distance to= "1696" val= "75.4730" />
+ <direction to= "1698" val= "201.2302469136" />
+ <distance to= "1698" val= "56.6179" />
+ <direction to= "24-422-286" val= "5.0691358025" />
+</obs>
+<obs from="1698">
+ <direction to= "1696" val= "0.0000000000" />
+ <distance to= "1696" val= "132.0937" />
+ <direction to= "1697" val= "0.7055555556" />
+ <distance to= "1697" val= "56.6189" />
+ <direction to= "24-422-220" val= "3.2438271605" />
+ <direction to= "1665" val= "208.7206790123" />
+ <distance to= "1665" val= "53.1364" />
+</obs>
+<obs from="1982">
+ <direction to= "1696" val= "0.0000000000" />
+ <distance to= "1696" val= "67.7579" />
+ <direction to= "1580" val= "320.5743827160" />
+</obs>
+<obs from="1699">
+ <direction to= "1014" val= "0.0000000000" />
+ <distance to= "1014" val= "24.8112" />
+ <direction to= "1582" val= "9.6172839506" />
+ <distance to= "1582" val= "135.5517" />
+ <direction to= "1643" val= "211.2293209877" />
+ <distance to= "1643" val= "75.8057" />
+</obs>
+<obs from="1643">
+ <direction to= "25-3059" val= "0.0003086420" />
+ <direction to= "1699" val= "374.2416666667" />
+ <distance to= "1699" val= "75.8058" />
+ <direction to= "1005" val= "102.0780864198" />
+ <distance to= "1005" val= "112.3786" />
+</obs>
+<obs from="1677">
+ <direction to= "25-3053" val= "0.0000000000" />
+ <direction to= "24-422-220" val= "359.0802469136" />
+ <direction to= "24-244-480" val= "359.9947530864" />
+ <direction to= "24-422-286" val= "360.2790123457" />
+ <direction to= "1700" val= "78.3024691358" />
+ <distance to= "1700" val= "48.3188" />
+</obs>
+<obs from="1700">
+ <direction to= "1677" val= "0.0000000000" />
+ <distance to= "1677" val= "48.3202" />
+ <direction to= "25-3138" val= "142.1756172840" />
+</obs>
+<obs from="1016">
+ <direction to= "25-3138" val= "0.0003086420" />
+ <direction to= "25-3014" val= "5.4509259259" />
+ <direction to= "25-3059" val= "40.8398148148" />
+ <direction to= "24-4424" val= "109.6283950617" />
+ <direction to= "1701" val= "217.1811728395" />
+ <distance to= "1701" val= "108.1296" />
+</obs>
+<obs from="1701">
+ <direction to= "25-3138" val= "0.0003086420" />
+ <direction to= "25-3014" val= "5.3450617284" />
+ <direction to= "25-3059" val= "40.0290123457" />
+ <direction to= "25-3143" val= "350.5753086420" />
+ <direction to= "25-3053" val= "379.8969135802" />
+ <direction to= "1016" val= "16.9111111111" />
+ <distance to= "1016" val= "108.1266" />
+ <direction to= "1702" val= "324.3925925926" />
+ <distance to= "1702" val= "141.6415" />
+</obs>
+<obs from="1702">
+ <direction to= "25-3014" val= "0.0000000000" />
+ <direction to= "25-3138" val= "394.7382716049" />
+ <direction to= "1701" val= "117.8750000000" />
+ <distance to= "1701" val= "141.6423" />
+ <direction to= "1678" val= "362.0123456790" />
+ <distance to= "1678" val= "30.6373" />
+</obs>
+</points-observations>
+</network>
+</gama-local>
+

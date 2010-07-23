@@ -1,0 +1,84 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+<gama-local version="2.0">
+<network>
+
+<description>
+demo data for testing envelope adjustment classes
+
+A = [ 1   0   0   0   0   0
+     -1   1   0   0   0   0
+      0  -1   1   0   0   0
+      0   0  -1   1   0   0
+      0   0   0  -1   1   0
+      0   0   0   0  -1   1
+      1   0   0   0   0  -1 ]
+
+b = [ 0; 1; 2; 3; 4; 5; 6 ]
+
+N = [ 3  -1   0   0   0  -1
+     -1   2  -1   0   0   0
+      0  -1   2  -1   0   0
+      0   0  -1   2  -1   0
+      0   0   0  -1   2  -1
+     -1   0   0   0  -1   2 ]
+
+n = [ 5; -1; -1; -1; -1; -1 ]
+
+# Cholesky(N) = L*D*L'
+
+D = [ 3.00000     0        0        0        0        0   
+         0     1.66667     0        0        0        0   
+         0        0     1.40000     0        0        0   
+         0        0        0     1.28571     0        0   
+         0        0        0        0     1.22222     0   
+         0        0        0        0        0     0.54545 ]
+
+L = [    1         0         0         0         0         0   
+     -0.33333      1         0         0         0         0   
+         0     -0.60000      1         0         0         0   
+         0         0     -0.71429      1         0         0   
+         0         0         0     -0.77778      1         0   
+     -0.33333  -0.20000  -0.14286  -0.11111  -0.90909      1 ]
+
+x = [ 0; -2.5; -4.0; -4.5; -4.0; -2.5 ]       # x = inv(N)*n
+
+perm = [ 1  0  0  0  0  0
+         0  0  0  0  0  1
+         0  1  0  0  0  0
+         0  0  0  0  1  0
+         0  0  1  0  0  0
+         0  0  0  1  0  0 ]
+</description>
+
+<parameters  sigma-apr="1" />
+
+<points-observations>
+
+<point id="A" adj="z" z="100.000" />
+<point id="B" adj="z" z="100.000" />
+<point id="C" adj="z" z="100.000" />
+<point id="D" adj="z" z="100.000" />
+<point id="E" adj="z" z="100.000" />
+<point id="F" adj="z" z="100.000" />
+
+<coordinates>
+<point id="A" z="100.000" />
+<cov-mat dim="1" band="0" >
+   1.0
+</cov-mat>
+</coordinates>
+
+<height-differences>
+  <dh from="A" to="B" val="0.001" dist="1.0" />  <!-- dist. in km -->
+  <dh from="B" to="C" val="0.002" dist="1.0" />
+  <dh from="C" to="D" val="0.003" dist="1.0" />
+  <dh from="D" to="E" val="0.004" dist="1.0" />
+  <dh from="E" to="F" val="0.005" dist="1.0" />
+  <dh from="F" to="A" val="0.006" dist="1.0" />
+</height-differences>
+
+</points-observations>
+</network>
+</gama-local>
+

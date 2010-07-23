@@ -1,0 +1,158 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+<gama-local version="2.0">
+<network axes-xy="sw">
+  <description>
+  **Zkusebni davka*ZPK*Semily*T1538_15.REC**
+  </description>
+  <parameters                    sigma-apr       = "10"
+                                 tol-abs         = "140"  />
+  <points-observations           direction-stdev = "30"
+                                 distance-stdev  = "15"  >
+   <!--              seznam bodu             -->
+   <point id="7200000522" x="1004976.12"  y="643273.12"  adj="XY" />
+   <point id="7200000628" x="1004593.25"  y="643551.12"  adj="XY" />
+   <point id="7200000629" x="1004688.63"  y="643546.23"  adj="XY" />
+   <point id="7200000631" x="1004743.81"  y="643474.11"  adj="XY" />
+   <point id="7200000706" x="1004732.47"  y="644539.35"  adj="XY" />
+   <point id="      0000" adj="xy" />
+   <point id="0115384068" adj="xy" />
+   <point id="0115384069" adj="xy" />
+   <point id="0115384070" adj="xy" />
+   <point id="0115384071" adj="xy" />
+   <point id="0115384072" adj="xy" />
+   <point id="0115384073" adj="xy" />
+   <point id="0115384074" adj="xy" />
+
+   <point id="0115384075" adj="xy" />
+   <!--      konec seznamu bodu  (celkem:   14)     -->
+   <obs from="7200000629">
+   <!-- Stanovisko No:  1   -->
+    <direction  to="      0000" val="0.0000"/>
+    <direction  to="7200000706" val="136.8645"/>
+    <direction  to="7200000706" val="136.8617"/>
+    <direction  to="0115384068" val="1.6935"/>
+    <distance   to="0115384068" val="92.17"  />
+    <direction  to="0115384068" val="1.6907"/>
+    <distance   to="0115384068" val="92.17"  />
+    <direction  to="      0000" val="399.9931"/>
+    <direction  to="      0000" val="0.0000"/>
+    <direction  to="7200000628" val="236.4130"/>
+    <distance   to="7200000628" val="95.50"  />
+    <direction  to="7200000628" val="236.4103"/>
+    <distance   to="7200000628" val="95.51"  />
+    <direction  to="7200000706" val="136.8643"/>
+    <direction  to="7200000706" val="136.8628"/>
+   </obs>
+   <obs from="0115384068">
+   <!-- Stanovisko No:  2   -->
+    <direction  to="      0000" val="0.0000"/>
+    <direction  to="7200000629" val="89.7825"/>
+    <distance   to="7200000629" val="92.16"  />
+
+    <direction  to="7200000629" val="89.7805"/>
+    <distance   to="7200000629" val="92.16"  />
+    <direction  to="7200000628" val="107.4532"/>
+    <distance   to="7200000628" val="180.75"  />
+    <direction  to="7200000628" val="107.4558"/>
+    <distance   to="7200000628" val="180.74"  />
+    <direction  to="7200000631" val="176.4975"/>
+    <direction  to="7200000631" val="176.4973"/>
+    <direction  to="0115384069" val="238.0846"/>
+    <distance   to="0115384069" val="34.49"  />
+    <direction  to="0115384069" val="238.0786"/>
+    <distance   to="0115384069" val="34.49"  />
+    <direction  to="0115384070" val="356.2877"/>
+    <distance   to="0115384070" val="33.12"  />
+    <direction  to="0115384070" val="356.2884"/>
+    <distance   to="0115384070" val="33.12"  />
+    <direction  to="0115384071" val="6.3029"/>
+    <distance   to="0115384071" val="78.63"  />
+    <direction  to="0115384071" val="6.3010"/>
+    <distance   to="0115384071" val="78.63"  />
+    <direction  to="      0000" val="399.9836"/>
+   </obs>
+   <obs from="0115384069">
+   <!-- Stanovisko No:  3   -->
+    <direction  to="      0000" val="0.0000"/>
+
+    <direction  to="0115384072" val="389.4446"/>
+    <distance   to="0115384072" val="167.44"  />
+    <direction  to="0115384072" val="389.4438"/>
+    <distance   to="0115384072" val="167.44"  />
+    <direction  to="7200000631" val="198.7986"/>
+    <direction  to="7200000631" val="198.8004"/>
+    <direction  to="0115384068" val="139.2892"/>
+    <distance   to="0115384068" val="34.50"  />
+    <direction  to="0115384068" val="139.2863"/>
+    <distance   to="0115384068" val="34.50"  />
+    <direction  to="      0000" val="399.9979"/>
+   </obs>
+   <obs from="0115384072">
+   <!-- Stanovisko No:  4   -->
+    <direction  to="      0000" val="0.0000"/>
+    <direction  to="0115384069" val="189.0342"/>
+    <distance   to="0115384069" val="167.44"  />
+    <direction  to="0115384069" val="189.0335"/>
+    <distance   to="0115384069" val="167.44"  />
+    <direction  to="0115384075" val="390.5274"/>
+    <distance   to="0115384075" val="119.47"  />
+    <direction  to="0115384075" val="390.5255"/>
+    <distance   to="0115384075" val="119.47"  />
+    <direction  to="0115384074" val="389.8926"/>
+    <distance   to="0115384074" val="81.46"  />
+
+    <direction  to="0115384074" val="389.8932"/>
+    <distance   to="0115384074" val="81.47"  />
+    <direction  to="0115384073" val="393.5998"/>
+    <distance   to="0115384073" val="51.00"  />
+    <direction  to="0115384073" val="393.5987"/>
+    <distance   to="0115384073" val="51.00"  />
+    <direction  to="      0000" val="399.9897"/>
+   </obs>
+   <obs from="0115384073">
+   <!-- Stanovisko No:  5   -->
+    <direction  to="      0000" val="0.0000"/>
+    <direction  to="0115384072" val="193.5294"/>
+    <distance   to="0115384072" val="51.01"  />
+    <direction  to="0115384072" val="193.5286"/>
+    <distance   to="0115384072" val="51.00"  />
+    <direction  to="0115384074" val="383.6610"/>
+    <distance   to="0115384074" val="30.69"  />
+    <direction  to="0115384074" val="383.6559"/>
+    <distance   to="0115384074" val="30.69"  />
+    <direction  to="0115384075" val="388.1747"/>
+    <distance   to="0115384075" val="68.58"  />
+    <direction  to="0115384075" val="388.1657"/>
+    <distance   to="0115384075" val="68.57"  />
+    <direction  to="7200000522" val="353.2870"/>
+    <distance   to="7200000522" val="68.40"  />
+
+    <direction  to="7200000522" val="353.2829"/>
+    <distance   to="7200000522" val="68.40"  />
+    <direction  to="      0000" val="399.9979"/>
+   </obs>
+   <obs from="0115384074">
+   <!-- Stanovisko No:  6   -->
+    <direction  to="      0000" val="0.0000"/>
+    <direction  to="0115384072" val="109.1660"/>
+    <distance   to="0115384072" val="81.46"  />
+    <direction  to="0115384072" val="109.1674"/>
+    <distance   to="0115384072" val="81.46"  />
+    <direction  to="0115384073" val="102.9991"/>
+    <distance   to="0115384073" val="30.69"  />
+    <direction  to="0115384073" val="102.9986"/>
+    <distance   to="0115384073" val="30.69"  />
+    <direction  to="7200000522" val="251.6279"/>
+    <distance   to="7200000522" val="43.49"  />
+    <direction  to="7200000522" val="251.6236"/>
+    <distance   to="7200000522" val="43.49"  />
+    <direction  to="0115384075" val="311.1620"/>
+    <distance   to="0115384075" val="38.03"  />
+    <direction  to="0115384075" val="311.1622"/>
+    <distance   to="0115384075" val="38.03"  />
+    <direction  to="      0000" val="399.9959"/>
+   </obs>
+  </points-observations>
+</network>
+</gama-local>
