@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
+
+<gama-local version="2.0">
+<network>
+
+<description>
+Zdenek Skorepa: Digital Level Instrument DNA03 and Accuracy of
+Differences of Elevation Determined by Levelling, 
+
+GaKO 7, 59/7. 2010, pp. 137-141, ISSN 0016-7096
+</description>
+
+<!-- parameters  sigma-apr="60" / -->
+
+<points-observations>
+
+<point id="A" z="0.000" fix="z"/>
+<point id="B"           adj="z" />
+<point id="C"           adj="z" />
+<point id="D"           adj="z" />
+<point id="E"           adj="z" />
+<point id="F"           adj="z" />
+
+
+<height-differences>
+  <dh from="A" to="B" val= "+0.12479" dist="0.12636" />  <!-- dist. in km -->
+  <dh from="B" to="A" val= "-0.12473" dist="0.12636" />
+  <dh from="E" to="A" val= "+2.66193" dist="0.24195" />  <!-- 2 -->
+  <dh from="A" to="E" val= "-2.66204" dist="0.24195" />
+  <dh from="D" to="C" val= "+0.82741" dist="0.54424" />  <!-- 3 -->
+  <dh from="C" to="D" val= "-0.82682" dist="0.54424" />
+  <dh from="E" to="D" val= "+8.34616" dist="0.27615" />  <!-- 4 -->
+  <dh from="D" to="E" val= "-8.34621" dist="0.27615" />
+  <dh from="E" to="F" val= "-3.14431" dist="0.14442" />  <!-- 5 -->
+  <dh from="F" to="E" val= "+3.14447" dist="0.14442" />
+  <dh from="B" to="F" val= "-5.93123" dist="0.36160" />  <!-- 6 -->
+  <dh from="F" to="B" val= "+5.93105" dist="0.36160" />
+  <dh from="A" to="F" val= "-5.80611" dist="0.35038" />  <!-- 7 -->
+  <dh from="F" to="A" val= "+5.80630" dist="0.35038" />
+  <dh from="F" to="D" val="+11.49133" dist="0.54641" />  <!-- 8 -->
+  <dh from="D" to="F" val="-11.49079" dist="0.54641" />
+  <dh from="C" to="A" val= "-6.51194" dist="0.21619" />  <!-- 9 -->
+  <dh from="A" to="C" val= "+6.51220" dist="0.21619" />
+</height-differences>
+
+</points-observations>
+
+</network>
+</gama-local>
+
+
