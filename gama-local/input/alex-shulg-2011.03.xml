@@ -1,0 +1,846 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<gama-local>
+  <network angles="right-handed" axes-xy="ne">
+    <points-observations>
+      <point id="17955ф" x="102840.07" y="79127.79" fix="xy" />
+      <point id="15863И" x="102212.76" y="80630.95" fix="xy" />
+      <point id="Б7227Б" x="102753.22" y="79287.31" fix="xy" />
+      <point id="МобиДик" x="101755.53" y="79728.62" fix="xy" />
+      <point id="T21" adj="xy" />
+      <point id="T2" adj="xy" />
+      <point id="301" adj="xy" />
+      <point id="302" adj="xy" />
+      <point id="303" adj="xy" />
+      <point id="304" adj="xy" />
+      <point id="305" adj="xy" />
+      <point id="306" adj="xy" />
+      <point id="307" adj="xy" />
+      <point id="308" adj="xy" />
+      <point id="309" adj="xy" />
+      <point id="310" adj="xy" />
+      <point id="311" adj="xy" />
+      <point id="312" adj="xy" />
+      <point id="313" adj="xy" />
+      <point id="314" adj="xy" />
+      <point id="T22" adj="xy" />
+      <point id="T23" adj="xy" />
+      <point id="V3" adj="xy" />
+      <point id="316" adj="xy" />
+      <point id="317" adj="xy" />
+      <point id="318" adj="xy" />
+      <point id="319" adj="xy" />
+      <point id="320" adj="xy" />
+      <point id="321" adj="xy" />
+      <point id="322" adj="xy" />
+      <point id="323" adj="xy" />
+      <point id="324" adj="xy" />
+      <point id="325" adj="xy" />
+      <point id="326" adj="xy" />
+      <point id="327" adj="xy" />
+      <point id="328" adj="xy" />
+      <point id="T24" adj="xy" />
+      <point id="V2" adj="xy" />
+      <point id="329" adj="xy" />
+      <point id="330" adj="xy" />
+      <point id="331" adj="xy" />
+      <point id="332" adj="xy" />
+      <point id="333" adj="xy" />
+      <point id="334" adj="xy" />
+      <point id="335" adj="xy" />
+      <point id="336" adj="xy" />
+      <point id="337" adj="xy" />
+      <point id="338" adj="xy" />
+      <point id="339" adj="xy" />
+      <point id="340" adj="xy" />
+      <point id="341" adj="xy" />
+      <point id="T25" adj="xy" />
+      <point id="342" adj="xy" />
+      <point id="343" adj="xy" />
+      <point id="344" adj="xy" />
+      <point id="345" adj="xy" />
+      <point id="T26" adj="xy" />
+      <point id="346" adj="xy" />
+      <point id="347" adj="xy" />
+      <point id="348" adj="xy" />
+      <point id="349" adj="xy" />
+      <point id="350" adj="xy" />
+      <point id="351" adj="xy" />
+      <point id="352" adj="xy" />
+      <point id="T27" adj="xy" />
+      <point id="353" adj="xy" />
+      <point id="354" adj="xy" />
+      <point id="355" adj="xy" />
+      <point id="356" adj="xy" />
+      <point id="357" adj="xy" />
+      <point id="358" adj="xy" />
+      <point id="359" adj="xy" />
+      <point id="360" adj="xy" />
+      <point id="361" adj="xy" />
+      <point id="362" adj="xy" />
+      <point id="T9" adj="xy" />
+      <point id="363" adj="xy" />
+      <point id="364" adj="xy" />
+      <point id="365" adj="xy" />
+      <point id="366" adj="xy" />
+      <point id="367" adj="xy" />
+      <point id="368" adj="xy" />
+      <point id="369" adj="xy" />
+      <point id="370" adj="xy" />
+      <point id="371" adj="xy" />
+      <point id="372" adj="xy" />
+      <point id="T8" adj="xy" />
+      <point id="373" adj="xy" />
+      <point id="374" adj="xy" />
+      <point id="T1" adj="xy" />
+      <point id="T3" adj="xy" />
+      <point id="1" adj="xy" />
+      <point id="2" adj="xy" />
+      <point id="3" adj="xy" />
+      <point id="4" adj="xy" />
+      <point id="5" adj="xy" />
+      <point id="6" adj="xy" />
+      <point id="7" adj="xy" />
+      <point id="8" adj="xy" />
+      <point id="9" adj="xy" />
+      <point id="10" adj="xy" />
+      <point id="11" adj="xy" />
+      <point id="12" adj="xy" />
+      <point id="13" adj="xy" />
+      <point id="14" adj="xy" />
+      <point id="15" adj="xy" />
+      <point id="16" adj="xy" />
+      <point id="17" adj="xy" />
+      <point id="18" adj="xy" />
+      <point id="19" adj="xy" />
+      <point id="20" adj="xy" />
+      <point id="21" adj="xy" />
+      <point id="22" adj="xy" />
+      <point id="23" adj="xy" />
+      <point id="24" adj="xy" />
+      <point id="25" adj="xy" />
+      <point id="26" adj="xy" />
+      <point id="27" adj="xy" />
+      <point id="28" adj="xy" />
+      <point id="29" adj="xy" />
+      <point id="30" adj="xy" />
+      <point id="T4" adj="xy" />
+      <point id="T5" adj="xy" />
+      <point id="31" adj="xy" />
+      <point id="32" adj="xy" />
+      <point id="33" adj="xy" />
+      <point id="34" adj="xy" />
+      <point id="35" adj="xy" />
+      <point id="36" adj="xy" />
+      <point id="37" adj="xy" />
+      <point id="38" adj="xy" />
+      <point id="39" adj="xy" />
+      <point id="40" adj="xy" />
+      <point id="V1" adj="xy" />
+      <point id="T6" adj="xy" />
+      <point id="41" adj="xy" />
+      <point id="42" adj="xy" />
+      <point id="43" adj="xy" />
+      <point id="44" adj="xy" />
+      <point id="45" adj="xy" />
+      <point id="46" adj="xy" />
+      <point id="47" adj="xy" />
+      <point id="48" adj="xy" />
+      <point id="49" adj="xy" />
+      <point id="50" adj="xy" />
+      <point id="51" adj="xy" />
+      <point id="52" adj="xy" />
+      <point id="53" adj="xy" />
+      <point id="54" adj="xy" />
+      <point id="55" adj="xy" />
+      <point id="56" adj="xy" />
+      <point id="57" adj="xy" />
+      <point id="58" adj="xy" />
+      <point id="59" adj="xy" />
+      <point id="60" adj="xy" />
+      <point id="61" adj="xy" />
+      <point id="62" adj="xy" />
+      <point id="63" adj="xy" />
+      <point id="64" adj="xy" />
+      <point id="65" adj="xy" />
+      <point id="66" adj="xy" />
+      <point id="67" adj="xy" />
+      <point id="68" adj="xy" />
+      <point id="69" adj="xy" />
+      <point id="70" adj="xy" />
+      <point id="71" adj="xy" />
+      <point id="72" adj="xy" />
+      <point id="73" adj="xy" />
+      <point id="74" adj="xy" />
+      <point id="75" adj="xy" />
+      <point id="76" adj="xy" />
+      <point id="77" adj="xy" />
+      <point id="78" adj="xy" />
+      <point id="79" adj="xy" />
+      <point id="80" adj="xy" />
+      <point id="81" adj="xy" />
+      <point id="82" adj="xy" />
+      <point id="83" adj="xy" />
+      <point id="84" adj="xy" />
+      <point id="85" adj="xy" />
+      <point id="86" adj="xy" />
+      <point id="87" adj="xy" />
+      <point id="88" adj="xy" />
+      <point id="89" adj="xy" />
+      <point id="90" adj="xy" />
+      <point id="91" adj="xy" />
+      <point id="92" adj="xy" />
+      <point id="93" adj="xy" />
+      <point id="94" adj="xy" />
+      <point id="95" adj="xy" />
+      <point id="96" adj="xy" />
+      <point id="97" adj="xy" />
+      <point id="98" adj="xy" />
+      <point id="T7" adj="xy" />
+      <point id="99" adj="xy" />
+      <point id="100" adj="xy" />
+      <point id="101" adj="xy" />
+      <point id="102" adj="xy" />
+      <point id="103" adj="xy" />
+      <point id="104" adj="xy" />
+      <point id="105" adj="xy" />
+      <point id="106" adj="xy" />
+      <point id="107" adj="xy" />
+      <point id="108" adj="xy" />
+      <point id="109" adj="xy" />
+      <point id="110" adj="xy" />
+      <point id="111" adj="xy" />
+      <point id="112" adj="xy" />
+      <point id="113" adj="xy" />
+      <point id="114" adj="xy" />
+      <point id="115" adj="xy" />
+      <point id="116" adj="xy" />
+      <point id="117" adj="xy" />
+      <point id="118" adj="xy" />
+      <point id="119" adj="xy" />
+      <point id="120" adj="xy" />
+      <point id="121" adj="xy" />
+      <point id="122" adj="xy" />
+      <point id="123" adj="xy" />
+      <point id="124" adj="xy" />
+      <point id="125" adj="xy" />
+      <point id="126" adj="xy" />
+      <point id="127" adj="xy" />
+      <point id="128" adj="xy" />
+      <point id="129" adj="xy" />
+      <point id="130" adj="xy" />
+      <point id="131" adj="xy" />
+      <point id="132" adj="xy" />
+      <point id="133" adj="xy" />
+      <point id="134" adj="xy" />
+      <point id="135" adj="xy" />
+      <point id="136" adj="xy" />
+      <point id="137" adj="xy" />
+      <point id="138" adj="xy" />
+      <point id="139" adj="xy" />
+      <point id="140" adj="xy" />
+      <point id="141" adj="xy" />
+      <point id="142" adj="xy" />
+      <point id="143" adj="xy" />
+      <point id="144" adj="xy" />
+      <point id="145" adj="xy" />
+      <point id="146" adj="xy" />
+      <point id="147" adj="xy" />
+      <point id="148" adj="xy" />
+      <obs from="T21">
+        <direction to="T2" val="0" stdev="10" />
+        <direction to="301" val="21.1618444444444" stdev="10" />
+        <distance to="301" val="105.07177520747806" stdev="5" />
+        <direction to="302" val="239.111844444444" stdev="10" />
+        <distance to="302" val="20.879269546763094" stdev="5" />
+        <direction to="303" val="197.541466666667" stdev="10" />
+        <distance to="303" val="19.79612373730912" stdev="5" />
+        <direction to="304" val="108.4569" stdev="10" />
+        <distance to="304" val="107.03575952675197" stdev="5" />
+        <direction to="305" val="110.579122222222" stdev="10" />
+        <distance to="305" val="112.23356200532821" stdev="5" />
+        <direction to="306" val="108.259366666667" stdev="10" />
+        <distance to="306" val="64.649033625074409" stdev="5" />
+        <direction to="307" val="110.505666666667" stdev="10" />
+        <distance to="307" val="103.61640977146338" stdev="5" />
+        <direction to="308" val="51.5353" stdev="10" />
+        <distance to="308" val="114.51518332798936" stdev="5" />
+        <direction to="309" val="18.4448666666667" stdev="10" />
+        <distance to="309" val="104.25693118586965" stdev="5" />
+        <direction to="310" val="7.95813333333332" stdev="10" />
+        <distance to="310" val="106.57426894137592" stdev="5" />
+        <direction to="311" val="6.31307777777776" stdev="10" />
+        <distance to="311" val="106.77665674736171" stdev="5" />
+        <direction to="312" val="259.069866666667" stdev="10" />
+        <distance to="312" val="28.905674419707491" stdev="5" />
+        <direction to="313" val="254.352888888889" stdev="10" />
+        <distance to="313" val="26.956403259787567" stdev="5" />
+        <direction to="314" val="213.601966666667" stdev="10" />
+        <distance to="314" val="21.731875207558524" stdev="5" />
+      </obs>
+      <obs from="T21">
+        <direction to="T2" val="0" stdev="10" />
+        <direction to="T22" val="113.897216666667" stdev="10" />
+        <distance to="T22" val="456.03520980594567" stdev="5" />
+      </obs>
+      <obs from="T22">
+        <direction to="T21" val="0" stdev="10" />
+        <direction to="T23" val="200.698455555556" stdev="10" />
+        <distance to="T23" val="335.11299893536136" stdev="5" />
+        <direction to="V3" val="99.6094111111111" stdev="10" />
+        <distance to="V3" val="147.5689588598884" stdev="5" />
+      </obs>
+      <obs from="T22">
+        <direction to="T21" val="0" stdev="10" />
+        <direction to="316" val="28.7965833333333" stdev="10" />
+        <distance to="316" val="83.651391508376221" stdev="5" />
+        <direction to="317" val="31.1863944444444" stdev="10" />
+        <distance to="317" val="47.8802332866663" stdev="5" />
+        <direction to="318" val="37.4012055555556" stdev="10" />
+        <distance to="318" val="46.868241758673129" stdev="5" />
+        <direction to="319" val="36.8950388888889" stdev="10" />
+        <distance to="319" val="54.07785486870894" stdev="5" />
+        <direction to="320" val="61.0684944444444" stdev="10" />
+        <distance to="320" val="35.768359348104305" stdev="5" />
+        <direction to="321" val="69.2184944444444" stdev="10" />
+        <distance to="321" val="43.840642222659426" stdev="5" />
+        <direction to="322" val="144.891027777778" stdev="10" />
+        <distance to="322" val="48.6719593684971" stdev="5" />
+        <direction to="323" val="150.898127777778" stdev="10" />
+        <distance to="323" val="43.880770216633486" stdev="5" />
+        <direction to="324" val="155.790405555556" stdev="10" />
+        <distance to="324" val="47.744299901509315" stdev="5" />
+        <direction to="325" val="165.250283333333" stdev="10" />
+        <distance to="325" val="59.547548212514911" stdev="5" />
+        <direction to="326" val="181.946272222222" stdev="10" />
+        <distance to="326" val="54.8829716405135" stdev="5" />
+        <direction to="327" val="184.479916666667" stdev="10" />
+        <distance to="327" val="31.135729365680106" stdev="5" />
+        <direction to="328" val="10.9762055555556" stdev="10" />
+        <distance to="328" val="9.3189971614430043" stdev="5" />
+      </obs>
+      <obs from="T23">
+        <direction to="T22" val="0" stdev="10" />
+        <direction to="T24" val="193.844386111111" stdev="10" />
+        <distance to="T24" val="136.19693819611643" stdev="5" />
+        <direction to="V2" val="98.2822527777778" stdev="10" />
+        <distance to="V2" val="138.91179070869396" stdev="5" />
+      </obs>
+      <obs from="T23">
+        <direction to="T22" val="0" stdev="10" />
+        <direction to="329" val="20.5663333333333" stdev="10" />
+        <distance to="329" val="96.828982780516085" stdev="5" />
+        <direction to="330" val="40.9613888888889" stdev="10" />
+        <distance to="330" val="76.352945489927478" stdev="5" />
+        <direction to="331" val="20.5725" stdev="10" />
+        <distance to="331" val="96.7979540456799" stdev="5" />
+        <direction to="332" val="125.903366666667" stdev="10" />
+        <distance to="332" val="43.70406627725378" stdev="5" />
+        <direction to="333" val="140.482688888889" stdev="10" />
+        <distance to="333" val="49.859464048921247" stdev="5" />
+        <direction to="334" val="153.403677777778" stdev="10" />
+        <distance to="334" val="135.78425603924515" stdev="5" />
+        <direction to="335" val="174.835466666667" stdev="10" />
+        <distance to="335" val="109.1566159371052" stdev="5" />
+        <direction to="336" val="193.8404" stdev="10" />
+        <distance to="336" val="136.19691083998694" stdev="5" />
+      </obs>
+      <obs from="T24">
+        <direction to="T23" val="0" stdev="10" />
+        <direction to="17955ф" val="205.390433333333" stdev="10" />
+        <distance to="17955ф" val="32.344738439785985" stdev="5" />
+      </obs>
+      <obs from="T24">
+        <direction to="17955ф" val="0" stdev="10" />
+        <direction to="337" val="254.700777777778" stdev="10" />
+        <distance to="337" val="7.1901678670405049" stdev="5" />
+        <direction to="338" val="255.417744444444" stdev="10" />
+        <distance to="338" val="5.2349436644378828" stdev="5" />
+        <direction to="339" val="291.189966666667" stdev="10" />
+        <distance to="339" val="4.0585473948583637" stdev="5" />
+        <direction to="340" val="294.638733333333" stdev="10" />
+        <distance to="340" val="6.1318320225552814" stdev="5" />
+        <direction to="341" val="231.502622222222" stdev="10" />
+        <distance to="341" val="11.6442182792727" stdev="5" />
+      </obs>
+      <obs from="17955ф">
+        <direction to="T24" val="0" stdev="10" />
+        <direction to="T25" val="201.05725" stdev="10" />
+        <distance to="T25" val="98.644916981066" stdev="5" />
+      </obs>
+      <obs from="17955ф">
+        <direction to="T25" val="0" stdev="10" />
+        <direction to="342" val="392.671355555556" stdev="10" />
+        <distance to="342" val="32.622974676522539" stdev="5" />
+        <direction to="343" val="391.6479" stdev="10" />
+        <distance to="343" val="26.599979032474202" stdev="5" />
+        <direction to="344" val="367.467655555556" stdev="10" />
+        <distance to="344" val="16.580933542505679" stdev="5" />
+        <direction to="345" val="353.873833333333" stdev="10" />
+        <distance to="345" val="8.68096400335011" stdev="5" />
+      </obs>
+      <obs from="T25">
+        <direction to="17955ф" val="0" stdev="10" />
+        <direction to="T26" val="111.547683333333" stdev="10" />
+        <distance to="T26" val="111.17284025146162" stdev="5" />
+      </obs>
+      <obs from="T25">
+        <direction to="T26" val="0" stdev="10" />
+        <direction to="346" val="397.801066666667" stdev="10" />
+        <distance to="346" val="36.784318020686449" stdev="5" />
+        <direction to="347" val="48.4754444444444" stdev="10" />
+        <distance to="347" val="11.714816968625451" stdev="5" />
+        <direction to="348" val="385.329766666667" stdev="10" />
+        <distance to="348" val="19.2983132303809" stdev="5" />
+        <direction to="349" val="380.333166666667" stdev="10" />
+        <distance to="349" val="6.9774912042999206" stdev="5" />
+        <direction to="350" val="309.404455555556" stdev="10" />
+        <distance to="350" val="21.049721884355556" stdev="5" />
+        <direction to="351" val="301.5202" stdev="10" />
+        <distance to="351" val="32.380937779334104" stdev="5" />
+        <direction to="352" val="297.911255555556" stdev="10" />
+        <distance to="352" val="8.2199999612968657" stdev="5" />
+      </obs>
+      <obs from="T26">
+        <direction to="T25" val="0" stdev="10" />
+        <direction to="T27" val="194.712961111111" stdev="10" />
+        <distance to="T27" val="71.723444182743023" stdev="5" />
+      </obs>
+      <obs from="T26">
+        <direction to="T27" val="0" stdev="10" />
+        <direction to="353" val="339.736116666667" stdev="10" />
+        <distance to="353" val="39.185314707087578" stdev="5" />
+        <direction to="354" val="321.80895" stdev="10" />
+        <distance to="354" val="32.650486103986871" stdev="5" />
+        <direction to="355" val="336.714505555556" stdev="10" />
+        <distance to="355" val="19.238078601003739" stdev="5" />
+        <direction to="356" val="311.134872222222" stdev="10" />
+        <distance to="356" val="40.875917696750953" stdev="5" />
+        <direction to="357" val="237.556794444444" stdev="10" />
+        <distance to="357" val="100.87764674605377" stdev="5" />
+        <direction to="358" val="231.145683333333" stdev="10" />
+        <distance to="358" val="93.612926778139439" stdev="5" />
+        <direction to="359" val="251.531483333333" stdev="10" />
+        <distance to="359" val="108.40359643537687" stdev="5" />
+        <direction to="360" val="220.406483333333" stdev="10" />
+        <distance to="360" val="98.500630692393131" stdev="5" />
+        <direction to="361" val="202.137961111111" stdev="10" />
+        <distance to="361" val="73.743180352341881" stdev="5" />
+        <direction to="362" val="382.685183333333" stdev="10" />
+        <distance to="362" val="67.093667873778742" stdev="5" />
+      </obs>
+      <obs from="T27">
+        <direction to="T26" val="0" stdev="10" />
+        <direction to="T9" val="192.752161111111" stdev="10" />
+        <distance to="T9" val="148.7629637402618" stdev="5" />
+      </obs>
+      <obs from="T27">
+        <direction to="T9" val="0" stdev="10" />
+        <direction to="363" val="312.12515" stdev="10" />
+        <distance to="363" val="22.436610986483768" stdev="5" />
+        <direction to="364" val="317.140283333333" stdev="10" />
+        <distance to="364" val="16.300948615872603" stdev="5" />
+        <direction to="365" val="292.873916666667" stdev="10" />
+        <distance to="365" val="15.671836416506761" stdev="5" />
+        <direction to="366" val="293.065583333333" stdev="10" />
+        <distance to="366" val="17.662155779247438" stdev="5" />
+        <direction to="367" val="288.984105555556" stdev="10" />
+        <distance to="367" val="17.930319049504853" stdev="5" />
+        <direction to="368" val="291.341816666667" stdev="10" />
+        <distance to="368" val="22.368277750302457" stdev="5" />
+        <direction to="369" val="311.496761111111" stdev="10" />
+        <distance to="369" val="16.744136272970344" stdev="5" />
+        <direction to="370" val="300.190583333333" stdev="10" />
+        <distance to="370" val="16.336724933864115" stdev="5" />
+        <direction to="371" val="250.630705555556" stdev="10" />
+        <distance to="371" val="64.376048892176826" stdev="5" />
+        <direction to="372" val="334.61775" stdev="10" />
+        <distance to="372" val="17.849006505616224" stdev="5" />
+      </obs>
+      <obs from="T9">
+        <direction to="T27" val="0" stdev="10" />
+        <direction to="T8" val="160.550772222222" stdev="10" />
+        <distance to="T8" val="81.424349402402527" stdev="5" />
+      </obs>
+      <obs from="T9">
+        <direction to="T8" val="0" stdev="10" />
+        <direction to="373" val="245.583333333333" stdev="10" />
+        <distance to="373" val="46.880392948541441" stdev="5" />
+        <direction to="374" val="218.483333333333" stdev="10" />
+        <distance to="374" val="56.584088115957464" stdev="5" />
+      </obs>
+      <obs from="17955ф">
+        <direction to="T24" val="0" stdev="10" />
+        <direction to="Б7227Б" val="398.249705555555" stdev="10" />
+      </obs>
+      <obs from="15863И">
+        <direction to="МобиДик" val="0" stdev="10" />
+        <direction to="T1" val="50.5366" stdev="10" />
+        <distance to="T1" val="322.8969931226186" stdev="5" />
+      </obs>
+      <obs from="T1">
+        <direction to="15863И" val="0" stdev="10" />
+        <direction to="T2" val="176.638116666667" stdev="10" />
+        <distance to="T2" val="385.06368593947087" stdev="5" />
+      </obs>
+      <obs from="T2">
+        <direction to="T1" val="0" stdev="10" />
+        <direction to="T3" val="142.189027777778" stdev="10" />
+        <distance to="T3" val="435.28338375939109" stdev="5" />
+        <direction to="T21" val="322.3371" stdev="10" />
+        <distance to="T21" val="68.19295221384769" stdev="5" />
+      </obs>
+      <obs from="T2">
+        <direction to="T3" val="0" stdev="10" />
+        <direction to="1" val="392.441355555556" stdev="10" />
+        <distance to="1" val="394.56345124542435" stdev="5" />
+        <direction to="2" val="392.686733333333" stdev="10" />
+        <distance to="2" val="394.46005058249477" stdev="5" />
+        <direction to="3" val="394.791666666667" stdev="10" />
+        <distance to="3" val="393.99137241474295" stdev="5" />
+        <direction to="4" val="397.060188888889" stdev="10" />
+        <distance to="4" val="397.95099251860722" stdev="5" />
+        <direction to="5" val="397.483022222222" stdev="10" />
+        <distance to="5" val="398.3059736779249" stdev="5" />
+        <direction to="6" val="398.6713" stdev="10" />
+        <distance to="6" val="399.8261907091188" stdev="5" />
+        <direction to="7" val="216.070988888889" stdev="10" />
+        <distance to="7" val="94.761259493144138" stdev="5" />
+        <direction to="8" val="215.125" stdev="10" />
+        <distance to="8" val="94.087895787569565" stdev="5" />
+        <direction to="9" val="206.458333333333" stdev="10" />
+        <distance to="9" val="90.627404147728882" stdev="5" />
+      </obs>
+      <obs from="T3">
+        <direction to="T2" val="0" stdev="10" />
+        <direction to="10" val="284.524688888889" stdev="10" />
+        <distance to="10" val="18.629999556638865" stdev="5" />
+        <direction to="11" val="390.979933333333" stdev="10" />
+        <distance to="11" val="148.02236444805266" stdev="5" />
+        <direction to="12" val="389.848766666667" stdev="10" />
+        <distance to="12" val="144.1753209902962" stdev="5" />
+        <direction to="13" val="388.175922222222" stdev="10" />
+        <distance to="13" val="146.8247834385293" stdev="5" />
+        <direction to="14" val="389.294755555556" stdev="10" />
+        <distance to="14" val="150.73769949444173" stdev="5" />
+        <direction to="15" val="379.490744444444" stdev="10" />
+        <distance to="15" val="182.24098317393953" stdev="5" />
+        <direction to="16" val="379.279322222222" stdev="10" />
+        <distance to="16" val="178.91495301178341" stdev="5" />
+        <direction to="17" val="380.456788888889" stdev="10" />
+        <distance to="17" val="178.33918944704271" stdev="5" />
+        <direction to="18" val="349.493822222222" stdev="10" />
+        <distance to="18" val="182.61807928182623" stdev="5" />
+        <direction to="19" val="381.708333333333" stdev="10" />
+        <distance to="19" val="237.01679792991467" stdev="5" />
+        <direction to="20" val="386.919755555556" stdev="10" />
+        <distance to="20" val="333.05404612686965" stdev="5" />
+        <direction to="21" val="328.197533333333" stdev="10" />
+        <distance to="21" val="262.56162332041032" stdev="5" />
+        <direction to="22" val="327.211422222222" stdev="10" />
+        <distance to="22" val="260.45697162309881" stdev="5" />
+        <direction to="23" val="326.695988888889" stdev="10" />
+        <distance to="23" val="264.68533075926" stdev="5" />
+        <direction to="24" val="327.688266666667" stdev="10" />
+        <distance to="24" val="266.7651533645556" stdev="5" />
+        <direction to="25" val="324.802466666667" stdev="10" />
+        <distance to="25" val="274.61080929578509" stdev="5" />
+        <direction to="26" val="331.072533333333" stdev="10" />
+        <distance to="26" val="290.59148176057045" stdev="5" />
+        <direction to="27" val="333.304011111111" stdev="10" />
+        <distance to="27" val="286.6080544912034" stdev="5" />
+        <direction to="28" val="322.354933333333" stdev="10" />
+        <distance to="28" val="298.11640358416321" stdev="5" />
+        <direction to="29" val="315.626544444444" stdev="10" />
+        <distance to="29" val="286.44452519162672" stdev="5" />
+        <direction to="30" val="316.7608" stdev="10" />
+        <distance to="30" val="287.38107484799127" stdev="5" />
+      </obs>
+      <obs from="T3">
+        <direction to="T2" val="0" stdev="10" />
+        <direction to="T4" val="341.492283333333" stdev="10" />
+        <distance to="T4" val="286.24025941617083" stdev="5" />
+      </obs>
+      <obs from="T4">
+        <direction to="T3" val="0" stdev="10" />
+        <direction to="T5" val="154.006944444444" stdev="10" />
+        <distance to="T5" val="263.4619672890874" stdev="5" />
+      </obs>
+      <obs from="T4">
+        <direction to="T5" val="0" stdev="10" />
+        <direction to="31" val="104.308644444444" stdev="10" />
+        <distance to="31" val="41.68381893082978" stdev="5" />
+        <direction to="32" val="73.9213" stdev="10" />
+        <distance to="32" val="13.361087958535363" stdev="5" />
+        <direction to="33" val="178.544755555556" stdev="10" />
+        <distance to="33" val="37.951648051512336" stdev="5" />
+        <direction to="34" val="189.242288888889" stdev="10" />
+        <distance to="34" val="76.833367318528175" stdev="5" />
+        <direction to="35" val="1.60185555555556" stdev="10" />
+        <distance to="35" val="148.78570674240257" stdev="5" />
+        <direction to="36" val="2.79784444444444" stdev="10" />
+        <distance to="36" val="103.11951966620896" stdev="5" />
+        <direction to="37" val="4.05864444444444" stdev="10" />
+        <distance to="37" val="80.355773154095317" stdev="5" />
+        <direction to="38" val="8.03395555555555" stdev="10" />
+        <distance to="38" val="58.730172475297977" stdev="5" />
+        <direction to="39" val="12.0787" stdev="10" />
+        <distance to="39" val="62.1961249924487" stdev="5" />
+        <direction to="40" val="389.288577777778" stdev="10" />
+        <distance to="40" val="71.678380657180639" stdev="5" />
+      </obs>
+      <obs from="T5">
+        <direction to="T4" val="0" stdev="10" />
+        <direction to="V1" val="96.0949166666667" stdev="10" />
+        <distance to="V1" val="289.95361047534652" stdev="5" />
+        <direction to="T6" val="200.094144444444" stdev="10" />
+        <distance to="T6" val="168.23441881459468" stdev="5" />
+      </obs>
+      <obs from="T5">
+        <direction to="T6" val="0" stdev="10" />
+        <direction to="41" val="122.916666666667" stdev="10" />
+        <distance to="41" val="8.66030919943857" stdev="5" />
+        <direction to="42" val="119.8858" stdev="10" />
+        <distance to="42" val="15.870467709696584" stdev="5" />
+        <direction to="43" val="71.2114222222222" stdev="10" />
+        <distance to="43" val="16.686170196852547" stdev="5" />
+        <direction to="44" val="65.3425888888889" stdev="10" />
+        <distance to="44" val="33.859336794663" stdev="5" />
+        <direction to="45" val="45.1944444444444" stdev="10" />
+        <distance to="45" val="22.964097592894376" stdev="5" />
+        <direction to="46" val="191.277777777778" stdev="10" />
+        <distance to="46" val="74.807189747608859" stdev="5" />
+        <direction to="47" val="179.058644444444" stdev="10" />
+        <distance to="47" val="34.517429724445051" stdev="5" />
+        <direction to="48" val="138.513888888889" stdev="10" />
+        <distance to="48" val="57.160529146199622" stdev="5" />
+        <direction to="49" val="175.490744444444" stdev="10" />
+        <distance to="49" val="34.177561363583528" stdev="5" />
+        <direction to="50" val="155.387344444444" stdev="10" />
+        <distance to="50" val="78.4651514362163" stdev="5" />
+        <direction to="51" val="138.413577777778" stdev="10" />
+        <distance to="51" val="54.851285809997364" stdev="5" />
+        <direction to="52" val="273.367288888889" stdev="10" />
+        <distance to="52" val="22.051174863003691" stdev="5" />
+        <direction to="53" val="276.845677777778" stdev="10" />
+        <distance to="53" val="26.636244500883645" stdev="5" />
+        <direction to="54" val="272.663577777778" stdev="10" />
+        <distance to="54" val="27.822077118244568" stdev="5" />
+        <direction to="55" val="287.379633333333" stdev="10" />
+        <distance to="55" val="53.710190764728317" stdev="5" />
+        <direction to="56" val="20.1574111111111" stdev="10" />
+        <distance to="56" val="46.872790251288272" stdev="5" />
+        <direction to="57" val="19.2438222222222" stdev="10" />
+        <distance to="57" val="71.786954269449637" stdev="5" />
+        <direction to="58" val="388.7963" stdev="10" />
+        <distance to="58" val="52.1902193400231" stdev="5" />
+        <direction to="59" val="366.774688888889" stdev="10" />
+        <distance to="59" val="61.215721647186768" stdev="5" />
+        <direction to="60" val="344.952155555556" stdev="10" />
+        <distance to="60" val="20.972695289936031" stdev="5" />
+        <direction to="61" val="265.336422222222" stdev="10" />
+        <distance to="61" val="33.876353921839907" stdev="5" />
+        <direction to="62" val="214.060188888889" stdev="10" />
+        <distance to="62" val="67.904168742519559" stdev="5" />
+      </obs>
+      <obs from="V1">
+        <direction to="T5" val="0" stdev="10" />
+        <direction to="63" val="2.13734444444444" stdev="10" />
+        <distance to="63" val="169.16278348674555" stdev="5" />
+        <direction to="64" val="7.37963333333333" stdev="10" />
+        <distance to="64" val="169.02636591446219" stdev="5" />
+        <direction to="65" val="7.53395555555556" stdev="10" />
+        <distance to="65" val="157.25176710362567" stdev="5" />
+        <direction to="66" val="8.66203333333333" stdev="10" />
+        <distance to="66" val="126.89292782497701" stdev="5" />
+        <direction to="67" val="15.1142" stdev="10" />
+        <distance to="67" val="128.69514053215835" stdev="5" />
+        <direction to="68" val="398.2392" stdev="10" />
+        <distance to="68" val="95.58975708164229" stdev="5" />
+        <direction to="69" val="0.777777777777778" stdev="10" />
+        <distance to="69" val="82.270539659276039" stdev="5" />
+        <direction to="70" val="5.5571" stdev="10" />
+        <distance to="70" val="84.440829471954345" stdev="5" />
+        <direction to="71" val="12.3503111111111" stdev="10" />
+        <distance to="71" val="83.12499450667957" stdev="5" />
+        <direction to="72" val="13.3734555555556" stdev="10" />
+        <distance to="72" val="83.354911784903763" stdev="5" />
+        <direction to="73" val="12.7839555555556" stdev="10" />
+        <distance to="73" val="89.2186034389546" stdev="5" />
+        <direction to="74" val="19.8240777777778" stdev="10" />
+        <distance to="74" val="91.4202053680576" stdev="5" />
+        <direction to="75" val="21.1697555555556" stdev="10" />
+        <distance to="75" val="85.606781342861368" stdev="5" />
+        <direction to="76" val="59.8657444444444" stdev="10" />
+        <distance to="76" val="130.1160815285954" stdev="5" />
+        <direction to="77" val="61.8040111111111" stdev="10" />
+        <distance to="77" val="135.70432614986206" stdev="5" />
+        <direction to="78" val="62.2268555555556" stdev="10" />
+        <distance to="78" val="126.32399165187115" stdev="5" />
+        <direction to="79" val="38.2129666666667" stdev="10" />
+        <distance to="79" val="195.31765665797136" stdev="5" />
+        <direction to="80" val="51.8472222222222" stdev="10" />
+        <distance to="80" val="254.81117465004252" stdev="5" />
+        <direction to="81" val="128.734566666667" stdev="10" />
+        <distance to="81" val="116.57990738875957" stdev="5" />
+        <direction to="82" val="5.76543333333333" stdev="10" />
+        <distance to="82" val="76.2123690983911" stdev="5" />
+        <direction to="83" val="98.6496888888889" stdev="10" />
+        <distance to="83" val="2.8034365188649031" stdev="5" />
+        <direction to="84" val="252.302466666667" stdev="10" />
+        <distance to="84" val="4.9526214088599492" stdev="5" />
+        <direction to="85" val="178.785488888889" stdev="10" />
+        <distance to="85" val="6.4189798661922612" stdev="5" />
+        <direction to="86" val="103.055555555556" stdev="10" />
+        <distance to="86" val="47.331015267274367" stdev="5" />
+        <direction to="87" val="111.305555555556" stdev="10" />
+        <distance to="87" val="47.680062456455985" stdev="5" />
+        <direction to="88" val="110.294755555556" stdev="10" />
+        <distance to="88" val="53.77547741001348" stdev="5" />
+        <direction to="89" val="103.314811111111" stdev="10" />
+        <distance to="89" val="53.568748557338246" stdev="5" />
+        <direction to="90" val="103.197533333333" stdev="10" />
+        <distance to="90" val="78.487725368780332" stdev="5" />
+        <direction to="91" val="108.143522222222" stdev="10" />
+        <distance to="91" val="78.848968759382913" stdev="5" />
+        <direction to="92" val="107.875" stdev="10" />
+        <distance to="92" val="84.520859280121883" stdev="5" />
+        <direction to="93" val="128.854933333333" stdev="10" />
+        <distance to="93" val="91.589175087001578" stdev="5" />
+        <direction to="94" val="132.094133333333" stdev="10" />
+        <distance to="94" val="93.310074395336954" stdev="5" />
+        <direction to="95" val="131.601855555556" stdev="10" />
+        <distance to="95" val="100.49243607773482" stdev="5" />
+        <direction to="96" val="126.759255555556" stdev="10" />
+        <distance to="96" val="56.963510613682068" stdev="5" />
+        <direction to="97" val="130.479933333333" stdev="10" />
+        <distance to="97" val="59.494444403967854" stdev="5" />
+        <direction to="98" val="18.5509222222222" stdev="10" />
+        <distance to="98" val="133.72632336430635" stdev="5" />
+      </obs>
+      <obs from="T6">
+        <direction to="T5" val="0" stdev="10" />
+        <direction to="T7" val="195.1142" stdev="10" />
+        <distance to="T7" val="126.4807930033094" stdev="5" />
+      </obs>
+      <obs from="T6">
+        <direction to="T7" val="0" stdev="10" />
+        <direction to="99" val="144.648144444444" stdev="10" />
+        <distance to="99" val="25.016389271222604" stdev="5" />
+        <direction to="100" val="124.563266666667" stdev="10" />
+        <distance to="100" val="47.273516292980375" stdev="5" />
+        <direction to="101" val="149.854933333333" stdev="10" />
+        <distance to="101" val="13.704244116650026" stdev="5" />
+        <direction to="102" val="126.313266666667" stdev="10" />
+        <distance to="102" val="25.837746530809657" stdev="5" />
+        <direction to="103" val="32.5586444444444" stdev="10" />
+        <distance to="103" val="9.8174258105442771" stdev="5" />
+        <direction to="104" val="198.0463" stdev="10" />
+        <distance to="104" val="105.78962784323861" stdev="5" />
+        <direction to="105" val="213.226855555556" stdev="10" />
+        <distance to="105" val="77.014098689218969" stdev="5" />
+        <direction to="106" val="222.566355555556" stdev="10" />
+        <distance to="106" val="38.288899173814151" stdev="5" />
+        <direction to="107" val="319.600311111111" stdev="10" />
+        <distance to="107" val="11.154040261991872" stdev="5" />
+        <direction to="108" val="377.314811111111" stdev="10" />
+        <distance to="108" val="26.148649136024396" stdev="5" />
+        <direction to="109" val="390.395066666667" stdev="10" />
+        <distance to="109" val="50.77956748153521" stdev="5" />
+        <direction to="110" val="395.313266666667" stdev="10" />
+        <distance to="110" val="78.803577508084814" stdev="5" />
+        <direction to="111" val="397.018522222222" stdev="10" />
+        <distance to="111" val="118.95002208713385" stdev="5" />
+        <direction to="112" val="340.350311111111" stdev="10" />
+        <distance to="112" val="45.295921836322186" stdev="5" />
+        <direction to="113" val="361.666666666667" stdev="10" />
+        <distance to="113" val="62.121939550855657" stdev="5" />
+        <direction to="114" val="358.530866666667" stdev="10" />
+        <distance to="114" val="85.262447496666084" stdev="5" />
+        <direction to="115" val="81.3117333333333" stdev="10" />
+        <distance to="115" val="24.773489848561169" stdev="5" />
+        <direction to="116" val="59.7808666666667" stdev="10" />
+        <distance to="116" val="40.920642614049775" stdev="5" />
+        <direction to="117" val="67.9737666666667" stdev="10" />
+        <distance to="117" val="48.813944389569834" stdev="5" />
+        <direction to="118" val="29.6034" stdev="10" />
+        <distance to="118" val="81.5540487078147" stdev="5" />
+        <direction to="119" val="29.0324111111111" stdev="10" />
+        <distance to="119" val="105.73125597292869" stdev="5" />
+        <direction to="120" val="6.71296666666667" stdev="10" />
+        <distance to="120" val="94.68904547896166" stdev="5" />
+        <direction to="121" val="375.151233333333" stdev="10" />
+        <distance to="121" val="87.206749910232219" stdev="5" />
+        <direction to="122" val="323.240744444444" stdev="10" />
+        <distance to="122" val="43.093471717800924" stdev="5" />
+        <direction to="123" val="337.663577777778" stdev="10" />
+        <distance to="123" val="18.966856054741431" stdev="5" />
+      </obs>
+      <obs from="T7">
+        <direction to="T6" val="0" stdev="10" />
+        <direction to="T8" val="178.916666666667" stdev="10" />
+        <distance to="T8" val="265.47346435898351" stdev="5" />
+      </obs>
+      <obs from="T7">
+        <direction to="T8" val="0" stdev="10" />
+        <direction to="124" val="377.861111111111" stdev="10" />
+        <distance to="124" val="22.87381252841184" stdev="5" />
+        <direction to="125" val="2.82253333333333" stdev="10" />
+        <distance to="125" val="41.120480411070126" stdev="5" />
+        <direction to="126" val="57.7808666666667" stdev="10" />
+        <distance to="126" val="44.371723451738177" stdev="5" />
+        <direction to="127" val="85.9336444444445" stdev="10" />
+        <distance to="127" val="28.407997108698414" stdev="5" />
+        <direction to="128" val="314.641977777778" stdev="10" />
+        <distance to="128" val="63.155423805043235" stdev="5" />
+        <direction to="129" val="334.435188888889" stdev="10" />
+        <distance to="129" val="69.558988143244463" stdev="5" />
+      </obs>
+      <obs from="T8">
+        <direction to="T7" val="0" stdev="10" />
+        <direction to="T9" val="285.015433333333" stdev="10" />
+        <distance to="T9" val="81.3912625300818" stdev="5" />
+      </obs>
+      <obs from="T8">
+        <direction to="T7" val="0" stdev="10" />
+        <direction to="130" val="46.7669777777778" stdev="10" />
+        <distance to="130" val="243.53578842580333" stdev="5" />
+        <direction to="131" val="44.8194444444444" stdev="10" />
+        <distance to="131" val="248.53237096840337" stdev="5" />
+        <direction to="132" val="19.9984555555556" stdev="10" />
+        <distance to="132" val="234.88200035085924" stdev="5" />
+        <direction to="133" val="19.9290111111111" stdev="10" />
+        <distance to="133" val="229.00572191764016" stdev="5" />
+        <direction to="134" val="44.4506222222222" stdev="10" />
+        <distance to="134" val="248.61579158106005" stdev="5" />
+        <direction to="135" val="44.8163555555556" stdev="10" />
+        <distance to="135" val="212.97309158722811" stdev="5" />
+        <direction to="136" val="43.3410444444444" stdev="10" />
+        <distance to="136" val="189.39040421214995" stdev="5" />
+        <direction to="137" val="389.540122222222" stdev="10" />
+        <distance to="137" val="81.833165488515277" stdev="5" />
+        <direction to="138" val="391.087966666667" stdev="10" />
+        <distance to="138" val="81.0665058998737" stdev="5" />
+        <direction to="139" val="362.316355555556" stdev="10" />
+        <distance to="139" val="91.918337293962409" stdev="5" />
+        <direction to="140" val="356.867288888889" stdev="10" />
+        <distance to="140" val="106.25254052404034" stdev="5" />
+        <direction to="141" val="362.486111111111" stdev="10" />
+        <distance to="141" val="79.412388129245727" stdev="5" />
+        <direction to="142" val="339.4429" stdev="10" />
+        <distance to="142" val="87.366699041691987" stdev="5" />
+        <direction to="143" val="337.757711111111" stdev="10" />
+        <distance to="143" val="122.91167991305298" stdev="5" />
+        <direction to="144" val="358.024688888889" stdev="10" />
+        <distance to="144" val="48.6866277706604" stdev="5" />
+        <direction to="145" val="357.925922222222" stdev="10" />
+        <distance to="145" val="41.695627449896762" stdev="5" />
+        <direction to="146" val="354.649688888889" stdev="10" />
+        <distance to="146" val="32.83486567603466" stdev="5" />
+        <direction to="147" val="300.532411111111" stdev="10" />
+        <distance to="147" val="73.168515530981281" stdev="5" />
+        <direction to="148" val="301.918211111111" stdev="10" />
+        <distance to="148" val="78.677212125660688" stdev="5" />
+      </obs>
+    </points-observations>
+  </network>
+</gama-local>
