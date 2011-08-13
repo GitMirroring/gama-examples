@@ -1,9 +1,5 @@
-#
-#  $Id: Makefile,v 1.12 2008/03/30 16:07:55 cepek Exp $ 
-#
-
-GAMA=$(shell pwd)/../../gama/gama-local/gama-local
-VERSION=`$(GAMA) 2>&1 | awk '/version/{print $$7}'`
+GAMA=../../../gama/bin/gama-local
+VERSION=`$(GAMA) --version | awk '/gama-local/{print $$4}'`
 
 .PHONY: results archive
 
@@ -24,13 +20,7 @@ update:
               fi;                                                   \
 	    done
 
-# results:
-# 	@make .test-gama
-# 	make svd
-
-
 svd:
-	@make .test-gama
 	@(cd results;                                 \
 	for i in *.gkf;                               \
 	   do                                         \
@@ -43,7 +33,6 @@ svd:
 	date +%T; )
 
 gso:
-	@make .test-gama
 	@(cd results;                                \
 	for i in *.gkf;                              \
 	   do                                        \
@@ -56,7 +45,6 @@ gso:
 	date +%T; )
 
 cholesky:
-	@make .test-gama
 	@(cd results;                                     \
 	for i in *.gkf;                                   \
 	   do                                             \
@@ -69,7 +57,6 @@ cholesky:
 	date +%T; )
 
 envelope:
-	@make .test-gama
 	@(cd results;                                     \
 	for i in *.gkf;                                   \
 	   do                                             \
@@ -81,13 +68,6 @@ envelope:
 	echo --------;                                    \
 	date +%T; )
 
-.test-gama:
-	@if [ ! -f $(GAMA) ]; then  \
-	   echo; \
-	   echo "******  File not found: $(GAMA)"; \
-	   echo "******  Edit Makefile !"; \
-	   echo; exit 1; \
-	fi
 clean:
 	rm -f `find . -name "*[\~\#]*"`
 	rm -f results/*.gkf
