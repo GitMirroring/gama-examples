@@ -9,7 +9,7 @@ all:
 		          " -- run 'make update' first\n\n\n";     \
 		exit 1;                                            \
 	fi
-	make svd gso cholesky
+	make svd gso cholesky envelope
 
 update:
 	@if [ ! -d results ]; then mkdir results; fi
