@@ -4,7 +4,7 @@
 <!-- this file was created by gamawed 0.02 -->
 
 <gama-local>
-<network axes-xy="en" angles="right-handed">
+<network axes-xy="en" angles="left-handed">
 
 <description>
 Example of inconsistent coordinates and angles <!-- by Reza Ghoddousi fard -->

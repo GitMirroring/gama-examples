@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- [Bug-gama]  Шульга Алексей <Shulg@nppskin.spb.ru> -->
 <gama-local>
-  <network angles="right-handed" axes-xy="ne">
+  <network angles="left-handed" axes-xy="ne">
     <points-observations>
       <point id="17955ф" x="102840.07" y="79127.79" fix="xy" />
       <point id="15863И" x="102212.76" y="80630.95" fix="xy" />
