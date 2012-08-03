@@ -1,0 +1,59 @@
+<?xml version="1.0" ?>
+<!DOCTYPE gama-local
+SYSTEM "http://www.gnu.org/software/gama/gama-local.dtd">
+<gama-local>
+<network axes-xy="ne" angles="left-handed">
+<description>
+XML input stream of points and observation data for program Gama
+by Anton Horpynich (anton@vingeo.com)
+
+Computation of approximate coordinates failed because the angle
+needed for computing of parameters of a circle was smaller than
+0.15 radians (implicit testing criterion).
+</description>
+<!-- parameters are expressed with empty-element tag -->
+<parameters sigma-apr = "10.0" conf-pr = "0.95" 
+            tol-abs = "1000.0"  sigma-act = "apriori" 
+            update-constrained-coordinates="yes"/>
+<points-observations distance-stdev="5.0" direction-stdev="3.0" 
+            zenith-angle-stdev="3.0">
+<point id="A2" y="1221544.475" x="5367487.916" z="112.019" fix="XYZ" />
+<point id="PUT" y="1218470.65" x="5369309.03" fix="XY" />
+<point id="PUT" adj="z" />
+<point id="A" adj="xyz" />
+<obs from="A" >
+  <direction to="A2" val="289-19-36.0" />
+  <s-distance to="A2" val="34.040" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-44.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="A2" val="289-19-32.0" />
+  <s-distance to="A2" val="34.030" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-42.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="A2" val="289-19-32.0" />
+  <s-distance to="A2" val="34.030" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-46.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="A2" val="289-19-29.0" />
+  <s-distance to="A2" val="34.030" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-40.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="A2" val="289-19-32.0" />
+  <s-distance to="A2" val="34.030" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-37.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="A2" val="289-19-30.0" />
+  <s-distance to="A2" val="34.030" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-38.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="A2" val="289-19-31.0" />
+  <s-distance to="A2" val="34.030" from_dh="1.691" to_dh="0.000" />
+  <z-angle to="A2" val="91-47-40.0" from_dh="1.691" to_dh="0.000" />
+  <direction to="PUT" val="114-31-24.0" />
+  <z-angle to="PUT" val="90-00-00.0" />
+  <direction to="PUT" val="114-31-23.0" />
+  <z-angle to="PUT" val="90-00-00.0" />
+  <direction to="PUT" val="114-31-24.0" />
+  <z-angle to="PUT" val="90-00-00.0" />
+  <direction to="PUT" val="114-31-21.0" />
+  <z-angle to="PUT" val="90-00-00.0" />
+  <direction to="PUT" val="114-31-20.0" />
+  <z-angle to="PUT" val="90-00-00.0" />
+</obs>
+</points-observations>
+</network>
+</gama-local>
