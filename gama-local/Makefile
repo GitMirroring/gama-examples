@@ -21,51 +21,31 @@ update:
 	    done
 
 svd:
-	@(cd results;                                 \
-	for i in *.gkf;                               \
-	   do                                         \
-	      echo `date +%T` $(VERSION)-svd $$i;     \
-	      $(GAMA)  --algorithm svd  $$i           \
-                       --text $$i-$(VERSION)-svd      \
-	               --xml  $$i-$(VERSION)-svd.xml; \
-	   done;                                      \
-	echo --------;                                \
-	date +%T; )
+	$(eval export ALGORITHM := $@)
+	make run
 
 gso:
-	@(cd results;                                \
-	for i in *.gkf;                              \
-	   do                                        \
-	      echo `date +%T`  $(VERSION)-gso $$i;   \
-	      $(GAMA) --algorithm gso  $$i           \
-                      --text $$i-$(VERSION)-gso      \
-                      --xml  $$i-$(VERSION)-gso.xml; \
-	   done;                                     \
-	echo --------;                               \
-	date +%T; )
+	$(eval export ALGORITHM := $@)
+	make run
 
 cholesky:
-	@(cd results;                                     \
-	for i in *.gkf;                                   \
-	   do                                             \
-	      echo `date +%T`  $(VERSION)-cholesky $$i;   \
-	      $(GAMA) --algorithm cholesky  $$i           \
-                      --text $$i-$(VERSION)-cholesky      \
-                      --xml  $$i-$(VERSION)-cholesky.xml; \
-           done;                                          \
-	echo --------;                                    \
-	date +%T; )
+	$(eval export ALGORITHM := $@)
+	make run
 
 envelope:
-	@(cd results;                                     \
-	for i in *.gkf;                                   \
-	   do                                             \
-	      echo `date +%T`  $(VERSION)-envelope $$i;   \
-	      $(GAMA) --algorithm envelope  $$i           \
-                      --text $$i-$(VERSION)-envelope      \
-                      --xml  $$i-$(VERSION)-envelope.xml; \
-           done;                                          \
-	echo --------;                                    \
+	$(eval export ALGORITHM := $@)
+	make run
+
+run:
+	@(cd results;                                         \
+	for i in *.gkf;                                       \
+	   do                                                 \
+	      echo `date +%T`  $(VERSION)-$(ALGORITHM) $$i;   \
+	      $(GAMA) --algorithm $(ALGORITHM)  $$i           \
+                      --text $$i-$(VERSION)-$(ALGORITHM)      \
+                      --xml  $$i-$(VERSION)-$(ALGORITHM).xml; \
+           done;                                              \
+	echo --------;                                        \
 	date +%T; )
 
 clean:
