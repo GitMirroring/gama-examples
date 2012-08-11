@@ -1,7 +1,6 @@
 #!/bin/sh
-
+#
 # script for comparing of adjustment results from two versions of gama-local
-# $Id: compare,v 1.2 2004/03/18 17:04:45 cepek Exp $
 
 if ! test $1;
 then
@@ -11,7 +10,7 @@ then
    echo
    echo example
    echo
-   echo ./compare 1.7.08-svd 1.7.09-gso
+   echo ./compare 1.7.08-svd 1.7.09-gso [.xml]
    echo     
    exit 0
 fi
@@ -28,16 +27,16 @@ do
        if test -f $n-$2;
        then
           echo
-          echo diff $n-$1 $n-$2 
+          echo diff $n-$1$3 $n-$2$3 
           echo
-          diff $n-$1 $n-$2 -B
+          diff $n-$1$3 $n-$2$3 
        fi
     fi
 done
 
 echo
-echo -e "**** " $1 ":" $(ls *.gkf-$1 2>/dev/null | wc -l) "files   " \
-                $2 ":" $(ls *.gkf-$2 2>/dev/null | wc -l) "files"
+echo -e "**** " $1$3 ":" $(ls *.gkf-$1$3 2>/dev/null | wc -l) "files   " \
+                $2$3 ":" $(ls *.gkf-$2$3 2>/dev/null | wc -l) "files"
 echo
 
 
