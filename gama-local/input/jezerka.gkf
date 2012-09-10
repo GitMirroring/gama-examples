@@ -2,7 +2,7 @@
 <!DOCTYPE gama-local SYSTEM "gama-local.dtd">
 
 <gama-local>
-<network>
+<network axes-xy="sw" angles="left-handed">
 
 <description>
 Jezerka

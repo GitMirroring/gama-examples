@@ -2,7 +2,7 @@
 <!DOCTYPE gama-local SYSTEM "gama-local.dtd">
 
 <gama-local version="2.0">
-<network>
+<network axes-xy="sw" angles="left-handed">
 
 <description>
 Test derived from example 6.5 on pp.94--101 (Hradilek 1984)

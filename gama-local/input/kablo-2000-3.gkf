@@ -4,7 +4,7 @@
 <gama-local version="2.0">
 <network>
 
-<description>
+<description axes-xy="sw" angles="left-handed">
 Zavaleni arealu KABLO Kladno
 
 Jiri Vesely 3/2000
