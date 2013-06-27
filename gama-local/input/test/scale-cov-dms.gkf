@@ -37,18 +37,18 @@ The test is derived from the example network from:
 <point id= "776" y="456000.000"  x="109500.000" fix="xy" />
 
 <obs from="1783">
-   <direction to= "776" val= "29.51661" stdev="2.0" />
-   <direction to= "351" val= "94.22790" stdev="2.0" />
-   <direction to= "462" val="160.51318" stdev="2.0" />
-   <direction to="2505" val="239.48577" stdev="2.0" />
+   <direction to= "776" val= "26-33-53.8164" stdev="0.648" />
+   <direction to= "351" val= "84-48-18.3960" stdev="0.648" />
+   <direction to= "462" val="144-27-42.7032" stdev="0.648" />
+   <direction to="2505" val="215-32-13.8948" stdev="0.648" />
 </obs>
 
 <obs from="462">
-   <direction  to="2505" val="299.99973" stdev= "2.0" />
-   <distance to="1783" val= "4301.163" stdev="10.0" />
-   <direction  to="1783" val="360.51390" stdev= "2.0" />
-   <direction  to= "351" val="40.966290" stdev= "2.0" />
-   <direction  to="2044" val="100.00102" stdev= "2.0" />
+   <direction  to="2505" val="269-59-59.1252" stdev= "0.648" />
+   <distance   to="1783" val= "4301.163"      stdev="10.0" />
+   <direction  to="1783" val="324-27-45.0360" stdev= "0.648" />
+   <direction  to= "351" val=" 36-52-10.7796" stdev= "0.648" />
+   <direction  to="2044" val=" 90-00-03.3048" stdev= "0.648" />
 </obs>
 
 <obs from="351">
