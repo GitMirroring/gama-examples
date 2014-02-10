@@ -1,0 +1,15 @@
+2014-02-10  Ales Cepek  <cepek@gnu.org>
+
+	* In version 1.15 of GNU Gama former DTD definitions were replaced
+	by corresponding XSD files gama-local.xsd and
+	gama-local-adjustment.xsd.
+
+	Attribute 'version' describing XML version of input and adjustment
+	outpup of XML documents became useles with introduction of XSD and
+	was removed from elements <gama-local> and
+	<gama-local-adjustment>.
+
+	Removal of the attibute 'version' resulted in incombatibility of
+	old and new XML input and output files of the program
+	gama-local. Examples in the old format are tagged 'pre-xsd' at
+	http://git.savannah.gnu.org/cgit/gama/examples.git/

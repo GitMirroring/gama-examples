@@ -1,5 +1,4 @@
 <?xml version="1.0" ?>
-<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
 
 <!--
       From:          "Michal Seidl" <GEODESIE/XSEIDLM>
@@ -9,7 +8,7 @@
       X-mailer: Pegasus Mail v3.30
 -->
 
-<gama-local version="2.0">
+<gama-local xmlns="http://www.gnu.org/software/gama/gama-local">
 <network axes-xy="sw" angles="left-handed">
 
 <description>

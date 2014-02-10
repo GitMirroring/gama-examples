@@ -1,7 +1,6 @@
 <?xml version="1.0" ?>
-<!DOCTYPE gama-local
-SYSTEM "http://www.gnu.org/software/gama/gama-local.dtd">
-<gama-local>
+
+<gama-local xmlns="http://www.gnu.org/software/gama/gama-local">
 <network axes-xy="ne" angles="left-handed">
 <description>
 XML input stream of points and observation data for program Gama
@@ -12,10 +11,10 @@ needed for computing of parameters of a circle was smaller than
 0.15 radians (implicit testing criterion).
 </description>
 <!-- parameters are expressed with empty-element tag -->
-<parameters sigma-apr = "10.0" conf-pr = "0.95" 
-            tol-abs = "1000.0"  sigma-act = "apriori" 
+<parameters sigma-apr = "10.0" conf-pr = "0.95"
+            tol-abs = "1000.0"  sigma-act = "apriori"
             update-constrained-coordinates="yes"/>
-<points-observations distance-stdev="5.0" direction-stdev="3.0" 
+<points-observations distance-stdev="5.0" direction-stdev="3.0"
             zenith-angle-stdev="3.0">
 <point id="A2" y="1221544.475" x="5367487.916" z="112.019" fix="XYZ" />
 <point id="PUT" y="1218470.65" x="5369309.03" fix="XY" />

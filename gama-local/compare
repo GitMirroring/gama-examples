@@ -10,7 +10,7 @@ then
    echo
    echo example
    echo
-   echo ./compare 1.7.08-svd 1.7.09-gso [.xml]
+   echo ./compare 1.13-svd 1.14-gso [.xml]
    echo     
    exit 0
 fi
@@ -20,11 +20,16 @@ then
     cd results
 fi
 
+# 'test -f' replaced with 'test -s'
+#
+#  -s FILE'
+#      True if FILE exists and has a size greater than zero.
+#
 for n in $(ls *.gkf)
 do
-    if test -f $n-$1;
+    if test -s $n-$1;
     then
-       if test -f $n-$2;
+       if test -s $n-$2;
        then
           echo
           echo diff $n-$1$3 $n-$2$3 

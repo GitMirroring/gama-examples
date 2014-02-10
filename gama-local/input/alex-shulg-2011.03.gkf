@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- [Bug-gama]  Шульга Алексей <Shulg@nppskin.spb.ru> -->
-<gama-local>
+<gama-local xmlns="http://www.gnu.org/software/gama/gama-local">
   <network angles="left-handed" axes-xy="ne">
     <points-observations>
       <point id="17955ф" x="102840.07" y="79127.79" fix="xy" />

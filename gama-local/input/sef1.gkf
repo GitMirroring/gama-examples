@@ -1,9 +1,8 @@
 <?xml version="1.0" ?>
-<!DOCTYPE gama-local SYSTEM "gama-local.dtd">
 
 <!-- this file was created by gamawed 0.02 -->
 
-<gama-local>
+<gama-local xmlns="http://www.gnu.org/software/gama/gama-local">
 <network axes-xy="en" angles="left-handed">
 
 <description>
