@@ -23,7 +23,6 @@ XML input stream of points and observation data for program GaMa
              conf-pr = "0.950"
              tol-abs = "10000.000"
              sigma-act = "aposteriori"
-             update-constrained-coordinates = "yes"
 />
 
 <points-observations distance-stdev="0.00 0.00 1.00">

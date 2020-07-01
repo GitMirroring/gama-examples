@@ -12,8 +12,7 @@ needed for computing of parameters of a circle was smaller than
 </description>
 <!-- parameters are expressed with empty-element tag -->
 <parameters sigma-apr = "10.0" conf-pr = "0.95"
-            tol-abs = "1000.0"  sigma-act = "apriori"
-            update-constrained-coordinates="yes"/>
+            tol-abs = "1000.0"  sigma-act = "apriori" />
 <points-observations distance-stdev="5.0" direction-stdev="3.0"
             zenith-angle-stdev="3.0">
 <point id="A2" y="1221544.475" x="5367487.916" z="112.019" fix="XYZ" />
