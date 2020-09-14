@@ -1,0 +1,2 @@
+Copy binaries gama-local and check-xml-xml (from tests/gama-local test
+suite) needed by script ../check-gama-local-examples.sh

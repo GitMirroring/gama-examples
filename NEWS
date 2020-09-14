@@ -1,3 +1,13 @@
+2020-09-14  Ales Cepek  <cepek@gnu.org>
+
+	* gama-local version 2.10
+
+	* New script for checking results of gama-local adjustment and
+          XML input (xmllint).
+
+	* Old scripts for testing gama-local examples moved to the
+          directory gama-local/.removed (and will be removed later).
+
 2014-02-10  Ales Cepek  <cepek@gnu.org>
 
 	* In version 1.15 of GNU Gama former DTD definitions were replaced
