@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description>
+Teorie chyb a vyrovnavaci pocet (priklady a navody ke cviceni) 
+Miroslav Hampacher, Vladimir Radouch
+Fakulta stavebni,Vydavatelstvi CVUT, Praha 1995
+
+str. 73, priklad 4.27: trojuhelnik se vsemi merenymi uhly a delkami
+</description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="sw"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>3</count-xy> <count-z>0</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>3</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>3</distances>
+   <directions>0</directions>
+   <angles>3</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>0</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>6</equations>
+   <unknowns>6</unknowns>
+   <degrees-of-freedom>3</degrees-of-freedom>
+   <defect>3</defect>
+   <sum-of-squares>4.0142593e+01</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>1.0000000e+01</apriori>
+   <aposteriori>3.6579864e+00</aposteriori>
+   <used>apriori</used>
+
+   <probability>0.950</probability>
+   <ratio>0.366</ratio>
+   <lower>0.268</lower>
+   <upper>1.765</upper>
+   <passed/>
+
+   <confidence-scale>1.9599640e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+</fixed>
+
+<approximate>
+   <point> <id>A</id> <X>0.000000</X> <Y>0.000000</Y> </point>
+   <point> <id>B</id> <X>4548.952000</X> <Y>0.000000</Y> </point>
+   <point> <id>C</id> <X>10258.646620</X> <Y>-5503.859411</Y> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>A</id> <X>-0.0004030156286425</X> <Y>0.0019964096048047</Y> </point>
+   <point> <id>B</id> <X>4548.9511491729817863</X> <Y>-0.0023783210656614</Y> </point>
+   <point> <id>C</id> <X>10258.6478736515673518</X> <Y>-5503.8590288510476967</Y> </point>
+</adjusted>
+
+<orientation-shifts>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>6</dim> <band>5</band>
+<flt>3.5437842e+01</flt> <flt>-1.1199996e+01</flt> <flt>-1.3451216e+01</flt>
+<flt>-1.0708983e+00</flt> <flt>-2.1986626e+01</flt> <flt>1.2270894e+01</flt>
+<flt>2.8672809e+01</flt> <flt>-1.2323520e+01</flt> <flt>-2.8841139e+01</flt>
+<flt>2.3523515e+01</flt> <flt>1.6832999e-01</flt> <flt>3.2989113e+01</flt>
+<flt>3.3081971e+00</flt> <flt>-1.9537897e+01</flt> <flt>9.0153224e+00</flt>
+<flt>4.9662424e+01</flt> <flt>-2.2372988e+00</flt> <flt>-2.0821285e+01</flt>
+<flt>4.1524523e+01</flt> <flt>-2.1286216e+01</flt> <flt>2.0652955e+01</flt>
+</cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>5</ind>
+<ind>6</ind>
+<ind>1</ind>
+<ind>2</ind>
+<ind>3</ind>
+<ind>4</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<distance> <from>B</from> <to>C</to>
+   <obs>7930.5169999999998254</obs> <adj>7930.5154129534803360</adj> <stdev>11.7278724639131671</stdev>
+   <qrr>0.565</qrr> <f>15.812</f> <std-residual>0.211</std-residual>
+   <err-obs>-5.449</err-obs> <err-adj>-3.862</err-adj>
+   </distance>
+<distance> <from>A</from> <to>C</to>
+   <obs>11641.8340000000007421</obs> <adj>11641.8362232832350855</adj> <stdev>12.7179339260442159</stdev>
+   <qrr>1.495</qrr> <f>27.910</f> <std-residual>0.182</std-residual>
+   <err-obs>4.629</err-obs> <err-adj>2.406</err-adj>
+   </distance>
+<distance> <from>A</from> <to>B</to>
+   <obs>4548.9520000000002256</obs> <adj>4548.9515521886105489</adj> <stdev>9.7636769326333592</stdev>
+   <qrr>0.160</qrr> <f>7.444</f> <std-residual>0.112</std-residual>
+   <err-obs>-3.124</err-obs> <err-adj>-2.676</err-adj>
+   </distance>
+<angle> <from>A</from> <left>C</left> <right>B</right>
+   <obs>31.3488580200000015</obs><adj>31.3488002925508731</adj> <stdev>1.5670138626211618</stdev>
+   <qrr>0.071</qrr> <f>49.229</f> <std-residual>0.217</std-residual>
+   <err-obs>-0.778</err-obs> <err-adj>-0.200</err-adj>
+   </angle>
+<angle> <from>B</from> <left>A</left> <right>C</right>
+   <obs>151.1686419799999896</obs><adj>151.1685324581966370</adj> <stdev>2.3422239039166475</stdev>
+   <qrr>0.040</qrr> <f>24.112</f> <std-residual>0.545</std-residual>
+   <err-obs>-2.582</err-obs> <err-adj>-1.487</err-adj>
+   </angle>
+<angle> <from>C</from> <left>B</left> <right>A</right>
+   <obs>17.4828086399999982</obs><adj>17.4826672492524473</adj> <stdev>0.8795469135990897</stdev>
+   <qrr>0.088</qrr> <f>71.503</f> <std-residual>0.478</std-residual>
+   <err-obs>-1.539</err-obs> <err-adj>-0.125</err-adj>
+   </angle>
+
+</observations>
+
+</gama-local-adjustment>

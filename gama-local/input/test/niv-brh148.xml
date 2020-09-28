@@ -1,0 +1,119 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description>
+Teorie chyb a vyrovnavaci pocet Josef Bohm, Vladimir Radouch, Miroslav
+Hampacher GKP, Praha 1989, str. 148
+
+Priklad: ze tri bodu A, B a C o znamych nadmorskych vyskach, ktere
+pokladame za bezchybne, byla metodou geometricke nivelace zamerena
+vyska bodu D (pozn.: zde doplneny konkretni vysky A, B a C)
+
+</description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="sw"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>1</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>3</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>0</distances>
+   <directions>0</directions>
+   <angles>0</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>3</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>3</equations>
+   <unknowns>1</unknowns>
+   <degrees-of-freedom>2</degrees-of-freedom>
+   <defect>0</defect>
+   <sum-of-squares>2.2500000e+03</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>1.0000000e+01</apriori>
+   <aposteriori>3.3541020e+01</aposteriori>
+   <used>aposteriori</used>
+
+   <probability>0.950</probability>
+   <ratio>3.354</ratio>
+   <lower>0.159</lower>
+   <upper>1.921</upper>
+   <failed/>
+
+   <confidence-scale>4.3026527e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+   <point> <id>A</id> <z>271.540000</z> </point>
+   <point> <id>B</id> <z>420.830000</z> </point>
+   <point> <id>C</id> <z>394.230000</z> </point>
+</fixed>
+
+<approximate>
+   <point> <id>D</id> <z>460.190000</z> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>D</id> <z>460.2099999999999795</z> </point>
+</adjusted>
+
+<orientation-shifts>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>1</dim> <band>0</band>
+<flt>6.4285714e+02</flt> </cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>1</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<height-diff> <from>A</from> <to>D</to>
+   <obs>188.6100000000000136</obs> <adj>188.6699999999999875</adj> <stdev>25.3546276418572631</stdev>
+   <qrr>3.429</qrr> <f>62.204</f> <std-residual>0.966</std-residual>
+   <err-obs>70.000</err-obs> <err-adj>10.000</err-adj>
+   </height-diff>
+<height-diff> <from>B</from> <to>D</to>
+   <obs>39.3699999999999974</obs> <adj>39.3800000000000168</adj> <stdev>25.3546276418572631</stdev>
+   <qrr>0.429</qrr> <f>24.407</f> <std-residual>0.455</std-residual>
+   <err-obs>23.333</err-obs> <err-adj>13.333</err-adj>
+   </height-diff>
+<height-diff> <from>C</from> <to>D</to>
+   <obs>66.0300000000000011</obs> <adj>65.9799999999999756</adj> <stdev>25.3546276418572596</stdev>
+   <qrr>1.429</qrr> <f>46.548</f> <std-residual>1.247</std-residual>
+   <err-obs>-70.000</err-obs> <err-adj>-20.000</err-adj>
+   </height-diff>
+
+</observations>
+
+</gama-local-adjustment>

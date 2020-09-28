@@ -1,0 +1,206 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description>
+Zdenek Skorepa: Digital Level Instrument DNA03 and Accuracy of
+Differences of Elevation Determined by Levelling, 
+
+GaKO 7, 59/7. 2010, pp. 137-141, ISSN 0016-7096
+</description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="sw"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>5</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>1</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>0</distances>
+   <directions>0</directions>
+   <angles>0</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>18</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>18</equations>
+   <unknowns>5</unknowns>
+   <degrees-of-freedom>13</degrees-of-freedom>
+   <defect>0</defect>
+   <sum-of-squares>2.1671470e+00</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>1.0000000e+01</apriori>
+   <aposteriori>4.0829354e-01</aposteriori>
+   <used>aposteriori</used>
+
+   <probability>0.950</probability>
+   <ratio>0.041</ratio>
+   <lower>0.621</lower>
+   <upper>1.379</upper>
+   <failed/>
+
+   <confidence-scale>2.1603687e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+   <point> <id>A</id> <z>0.000000</z> </point>
+</fixed>
+
+<approximate>
+   <point> <id>B</id> <z>0.124790</z> </point>
+   <point> <id>C</id> <z>6.511940</z> </point>
+   <point> <id>D</id> <z>5.684230</z> </point>
+   <point> <id>E</id> <z>-2.661930</z> </point>
+   <point> <id>F</id> <z>-5.806240</z> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>B</id> <z>0.1247838763839940</z> </point>
+   <point> <id>C</id> <z>6.5119613192547723</z> </point>
+   <point> <id>D</id> <z>5.6845727246908107</z> </point>
+   <point> <id>E</id> <z>-2.6618519125950453</z> </point>
+   <point> <id>F</id> <z>-5.8062877974016009</z> </point>
+</adjusted>
+
+<orientation-shifts>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>5</dim> <band>4</band>
+<flt>8.4816384e-03</flt> <flt>4.4760288e-04</flt> <flt>1.5744052e-03</flt>
+<flt>1.6211370e-03</flt> <flt>2.6132335e-03</flt> <flt>1.4339968e-02</flt>
+<flt>5.0762360e-03</flt> <flt>2.0676887e-03</flt> <flt>1.7284924e-03</flt>
+<flt>1.7855230e-02</flt> <flt>7.2729196e-03</flt> <flt>6.0798256e-03</flt>
+<flt>1.0425852e-02</flt> <flt>6.2602880e-03</flt> <flt>1.0091433e-02</flt>
+</cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>1</ind>
+<ind>4</ind>
+<ind>3</ind>
+<ind>2</ind>
+<ind>5</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<height-diff> <from>A</from> <to>B</to>
+   <obs>0.1247900000000000</obs> <adj>0.1247838763839940</adj> <stdev>0.0920958111239792</stdev>
+   <qrr>0.075</qrr> <f>36.545</f> <std-residual>0.055</std-residual>
+   <err-obs>-0.010</err-obs> <err-adj>-0.004</err-adj>
+   </height-diff>
+<height-diff> <from>B</from> <to>A</to>
+   <obs>-0.1247300000000000</obs> <adj>-0.1247838763839940</adj> <stdev>0.0920958111239792</stdev>
+   <qrr>0.075</qrr> <f>36.545</f> <std-residual>0.480</std-residual>
+   <err-obs>-0.090</err-obs> <err-adj>-0.036</err-adj>
+   </height-diff>
+<height-diff> <from>E</from> <to>A</to>
+   <obs>2.6619299999999999</obs> <adj>2.6618519125950453</adj> <stdev>0.1021070637451658</stdev>
+   <qrr>0.179</qrr> <f>49.158</f> <std-residual>0.452</std-residual>
+   <err-obs>-0.105</err-obs> <err-adj>-0.027</err-adj>
+   </height-diff>
+<height-diff> <from>A</from> <to>E</to>
+   <obs>-2.6620400000000002</obs> <adj>-2.6618519125950453</adj> <stdev>0.1021070637451658</stdev>
+   <qrr>0.179</qrr> <f>49.158</f> <std-residual>1.088</std-residual>
+   <err-obs>0.254</err-obs> <err-adj>0.066</err-adj>
+   </height-diff>
+<height-diff> <from>D</from> <to>C</to>
+   <obs>0.8274100000000000</obs> <adj>0.8273885945639617</adj> <stdev>0.1484679300117872</stdev>
+   <qrr>0.412</qrr> <f>50.709</f> <std-residual>0.082</std-residual>
+   <err-obs>-0.028</err-obs> <err-adj>-0.007</err-adj>
+   </height-diff>
+<height-diff> <from>C</from> <to>D</to>
+   <obs>-0.8268200000000000</obs> <adj>-0.8273885945639617</adj> <stdev>0.1484679300117872</stdev>
+   <qrr>0.412</qrr> <f>50.709</f> <std-residual>2.170</std-residual>
+   <err-obs>-0.751</err-obs> <err-adj>-0.182</err-adj>
+   </height-diff>
+<height-diff> <from>E</from> <to>D</to>
+   <obs>8.3461599999999994</obs> <adj>8.3464246372858550</adj> <stdev>0.1171974532169227</stdev>
+   <qrr>0.194</qrr> <f>45.377</f> <std-residual>1.472</std-residual>
+   <err-obs>0.377</err-obs> <err-adj>0.113</err-adj>
+   </height-diff>
+<height-diff> <from>D</from> <to>E</to>
+   <obs>-8.3462099999999992</obs> <adj>-8.3464246372858550</adj> <stdev>0.1171974532169227</stdev>
+   <qrr>0.194</qrr> <f>45.377</f> <std-residual>1.194</std-residual>
+   <err-obs>-0.306</err-obs> <err-adj>-0.091</err-adj>
+   </height-diff>
+<height-diff> <from>E</from> <to>F</to>
+   <obs>-3.1443099999999999</obs> <adj>-3.1444358848065557</adj> <stdev>0.0894243208342428</stdev>
+   <qrr>0.096</qrr> <f>42.367</f> <std-residual>0.993</std-residual>
+   <err-obs>-0.188</err-obs> <err-adj>-0.063</err-adj>
+   </height-diff>
+<height-diff> <from>F</from> <to>E</to>
+   <obs>3.1444700000000001</obs> <adj>3.1444358848065557</adj> <stdev>0.0894243208342428</stdev>
+   <qrr>0.096</qrr> <f>42.367</f> <std-residual>0.269</std-residual>
+   <err-obs>-0.051</err-obs> <err-adj>-0.017</err-adj>
+   </height-diff>
+<height-diff> <from>B</from> <to>F</to>
+   <obs>-5.9312300000000002</obs> <adj>-5.9310716737855946</adj> <stdev>0.1155275035199452</stdev>
+   <qrr>0.282</qrr> <f>52.946</f> <std-residual>0.731</std-residual>
+   <err-obs>0.203</err-obs> <err-adj>0.045</err-adj>
+   </height-diff>
+<height-diff> <from>F</from> <to>B</to>
+   <obs>5.9310499999999999</obs> <adj>5.9310716737855946</adj> <stdev>0.1155275035199452</stdev>
+   <qrr>0.282</qrr> <f>52.946</f> <std-residual>0.100</std-residual>
+   <err-obs>0.028</err-obs> <err-adj>0.006</err-adj>
+   </height-diff>
+<height-diff> <from>A</from> <to>F</to>
+   <obs>-5.8061100000000003</obs> <adj>-5.8062877974016009</adj> <stdev>0.1004561234016249</stdev>
+   <qrr>0.290</qrr> <f>58.434</f> <std-residual>0.809</std-residual>
+   <err-obs>-0.215</err-obs> <err-adj>-0.037</err-adj>
+   </height-diff>
+<height-diff> <from>F</from> <to>A</to>
+   <obs>5.8063000000000002</obs> <adj>5.8062877974016009</adj> <stdev>0.1004561234016249</stdev>
+   <qrr>0.290</qrr> <f>58.434</f> <std-residual>0.056</std-residual>
+   <err-obs>-0.015</err-obs> <err-adj>-0.003</err-adj>
+   </height-diff>
+<height-diff> <from>F</from> <to>D</to>
+   <obs>11.4913299999999996</obs> <adj>11.4908605220924098</adj> <stdev>0.1256463739304681</stdev>
+   <qrr>0.452</qrr> <f>58.369</f> <std-residual>1.711</std-residual>
+   <err-obs>-0.568</err-obs> <err-adj>-0.098</err-adj>
+   </height-diff>
+<height-diff> <from>D</from> <to>F</to>
+   <obs>-11.4907900000000005</obs> <adj>-11.4908605220924098</adj> <stdev>0.1256463739304681</stdev>
+   <qrr>0.452</qrr> <f>58.369</f> <std-residual>0.257</std-residual>
+   <err-obs>-0.085</err-obs> <err-adj>-0.015</err-adj>
+   </height-diff>
+<height-diff> <from>C</from> <to>A</to>
+   <obs>-6.5119400000000001</obs> <adj>-6.5119613192547723</adj> <stdev>0.1197496072086919</stdev>
+   <qrr>0.130</qrr> <f>36.921</f> <std-residual>0.145</std-residual>
+   <err-obs>-0.035</err-obs> <err-adj>-0.014</err-adj>
+   </height-diff>
+<height-diff> <from>A</from> <to>C</to>
+   <obs>6.5122000000000000</obs> <adj>6.5119613192547723</adj> <stdev>0.1197496072086919</stdev>
+   <qrr>0.130</qrr> <f>36.921</f> <std-residual>1.620</std-residual>
+   <err-obs>-0.396</err-obs> <err-adj>-0.158</err-adj>
+   </height-diff>
+
+</observations>
+
+</gama-local-adjustment>

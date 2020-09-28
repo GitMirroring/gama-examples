@@ -1,0 +1,317 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description>
+==================================================================
+
+XML input stream of points and observation data for program GaMa
+
+* Five point survey network (Point 2, 3, 4, 5 directions only to 1a)
+* Images captured via elevated monopod 5.6 meters above ground level
+* Equirectangular panorama images created for each node using PTGui
+  stitching software
+* PTGui corrected for FOV, a, b and c lens parameters for each node
+* Distances measured with cloth tape
+* Uni4 Data
+
+==================================================================
+</description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="en"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>5</count-xy> <count-z>0</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>5</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>14</distances>
+   <directions>16</directions>
+   <angles>0</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>0</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>30</equations>
+   <unknowns>14</unknowns>
+   <degrees-of-freedom>19</degrees-of-freedom>
+   <defect>3</defect>
+   <sum-of-squares>2.0347849e+03</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>1.0000000e+01</apriori>
+   <aposteriori>1.0348620e+01</aposteriori>
+   <used>aposteriori</used>
+
+   <probability>0.950</probability>
+   <ratio>1.035</ratio>
+   <lower>0.685</lower>
+   <upper>1.315</upper>
+   <passed/>
+
+   <confidence-scale>2.0930241e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+</fixed>
+
+<approximate>
+   <point> <id>2</id> <X>476649.839674</X> <Y>5368158.016798</Y> </point>
+   <point> <id>3</id> <X>476677.056869</X> <Y>5368117.547946</Y> </point>
+   <point> <id>4</id> <X>476712.208232</X> <Y>5368130.762724</Y> </point>
+   <point> <id>5</id> <X>476684.998724</X> <Y>5368147.114153</Y> </point>
+   <point> <id>1a</id> <X>476684.953567</X> <Y>5368180.004180</Y> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>2</id> <X>476649.8397958546993323</X> <Y>5368158.0168371992185712</Y> </point>
+   <point> <id>3</id> <X>476677.0570084806531668</X> <Y>5368117.5479743862524629</Y> </point>
+   <point> <id>4</id> <X>476712.2081765026669018</X> <Y>5368130.7626304691657424</Y> </point>
+   <point> <id>5</id> <X>476684.9985847883508541</X> <Y>5368147.1142088435590267</Y> </point>
+   <point> <id>1a</id> <X>476684.9534991407417692</X> <Y>5368180.0041488939896226</Y> </point>
+</adjusted>
+
+<orientation-shifts>
+   <orientation> <id>2</id> <approx>35.598162</approx> <adj>35.598187</adj> </orientation>
+   <orientation> <id>3</id> <approx>137.711689</approx> <adj>137.711817</adj> </orientation>
+   <orientation> <id>4</id> <approx>222.912077</approx> <adj>222.912027</adj> </orientation>
+   <orientation> <id>5</id> <approx>100.087009</approx> <adj>100.086952</adj> </orientation>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>14</dim> <band>13</band>
+<flt>1.6080122e+02</flt> <flt>2.6750129e+01</flt> <flt>-1.6694632e+01</flt>
+<flt>-6.6782383e+01</flt> <flt>-6.0496605e+01</flt> <flt>-4.4542659e+01</flt>
+<flt>-3.4686661e+01</flt> <flt>-2.0730397e+01</flt> <flt>-4.8923321e+01</flt>
+<flt>1.0530531e+02</flt> <flt>2.4720120e+02</flt> <flt>2.7871676e+02</flt>
+<flt>-1.3489901e+02</flt> <flt>-7.9370239e+01</flt> <flt>8.9686416e+01</flt>
+<flt>-2.4499173e+01</flt> <flt>-3.8934046e+01</flt> <flt>-3.4215638e+01</flt>
+<flt>-2.9986149e+00</flt> <flt>-9.0165142e+00</flt> <flt>3.8305176e+00</flt>
+<flt>4.0981197e+01</flt> <flt>-5.1584273e+01</flt> <flt>-9.7667816e+02</flt>
+<flt>3.2823355e+02</flt> <flt>2.7486772e+02</flt> <flt>1.0469368e+02</flt>
+<flt>7.5229648e+01</flt> <flt>-1.8008219e+01</flt> <flt>-6.2366411e+01</flt>
+<flt>1.7223987e+01</flt> <flt>6.4574277e+00</flt> <flt>2.1270881e+01</flt>
+<flt>-2.6260325e+00</flt> <flt>4.0125242e+00</flt> <flt>1.7593916e+02</flt>
+<flt>-7.8314780e+02</flt> <flt>3.9296834e+02</flt> <flt>-1.6445974e+01</flt>
+<flt>1.5127548e+02</flt> <flt>7.0142047e+01</flt> <flt>3.5027099e+01</flt>
+<flt>8.0832956e+00</flt> <flt>-1.1955312e+01</flt> <flt>6.5652588e+00</flt>
+<flt>-1.3541322e+02</flt> <flt>9.5556363e+01</flt> <flt>-2.3378419e+02</flt>
+<flt>-1.8168655e+02</flt> <flt>-3.8490048e+01</flt> <flt>1.6065987e+02</flt>
+<flt>4.7843005e+01</flt> <flt>-2.2360709e+01</flt> <flt>-2.5466605e+01</flt>
+<flt>-1.5436149e+01</flt> <flt>-5.8302809e+01</flt> <flt>1.6460938e+02</flt>
+<flt>5.8816654e+02</flt> <flt>-2.3503449e+02</flt> <flt>-6.4670093e+01</flt>
+<flt>9.6625878e+01</flt> <flt>3.1292060e-01</flt> <flt>7.0784748e+00</flt>
+<flt>-2.0837253e+01</flt> <flt>-1.3573284e+02</flt> <flt>-3.7071305e+02</flt>
+<flt>-8.0192200e+01</flt> <flt>8.2733241e+02</flt> <flt>2.2248136e+01</flt>
+<flt>5.2370774e+01</flt> <flt>1.6341369e+01</flt> <flt>-1.7808309e+00</flt>
+<flt>-1.5721071e+01</flt> <flt>-3.3331168e+01</flt> <flt>5.9367624e+01</flt>
+<flt>1.3163213e+02</flt> <flt>9.7176218e+01</flt> <flt>7.3582361e+01</flt>
+<flt>8.5847525e+00</flt> <flt>-7.2536041e+01</flt> <flt>-7.9392853e+01</flt>
+<flt>-9.7101835e+01</flt> <flt>3.2652736e+01</flt> <flt>1.1679945e+02</flt>
+<flt>6.8766334e+01</flt> <flt>-3.5293954e+01</flt> <flt>-5.5441858e+02</flt>
+<flt>-1.4310312e+02</flt> <flt>-1.5466696e+02</flt> <flt>6.3310088e+01</flt>
+<flt>3.9526637e+02</flt> <flt>1.3312277e+03</flt> <flt>8.2844673e+01</flt>
+<flt>-9.5316631e+02</flt> <flt>-2.0525122e+02</flt> <flt>3.7562311e+04</flt>
+<flt>-2.4475074e+03</flt> <flt>-6.3636311e+03</flt> <flt>-1.5159314e+03</flt>
+<flt>3.4722613e+04</flt> <flt>-1.8359217e+03</flt> <flt>6.6492356e+02</flt>
+<flt>3.5438897e+04</flt> <flt>6.1844381e+02</flt> <flt>2.4549851e+04</flt>
+</cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>2</ind>
+<ind>3</ind>
+<ind>10</ind>
+<ind>11</ind>
+<ind>8</ind>
+<ind>9</ind>
+<ind>6</ind>
+<ind>7</ind>
+<ind>4</ind>
+<ind>5</ind>
+<ind>1</ind>
+<ind>12</ind>
+<ind>13</ind>
+<ind>14</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<direction> <from>2</from> <to>1a</to>
+   <obs>0.0000000000000000</obs> <adj>399.9829030733778836</adj> <stdev>281.3586308259725683</stdev>
+   <qrr>160.811</qrr> <f>9.373</f> <std-residual>1.303</std-residual>
+   <err-obs>-956.853</err-obs> <err-adj>-785.884</err-adj>
+   </direction>
+<direction> <from>2</from> <to>5</to>
+   <obs>54.7338399999999936</obs> <adj>54.7409614786752670</adj> <stdev>206.3763646537853162</stdev>
+   <qrr>502.301</qrr> <f>33.525</f> <std-residual>0.307</std-residual>
+   <err-obs>127.600</err-obs> <err-adj>56.385</err-adj>
+   </direction>
+<direction> <from>2</from> <to>4</to>
+   <obs>61.7671009999999967</obs> <adj>61.8256647624051539</adj> <stdev>192.4691515594161899</stdev>
+   <qrr>554.095</qrr> <f>38.005</f> <std-residual>2.404</std-residual>
+   <err-obs>951.234</err-obs> <err-adj>365.597</err-adj>
+   </direction>
+<direction> <from>2</from> <to>3</to>
+   <obs>97.9549019999999899</obs> <adj>97.9063136855416900</adj> <stdev>230.5237504791498679</stdev>
+   <qrr>403.789</qrr> <f>25.747</f> <std-residual>2.337</std-residual>
+   <err-obs>-1082.979</err-obs> <err-adj>-597.096</err-adj>
+   </direction>
+<distance> <from>2</from> <to>5</to>
+   <obs>36.8299999999999983</obs> <adj>36.8104298309607358</adj> <stdev>17.6810849936738528</stdev>
+   <qrr>22.081</qrr> <f>65.829</f> <std-residual>0.402</std-residual>
+   <err-obs>-22.157</err-obs> <err-adj>-2.587</err-adj>
+   </distance>
+<distance> <from>2</from> <to>4</to>
+   <obs>68.0400000000000063</obs> <adj>68.0632550579814932</adj> <stdev>22.6910062673589046</stdev>
+   <qrr>20.192</qrr> <f>56.147</f> <std-residual>0.500</std-residual>
+   <err-obs>28.792</err-obs> <err-adj>5.537</err-adj>
+   </distance>
+<distance> <from>2</from> <to>3</to>
+   <obs>48.7500000000000000</obs> <adj>48.7699243432061564</adj> <stdev>19.9017624611071042</stdev>
+   <qrr>21.302</qrr> <f>61.537</f> <std-residual>0.417</std-residual>
+   <err-obs>23.384</err-obs> <err-adj>3.459</err-adj>
+   </distance>
+<distance> <from>2</from> <to>1a</to>
+   <obs>41.5000000000000000</obs> <adj>41.4296274910065705</adj> <stdev>23.2407357013776341</stdev>
+   <qrr>19.956</qrr> <f>55.084</f> <std-residual>1.522</std-residual>
+   <err-obs>-88.158</err-obs> <err-adj>-17.785</err-adj>
+   </distance>
+<direction> <from>3</from> <to>2</to>
+   <obs>0.0000000000000000</obs> <adj>0.0199434528208759</adj> <stdev>229.4606017913856419</stdev>
+   <qrr>408.355</qrr> <f>26.090</f> <std-residual>0.954</std-residual>
+   <err-obs>439.546</err-obs> <err-adj>240.112</err-adj>
+   </direction>
+<direction> <from>3</from> <to>1a</to>
+   <obs>45.7078220000000002</obs> <adj>45.7182792961664646</adj> <stdev>189.1781887053679441</stdev>
+   <qrr>565.822</qrr> <f>39.065</f> <std-residual>0.425</std-residual>
+   <err-obs>166.334</err-obs> <err-adj>61.761</err-adj>
+   </direction>
+<direction> <from>3</from> <to>5</to>
+   <obs>54.4072959999999952</obs> <adj>54.4173060544690870</adj> <stdev>214.8977081452928530</stdev>
+   <qrr>468.780</qrr> <f>30.781</f> <std-residual>0.447</std-residual>
+   <err-obs>192.181</err-obs> <err-adj>92.080</err-adj>
+   </direction>
+<direction> <from>3</from> <to>4</to>
+   <obs>114.8598470000000020</obs> <adj>114.8194361965435633</adj> <stdev>245.3777167006673778</stdev>
+   <qrr>337.781</qrr> <f>20.963</f> <std-residual>2.125</std-residual>
+   <err-obs>-1076.724</err-obs> <err-adj>-672.616</err-adj>
+   </direction>
+<distance> <from>3</from> <to>2</to>
+   <obs>48.7500000000000000</obs> <adj>48.7699243432061564</adj> <stdev>19.9017624611071042</stdev>
+   <qrr>21.302</qrr> <f>61.537</f> <std-residual>0.417</std-residual>
+   <err-obs>23.384</err-obs> <err-adj>3.459</err-adj>
+   </distance>
+<distance> <from>3</from> <to>5</to>
+   <obs>30.6200000000000010</obs> <adj>30.6142263353089561</adj> <stdev>15.9777604646367362</stdev>
+   <qrr>22.616</qrr> <f>69.121</f> <std-residual>0.117</std-residual>
+   <err-obs>-6.382</err-obs> <err-adj>-0.609</err-adj>
+   </distance>
+<distance> <from>3</from> <to>4</to>
+   <obs>37.5700000000000003</obs> <adj>37.5530524549565428</adj> <stdev>19.3878691277684823</stdev>
+   <qrr>21.490</qrr> <f>62.531</f> <std-residual>0.353</std-residual>
+   <err-obs>-19.716</err-obs> <err-adj>-2.768</err-adj>
+   </distance>
+<direction> <from>4</from> <to>3</to>
+   <obs>0.0000000000000000</obs> <adj>0.0196457108938516</adj> <stdev>240.0668971892735328</stdev>
+   <qrr>361.855</qrr> <f>22.673</f> <std-residual>0.998</std-residual>
+   <err-obs>488.626</err-obs> <err-adj>292.168</err-adj>
+   </direction>
+<direction> <from>4</from> <to>2</to>
+   <obs>49.1909609999999944</obs> <adj>49.1395040440347088</adj> <stdev>188.9619705314600822</stdev>
+   <qrr>566.586</qrr> <f>39.135</f> <std-residual>2.089</std-residual>
+   <err-obs>-817.374</err-obs> <err-adj>-302.804</err-adj>
+   </direction>
+<direction> <from>4</from> <to>5</to>
+   <obs>57.3545669999999959</obs> <adj>57.3606074784760409</adj> <stdev>205.9850634088969059</stdev>
+   <qrr>503.807</qrr> <f>33.651</f> <std-residual>0.260</std-residual>
+   <err-obs>107.907</err-obs> <err-adj>47.502</err-adj>
+   </direction>
+<direction> <from>4</from> <to>1a</to>
+   <obs>90.7039449999999903</obs> <adj>90.7297157665953762</adj> <stdev>229.7834026225764319</stdev>
+   <qrr>406.971</qrr> <f>25.986</f> <std-residual>1.234</std-residual>
+   <err-obs>569.910</err-obs> <err-adj>312.202</err-adj>
+   </direction>
+<distance> <from>4</from> <to>3</to>
+   <obs>37.5700000000000003</obs> <adj>37.5530524549565428</adj> <stdev>19.3878691277684823</stdev>
+   <qrr>21.490</qrr> <f>62.531</f> <std-residual>0.353</std-residual>
+   <err-obs>-19.716</err-obs> <err-adj>-2.768</err-adj>
+   </distance>
+<distance> <from>4</from> <to>2</to>
+   <obs>68.0400000000000063</obs> <adj>68.0632550579814932</adj> <stdev>22.6910062673589046</stdev>
+   <qrr>20.192</qrr> <f>56.147</f> <std-residual>0.500</std-residual>
+   <err-obs>28.792</err-obs> <err-adj>5.537</err-adj>
+   </distance>
+<distance> <from>4</from> <to>5</to>
+   <obs>31.6999999999999993</obs> <adj>31.7448577974181454</adj> <stdev>17.5970152249684695</stdev>
+   <qrr>22.109</qrr> <f>65.992</f> <std-residual>0.922</std-residual>
+   <err-obs>50.724</err-obs> <err-adj>5.867</err-adj>
+   </distance>
+<direction> <from>5</from> <to>1a</to>
+   <obs>0.0000000000000000</obs> <adj>399.9996843273464151</adj> <stdev>269.3978733705433228</stdev>
+   <qrr>222.322</qrr> <f>13.226</f> <std-residual>0.020</std-residual>
+   <err-obs>-12.779</err-obs> <err-adj>-9.622</err-adj>
+   </direction>
+<direction> <from>5</from> <to>4</to>
+   <obs>134.5502370000000099</obs> <adj>134.5355331001603929</adj> <stdev>257.5710160114697942</stdev>
+   <qrr>280.517</qrr> <f>17.035</f> <std-residual>0.848</std-residual>
+   <err-obs>-471.754</err-obs> <err-adj>-324.715</err-adj>
+   </direction>
+<direction> <from>5</from> <to>3</to>
+   <obs>216.7758469999999704</obs> <adj>216.7924411905037800</adj> <stdev>255.1160229178495626</stdev>
+   <qrr>292.270</qrr> <f>17.826</f> <std-residual>0.938</std-residual>
+   <err-obs>510.992</err-obs> <err-adj>345.050</err-adj>
+   </direction>
+<direction> <from>5</from> <to>2</to>
+   <obs>319.2313009999999167</obs> <adj>319.2297263819893374</adj> <stdev>252.0018357803436686</stdev>
+   <qrr>307.017</qrr> <f>18.829</f> <std-residual>0.087</std-residual>
+   <err-obs>-46.159</err-obs> <err-adj>-30.413</err-adj>
+   </direction>
+<distance> <from>5</from> <to>4</to>
+   <obs>31.6999999999999993</obs> <adj>31.7448577974181454</adj> <stdev>17.5970152249684695</stdev>
+   <qrr>22.109</qrr> <f>65.992</f> <std-residual>0.922</std-residual>
+   <err-obs>50.724</err-obs> <err-adj>5.867</err-adj>
+   </distance>
+<distance> <from>5</from> <to>3</to>
+   <obs>30.6200000000000010</obs> <adj>30.6142263353089561</adj> <stdev>15.9777604646367362</stdev>
+   <qrr>22.616</qrr> <f>69.121</f> <std-residual>0.117</std-residual>
+   <err-obs>-6.382</err-obs> <err-adj>-0.609</err-adj>
+   </distance>
+<distance> <from>5</from> <to>2</to>
+   <obs>36.8299999999999983</obs> <adj>36.8104298309607358</adj> <stdev>17.6810849936738528</stdev>
+   <qrr>22.081</qrr> <f>65.829</f> <std-residual>0.402</std-residual>
+   <err-obs>-22.157</err-obs> <err-adj>-2.587</err-adj>
+   </distance>
+<distance> <from>5</from> <to>1a</to>
+   <obs>32.9500000000000028</obs> <adj>32.8899709528089019</adj> <stdev>24.7767520589994028</stdev>
+   <qrr>19.268</qrr> <f>52.116</f> <std-residual>1.321</std-residual>
+   <err-obs>-77.888</err-obs> <err-adj>-17.859</err-adj>
+   </distance>
+
+</observations>
+
+</gama-local-adjustment>

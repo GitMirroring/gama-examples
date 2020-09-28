@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description></description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="sw"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>2</count-xy> <count-z>0</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>2</count-xy> <count-z>0</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>3</distances>
+   <directions>0</directions>
+   <angles>2</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>0</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>5</equations>
+   <unknowns>4</unknowns>
+   <degrees-of-freedom>1</degrees-of-freedom>
+   <defect>0</defect>
+   <sum-of-squares>1.2821433e+01</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>1.0000000e+01</apriori>
+   <aposteriori>3.5807029e+00</aposteriori>
+   <used>apriori</used>
+
+   <probability>0.950</probability>
+   <ratio>0.358</ratio>
+   <lower>0.031</lower>
+   <upper>2.241</upper>
+   <passed/>
+
+   <confidence-scale>1.9599640e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+   <point> <id>1</id> <x>1054980.484000</x> <y>644498.590000</y> </point>
+   <point> <id>2</id> <x>1054933.801000</x> <y>643654.101000</y> </point>
+</fixed>
+
+<approximate>
+   <point> <id>422</id> <x>1055167.222226</x> <y>644041.459074</y> </point>
+   <point> <id>424</id> <x>1055205.414192</x> <y>644318.243314</y> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>422</id> <x>1055167.2216404147911817</x> <y>644041.4585581804858521</y> </point>
+   <point> <id>424</id> <x>1055205.4137164151761681</x> <y>644318.2434094140771776</y> </point>
+</adjusted>
+
+<orientation-shifts>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>4</dim> <band>3</band>
+<flt>2.2693989e+01</flt> <flt>4.3721252e+00</flt> <flt>2.2410678e+01</flt>
+<flt>-1.6127596e+01</flt> <flt>7.5133804e+01</flt> <flt>-2.0129273e+01</flt>
+<flt>4.4407475e+01</flt> <flt>3.4235082e+01</flt> <flt>-3.7823128e+01</flt>
+<flt>6.9251853e+01</flt> </cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>3</ind>
+<ind>4</ind>
+<ind>1</ind>
+<ind>2</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<distance> <from>424</from> <to>1</to>
+   <obs>288.3009999999999877</obs> <adj>288.3023934388031080</adj> <stdev>9.2117342484648450</stdev>
+   <qrr>0.151</qrr> <f>7.883</f> <std-residual>0.358</std-residual>
+   <err-obs>9.201</err-obs> <err-adj>7.808</err-adj>
+   </distance>
+<angle> <from>424</from> <left>1</left> <right>422</right>
+   <obs>134.2955000000000041</obs><adj>134.2955432565415492</adj> <stdev>6.8949709658423259</stdev>
+   <qrr>0.015</qrr> <f>1.500</f> <std-residual>0.358</std-residual>
+   </angle>
+<distance> <from>422</from> <to>424</to>
+   <obs>279.4049999999999727</obs> <adj>279.4073881299642039</adj> <stdev>7.4510743012986236</stdev>
+   <qrr>0.445</qrr> <f>25.489</f> <std-residual>0.358</std-residual>
+   <err-obs>5.369</err-obs> <err-adj>2.981</err-adj>
+   </distance>
+<angle> <from>422</from> <left>424</left> <right>2</right>
+   <obs>174.2035999999999660</obs><adj>174.2036390411042248</adj> <stdev>6.9145645732243555</stdev>
+   <qrr>0.012</qrr> <f>1.221</f> <std-residual>0.358</std-residual>
+   </angle>
+<distance> <from>422</from> <to>2</to>
+   <obs>452.2490000000000236</obs> <adj>452.2511174680543036</adj> <stdev>8.0641104181977248</stdev>
+   <qrr>0.350</qrr> <f>19.359</f> <std-residual>0.358</std-residual>
+   <err-obs>6.055</err-obs> <err-adj>3.938</err-adj>
+   </distance>
+
+</observations>
+
+</gama-local-adjustment>

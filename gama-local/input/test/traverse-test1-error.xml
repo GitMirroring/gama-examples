@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<error category="gamaLocalException">
+<description>GNU Gama - solution ended with error!</description>
+<description>No network points defined</description>
+</error>
+
+</gama-local-adjustment>

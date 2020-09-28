@@ -1,0 +1,181 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description>
+Edward M. Mikhail: Observations and Least Squares, 1976, ISBN 0-7002-2481-5
+
+Example 7.5: Quadrilateral Adjustment by Angles and by Directios
+             (plane quadrilateral ABCD with the two diagonals AC and BD)
+
+directions: A->D  00 00 00.00         00 00 00.3474    1.07222     0.000107
+               C  22 01 42.51         22 01 41.8452   -2.05185    24.475878
+               B  38 46 13.71         38 46 14.0274    0.97963    43.078403
+            B->A   0  0  0           359 59 59.6540   -1.06790   399.999893 
+               D  57 08 57.10         57 08 56.4162   -2.11049    63.498894
+               C  76 42 11.23         76 42 12.2599    0.31787    85.226006
+            C->B   0  0  0      ==>  359 59 58.9494   -0.32426   399.999676
+               A  86 33 13.45         86 33 14.1614    2.19567    96.171037
+               D 145 19 49.38        145 19 49.7192    1.04691   161.478308
+            D->C   0  0  0           359 59 59.6297   -1.14290   399.999886
+               B  15 06 52.28         15 06 53.0162    2.27222    16.794141
+               A  99 11 42.94         99 11 42.5740   -1.12963   110.216844
+
+
+angles:     ADC   22 01 42.51         22 01 41.4978   -3.12407    24.475771
+            ACB   16 44 31.20         16 44 32.1822    3.03148    18.602525
+                                                                           
+            BAD   57 08 57.10         57 08 56.7622   -1.04259    63.499001
+            BDC   19 33 14.13         19 33 15.8437    5.28920    21.727112
+                                ==>                                        
+            CBA   86 33 13.45         86 33 15.2120    5.43827    96.171362
+            CAD   58 46 35.93         58 46 35.5578   -1.14877    65.307271 
+                                                                           
+            DCB   15 06 52.28         15 06 53.3865    3.41373    16.794255
+            DBA   84 04 50.66         84 04 49.5578   -3.40185    93.422703
+</description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="ne"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>4</count-xy> <count-z>0</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>4</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>0</distances>
+   <directions>0</directions>
+   <angles>8</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>0</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>8</equations>
+   <unknowns>8</unknowns>
+   <degrees-of-freedom>4</degrees-of-freedom>
+   <defect>4</defect>
+   <sum-of-squares>4.8493221e+00</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>1.0000000e+00</apriori>
+   <aposteriori>1.1010588e+00</aposteriori>
+   <used>apriori</used>
+
+   <probability>0.950</probability>
+   <ratio>1.101</ratio>
+   <lower>0.348</lower>
+   <upper>1.669</upper>
+   <passed/>
+
+   <confidence-scale>1.9599640e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+</fixed>
+
+<approximate>
+   <point> <id>A</id> <X>0.000000</X> <Y>0.000000</Y> </point>
+   <point> <id>B</id> <X>1.000000</X> <Y>0.000000</Y> </point>
+   <point> <id>C</id> <X>0.933632</X> <Y>-0.280849</Y> </point>
+   <point> <id>D</id> <X>0.658498</X> <Y>-0.528885</Y> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>A</id> <X>0.0000003882755155</X> <Y>-0.0000017177820013</Y> </point>
+   <point> <id>B</id> <X>1.0000025989690304</X> <Y>0.0000021561233745</Y> </point>
+   <point> <id>C</id> <X>0.9336309149355076</X> <Y>-0.2808513526172132</Y> </point>
+   <point> <id>D</id> <X>0.6584966181077495</X> <Y>-0.5288834691233534</Y> </point>
+</adjusted>
+
+<orientation-shifts>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>8</dim> <band>7</band>
+<flt>1.7449081e-06</flt> <flt>-5.6916849e-07</flt> <flt>4.9563259e-07</flt>
+<flt>2.5428217e-06</flt> <flt>-2.3301143e-08</flt> <flt>-2.3248704e-07</flt>
+<flt>-2.2172395e-06</flt> <flt>-1.7411662e-06</flt> <flt>6.7838656e-07</flt>
+<flt>-7.1508991e-07</flt> <flt>-5.9355650e-07</flt> <flt>-2.9792048e-07</flt>
+<flt>-3.7691944e-07</flt> <flt>1.5821789e-06</flt> <flt>2.9208938e-07</flt>
+<flt>9.5906487e-07</flt> <flt>8.2865691e-07</flt> <flt>-1.5074256e-07</flt>
+<flt>-7.9579051e-08</flt> <flt>-1.3039549e-06</flt> <flt>-3.3987950e-08</flt>
+<flt>5.6060361e-06</flt> <flt>-1.5815828e-06</flt> <flt>-3.3238044e-06</flt>
+<flt>-1.7898958e-06</flt> <flt>-1.6886752e-06</flt> <flt>1.6102566e-06</flt>
+<flt>2.3671591e-06</flt> <flt>-1.4362129e-06</flt> <flt>-4.8765582e-07</flt>
+<flt>4.7576032e-06</flt> <flt>-2.0550930e-06</flt> <flt>-1.0568794e-06</flt>
+<flt>4.9574073e-06</flt> <flt>2.2628099e-06</flt> <flt>2.4534652e-06</flt>
+</cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>1</ind>
+<ind>2</ind>
+<ind>7</ind>
+<ind>8</ind>
+<ind>5</ind>
+<ind>6</ind>
+<ind>3</ind>
+<ind>4</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<angle> <from>A</from> <left>D</left> <right>C</right>
+   <obs>24.4760833333333316</obs><adj>24.4757710709403860</adj> <stdev>3.0608468376527038</stdev>
+   <qrr>9.683</qrr> <f>29.875</f> <std-residual>1.003</std-residual>
+   </angle>
+<angle> <from>A</from> <left>C</left> <right>B</right>
+   <obs>18.6022222222222204</obs><adj>18.6025252060523734</adj> <stdev>3.2313240463509461</stdev>
+   <qrr>8.611</qrr> <f>25.970</f> <std-residual>1.033</std-residual>
+   </angle>
+<angle> <from>B</from> <left>A</left> <right>D</right>
+   <obs>63.4991049382716142</obs><adj>63.4990008471927823</adj> <stdev>2.7647822565876088</stdev>
+   <qrr>11.408</qrr> <f>36.658</f> <std-residual>0.308</std-residual>
+   </angle>
+<angle> <from>B</from> <left>D</left> <right>C</right>
+   <obs>21.7265833333333305</obs><adj>21.7271120898596024</adj> <stdev>3.3039047236593961</stdev>
+   <qrr>8.136</qrr> <f>24.307</f> <std-residual>1.854</std-residual>
+   </angle>
+<angle> <from>C</from> <left>B</left> <right>A</right>
+   <obs>96.1708179012345710</obs><adj>96.1713618568952455</adj> <stdev>3.0167839719476319</stdev>
+   <qrr>9.951</qrr> <f>30.885</f> <std-residual>1.724</std-residual>
+   </angle>
+<angle> <from>C</from> <left>A</left> <right>D</right>
+   <obs>65.3073858024691276</obs><adj>65.3072707751939703</adj> <stdev>3.2084634287539844</stdev>
+   <qrr>8.758</qrr> <f>26.493</f> <std-residual>0.389</std-residual>
+   </angle>
+<angle> <from>D</from> <left>C</left> <right>B</right>
+   <obs>16.7939135802469153</obs><adj>16.7942552780512244</adj> <stdev>2.6933436019266161</stdev>
+   <qrr>11.798</qrr> <f>38.295</f> <std-residual>0.995</std-residual>
+   </angle>
+<angle> <from>D</from> <left>B</left> <right>A</right>
+   <obs>93.4230432098765391</obs><adj>93.4227028758144229</adj> <stdev>3.3449254800952448</stdev>
+   <qrr>7.863</qrr> <f>23.367</f> <std-residual>1.214</std-residual>
+   </angle>
+
+</observations>
+
+</gama-local-adjustment>

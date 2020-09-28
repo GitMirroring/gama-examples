@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+<gama-local-adjustment xmlns="http://www.gnu.org/software/gama/gama-local-adjustment">
+
+<description>
+Frantisek Charamza: GEODET/PC, Prirucka uzivatele, Zdiby 1990
+-------------------------------------------------------------------
+
+Program GETU01 pro vypocet souradnic bodu ze smeru a delek v rovine
+priklad: str. 123 (prevzato z GEOLIB/PC, Zdiby 1989, str. 156-159)
+
+*** pouze mereni na bode 207
+</description>
+
+<network-general-parameters
+   gama-local-version="2.10"
+   gama-local-algorithm="gso"
+   gama-local-compiler="GNU C/C++ 8.3"
+   axes-xy="sw"
+   angles="left-handed"
+/>
+
+<network-processing-summary>
+
+<coordinates-summary>
+   <coordinates-summary-adjusted>    <count-xyz>0</count-xyz> <count-xy>1</count-xy> <count-z>0</count-z> </coordinates-summary-adjusted>
+   <coordinates-summary-constrained> <count-xyz>0</count-xyz> <count-xy>0</count-xy> <count-z>0</count-z> </coordinates-summary-constrained>
+   <coordinates-summary-fixed>       <count-xyz>0</count-xyz> <count-xy>6</count-xy> <count-z>0</count-z> </coordinates-summary-fixed>
+</coordinates-summary>
+
+<observations-summary>
+   <distances>0</distances>
+   <directions>4</directions>
+   <angles>0</angles>
+   <xyz-coords>0</xyz-coords>
+   <h-diffs>0</h-diffs>
+   <z-angles>0</z-angles>
+   <s-dists>0</s-dists>
+   <vectors>0</vectors>
+   <azimuths>0</azimuths>
+</observations-summary>
+
+<project-equations>
+   <equations>4</equations>
+   <unknowns>3</unknowns>
+   <degrees-of-freedom>1</degrees-of-freedom>
+   <defect>0</defect>
+   <sum-of-squares>1.3313523e+03</sum-of-squares>
+   <connected-network/>
+</project-equations>
+
+<standard-deviation>
+   <apriori>2.0000000e+01</apriori>
+   <aposteriori>3.6487701e+01</aposteriori>
+   <used>apriori</used>
+
+   <probability>0.950</probability>
+   <ratio>1.824</ratio>
+   <lower>0.031</lower>
+   <upper>2.241</upper>
+   <passed/>
+
+   <confidence-scale>1.9599640e+00</confidence-scale>
+</standard-deviation>
+
+</network-processing-summary>
+
+<coordinates>
+
+<fixed>
+   <point> <id>201</id> <x>78594.910000</x> <y>9498.260000</y> </point>
+   <point> <id>202</id> <x>75913.250000</x> <y>10367.590000</y> </point>
+   <point> <id>203</id> <x>75306.800000</x> <y>9300.430000</y> </point>
+   <point> <id>204</id> <x>75723.680000</x> <y>7115.090000</y> </point>
+   <point> <id>205</id> <x>78907.880000</x> <y>7206.650000</y> </point>
+   <point> <id>206</id> <x>76701.570000</x> <y>6633.270000</y> </point>
+</fixed>
+
+<approximate>
+   <point> <id>207</id> <x>76607.789052</x> <y>8401.924593</y> </point>
+</approximate>
+
+<!-- capital X,Y,Z denote constrained coordinates -->
+<adjusted>
+   <point> <id>207</id> <x>76607.7890444924996700</x> <y>8401.9245978196940996</y> </point>
+</adjusted>
+
+<orientation-shifts>
+   <orientation> <id>207</id> <approx>32.097935</approx> <adj>32.097935</adj> </orientation>
+</orientation-shifts>
+
+<!-- upper part of symmetric matrix band by rows -->
+<cov-mat>
+<dim>3</dim> <band>2</band>
+<flt>8.1033232e+03</flt> <flt>-3.5803611e+03</flt> <flt>1.1192100e+03</flt>
+<flt>3.3386359e+03</flt> <flt>-5.0790310e+02</flt> <flt>2.5468450e+02</flt>
+</cov-mat>
+
+<!-- original indexes from the adjustment -->
+<original-index>
+<ind>2</ind>
+<ind>3</ind>
+<ind>1</ind>
+</original-index>
+
+</coordinates>
+
+<observations>
+
+<direction> <from>207</from> <to>201</to>
+   <obs>0.0000000000000000</obs> <adj>399.9980899701667454</adj> <stdev>17.0408546195503021</stdev>
+   <qrr>0.274</qrr> <f>14.796</f> <std-residual>1.824</std-residual>
+   <err-obs>-69.703</err-obs> <err-adj>-50.603</err-adj>
+   </direction>
+<direction> <from>207</from> <to>202</to>
+   <obs>89.5218999999999880</obs> <adj>89.5244140558211683</adj> <stdev>14.4949493309345083</stdev>
+   <qrr>0.475</qrr> <f>27.525</f> <std-residual>1.824</std-residual>
+   <err-obs>52.956</err-obs> <err-adj>27.816</err-adj>
+   </direction>
+<direction> <from>207</from> <to>203</to>
+   <obs>129.4255999999999744</obs> <adj>129.4240405275349133</adj> <stdev>18.0812833444473533</stdev>
+   <qrr>0.183</qrr> <f>9.594</f> <std-residual>1.824</std-residual>
+   <err-obs>-85.372</err-obs> <err-adj>-69.777</err-adj>
+   </direction>
+<direction> <from>207</from> <to>205</to>
+   <obs>337.3908000000000129</obs> <adj>337.3917554464771342</adj> <stdev>19.3021478169348626</stdev>
+   <qrr>0.069</qrr> <f>3.489</f> <std-residual>1.824</std-residual>
+   </direction>
+
+</observations>
+
+</gama-local-adjustment>
